@@ -4,11 +4,11 @@
 
 **电脑上如果安装了360杀毒软件，请卸掉，它们是配合封锁网址的。**
 
-本站固定域名:https://git.io/jyg36
+本站固定域名:https://git.io/jyg86
 
 
 ***
-###[聚缘阁代理安卓版下载](https://gitlab.com/juyuange/2/-/raw/master/jyg.apk)
+### [聚缘阁代理安卓版下载](https://gitlab.com/juyuange/2/-/raw/master/jyg.apk)
 
 一键点击 轻松翻墙
 
