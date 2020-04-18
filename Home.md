@@ -1,51 +1,51 @@
-
-## 轻松翻墙、从聚缘阁开始
+## 轻松翻墙从聚缘阁开始
 
 **【重要提示】别使用国内的浏览器访问本站，请使用火狐，google浏览器。**
 
 **电脑上如果安装了360杀毒软件，请卸掉，它们是配合封锁网址的。**
 
-[聚缘阁代理安卓版下载](https://gitlab.com/juyuange/2/-/raw/master/jyg.apk)
-
-聚缘阁翻墙代理 
-
-### 本站域名https://x.co/jyg66
-### 本站域名https://git.io/jyg86
-
-### [法轮功纽约游行 传递救世良方【多图】](https://ju6.taadw.ml/jyg2)
+本站固定域名:https://git.io/jyg36
 
 
-### [聚缘阁禁闻导航](https://zx3.byrrw.ga/h)
+***
+###[聚缘阁代理安卓版下载](https://gitlab.com/juyuange/2/-/raw/master/jyg.apk)
 
-### [动态网加密入口](https://ty1.dfae3.tk/ccc/ouu/5575)
+一键点击 轻松翻墙
 
 
-### [新唐人高速入口](https://ty1.dfae3.tk/ccc/ouu/5)
 
-### [大纪元高速入口](https://ty1.dfae3.tk/ccc/ouu/7)
+### [聚缘阁禁闻导航](https://tz.yytu7.tk/dh)
 
-### [退党网高速入口](https://ty1.dfae3.tk/ccc/ouu/8)
+### [动态网加密入口](https://ty1.dfae3.tk/6/458/888)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [禁闻网高速入口]( https://github.com/fqnews/bnews)
 
+### [新唐人高速入口](https://ty1.dfae3.tk/6/458/5)
+
+### [大纪元高速入口](https://ty1.dfae3.tk/6/458/7)
+
+### [退党网高速入口](https://ty1.dfae3.tk/6/458/8)
+
+### [禁闻网高速入口](https://ty1.dfae3.tk/ban)
 
 
 ***
 
+### [24小时实事禁闻](https://git.io/fj3Go)
 
-
-
-### [24小时实事禁闻](https://github.com/bvzsw2079/djy/blob/master/gb/n24hr.md?dfh#1)
-
-### [大纪元实事新闻](https://github.com/bvzsw2079/djy/blob/master/gb/nsc413.md?dfh#1)
+### [大纪元实事新闻](https://git.io/fjmgE)
 
 
 ### [禁书在线阅读](https://github.com/txyzum203/djy/blob/master/gb/9p.md?flntdtv#1)
 
+### [电脑翻墙软件](https://github.com/Alvin9999/new-pac/wiki)
 
 ### [安卓翻墙软件](https://git.io/afq)
 
 ### [全球禁闻聚合](https://github.com/gfw-breaker/banned-news1/blob/master/README.md)
+
+
+
+
 
 
 
