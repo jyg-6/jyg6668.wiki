@@ -31,6 +31,7 @@
 
 
 ***
+### [禁闻网实事新闻](https://github.com/fqnews/bnews)
 
 ### [24小时实事禁闻](https://git.io/fj3Go)
 
