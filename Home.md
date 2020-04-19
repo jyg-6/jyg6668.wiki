@@ -17,7 +17,7 @@
 
 ### [聚缘阁禁闻导航](https://tz.yytu7.tk/dh)
 
-### [动态网加密入口](https://ty1.dfae3.tk/86/458/888)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://weibo.ws/JHSnQX)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](https://ty1.dfae3.tk/86/458/5)
