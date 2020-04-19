@@ -13,8 +13,7 @@
 
 一键点击 轻松翻墙
 
-### [传递救世好良方](https://a2.gddrry.gq/jyg2)
-
+### [电影《归途》上线](https://a2.gddrry.gq/jyg2)
 
 ### [聚缘阁禁闻导航](https://tz.yytu7.tk/dh)
 
