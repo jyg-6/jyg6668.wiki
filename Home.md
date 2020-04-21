@@ -20,9 +20,9 @@
 ### [动态网加密入口](https://weibo.ws/NIsbXv)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://weibo.ws/tBhXMD)
+### [新唐人高速入口](https://weibo.ws/ToqxQl)
 
-### [大纪元高速入口](https://weibo.ws/PwhBiG)
+### [大纪元高速入口](https://weibo.ws/DbHwMn)
 
 ### [退党网高速入口](https://ty1.dfae3.tk/86/458/8)
 
