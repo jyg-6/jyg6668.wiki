@@ -17,7 +17,7 @@
 
 ### [聚缘阁禁闻导航](https://rra3.byrrw.cf/h)
 
-### [动态网加密入口](https://weibo.ws/JHSnQX)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://weibo.ws/NIsbXv)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](https://weibo.ws/tBhXMD)
