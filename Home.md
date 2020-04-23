@@ -17,16 +17,16 @@
 
 ### [聚缘阁禁闻导航](https://rra3.byrrw.cf/h)
 
-### [动态网加密入口](https://weibo.ws/uMIMeU)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://is.gd/EX8oOI)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://weibo.ws/SAiXRU)
+### [新唐人高速入口](https://is.gd/ulPeI6)
 
-### [大纪元高速入口](https://weibo.ws/iGUFlh)
+### [大纪元高速入口](https://is.gd/TqFWD0)
 
-### [退党网高速入口](http://weibo.ws/vurIcc)
+### [退党网高速入口](https://is.gd/Ihiv9s)
 
-### [禁闻网高速入口](https://ty1.dfae3.tk/ban)
+### [禁闻网高速入口](https://is.gd/vGNwjM)
 
 
 ***
