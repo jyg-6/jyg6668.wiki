@@ -15,7 +15,7 @@
 
 ### [电影《归途》上线](https://a2.gddrry.gq/jyg2)
 
-### [聚缘阁禁闻导航](https://rra3.byrrw.cf/h)
+### [聚缘阁禁闻导航](https://is.gd/GEF32E)
 
 ### [动态网加密入口](https://is.gd/EX8oOI)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
