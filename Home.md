@@ -17,12 +17,12 @@
 
 ### [聚缘阁禁闻导航](https://is.gd/GEF32E)
 
-### [动态网加密入口](https://is.gd/Z1kuJM)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://is.gd/BwDIAS)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://is.gd/8QNGOh)
+### [新唐人高速入口](https://is.gd/48N9EZ)
 
-### [大纪元高速入口](https://is.gd/i3YVIn)
+### [大纪元高速入口](https://is.gd/EMYWyQ)
 
 ### [退党网高速入口](https://is.gd/hYZIVR)
 
