@@ -22,7 +22,7 @@
 
 ### [新唐人高速入口](https://ty.teewo3.tk/kj/wew/k5g)
 
-### [大纪元高速入口](https://ty.teewo3.tk/kj/wew/u7/)
+### [大纪元高速入口](https://ty.teewo3.tk/kj/wew/u7r/)
 
 ### [退党网高速入口](https://ty.teewo3.tk/kj/wew/l8g)
 
