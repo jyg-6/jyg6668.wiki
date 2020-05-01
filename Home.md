@@ -17,7 +17,7 @@
 
 ### [聚缘阁禁闻导航](https://is.gd/GEF32E)
 
-### [动态网加密入口](https://df1.taaw8.ml/kj/wew/l12g)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://df1.taaw8.ml/kj/wew/l588g)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](https://df1.taaw8.ml/kj/wew/k5g)
