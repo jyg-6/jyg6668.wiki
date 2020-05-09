@@ -13,7 +13,7 @@
 
 一键点击 轻松翻墙
 
-### [电影《归途》上线](https://a2.gddrry.gq/jyg2)
+### [聚缘阁高速入口](https://a2.gddrry.gq/jyg2)
 
 ### [聚缘阁禁闻导航](https://is.gd/GEF32E)
 
