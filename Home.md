@@ -17,14 +17,14 @@
 
 ### [聚缘阁禁闻导航](https://is.gd/GEF32E)
 
-### [动态网加密入口](https://h66a.teewo3.tk/6/wy/r77g)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://h66a.teewo3.tk/61/cde/r77q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://h66a.teewo3.tk/6/wy/k5r)
+### [新唐人高速入口](https://h66a.teewo3.tk/61/nj/q5r)
 
-### [大纪元高速入口](https://h66a.teewo3.tk/6/wy/a7r/)
+### [大纪元高速入口](https://h66a.teewo3.tk/61/ty/x7q/)
 
-### [退党网高速入口](https://h66a.teewo3.tk/6/wy/a8g)
+### [退党网高速入口](https://h66a.teewo3.tk/61/rt/e8z)
 
 ### [禁闻网高速入口](https://33e.taaw8.ml/ban)
 
