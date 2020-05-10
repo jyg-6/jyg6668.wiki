@@ -13,7 +13,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁高速入口](https://a2.gddrry.gq/jyg2)
+### [聚缘阁高速入口](https://er1.taaw7.ga/jyg2)
 
 ### [聚缘阁禁闻导航](https://is.gd/GEF32E)
 
@@ -26,7 +26,7 @@
 
 ### [退党网高速入口](https://h66a.teewo3.tk/61/rt/e8z)
 
-### [禁闻网高速入口](https://33e.taaw8.ml/ban)
+### [禁闻网高速入口](https://er1.taaw7.ga/ban)
 
 ***
 ### [禁闻网实事新闻](https://github.com/fqnews/bnews)
