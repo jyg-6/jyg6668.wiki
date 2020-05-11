@@ -15,7 +15,7 @@
 
 ### [聚缘阁高速入口](https://er1.taaw7.ga/jyg2)
 
-### [聚缘阁禁闻导航](https://is.gd/GEF32E)
+### [聚缘阁禁闻导航](https://fg1.taaw1.tk/h)
 
 ### [动态网加密入口](https://h66a.teewo3.tk/61/cxs/h788q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
