@@ -15,7 +15,7 @@
 
 ### [法轮功对中国社会的贡献](https://vc1.taaw6.cf/jyg2)
 
-### [聚缘阁禁闻导航](https://fg1.taaw1.tk/h)
+### [聚缘阁禁闻导航](https://gh1.tgg7.ga/d2/?1477)
 
 ### [动态网加密入口](https://gh1.tgg7.ga/61/crr/o788q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
