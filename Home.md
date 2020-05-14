@@ -26,7 +26,7 @@
 
 ### [退党网高速入口](https://er2.tgg2.ga/61/cbn/n8w)
 
-### [禁闻网高速入口](https://bn1.tgg3.cf/ban)
+### [禁闻网高速入口](https://vc1.taaw6.cf/ban)
 
 ***
 ### [禁闻网实事新闻](https://github.com/fqnews/bnews)
