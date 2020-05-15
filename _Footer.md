@@ -2,7 +2,7 @@
 
  **本站域名：https://x.co/jyg66**
 
- **本站域名：https://git.io/jyg66**
+ **本站域名：https://git.io/jyg86**
 
 请来信索取私有稳定网址
 juyuange@gmail.com
