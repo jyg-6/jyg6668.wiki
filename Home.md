@@ -20,11 +20,11 @@
 ### [动态网加密入口](https://er1.tuuk1.tk/61/crr/o788q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://er1.tuuk1.tk/61/ete/y5w)
+### [新唐人高速入口](https://er1.tuuk1.tk/61/e88e/y5w)
 
-### [大纪元高速入口](https://er1.tuuk1.tk/61/need/n7w/)
+### [大纪元高速入口](https://er1.tuuk1.tk/61/n23d/n7w/)
 
-### [明慧网高速入口](https://er1.tuuk1.tk/61/need/t3w/)
+### [明慧网高速入口](https://er1.tuuk1.tk/61/t77d/t3w/)
 
 ### [退党网高速入口](https://er1.tuuk1.tk/61/cbn/n8w)
 
