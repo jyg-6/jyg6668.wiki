@@ -24,6 +24,8 @@
 
 ### [大纪元高速入口](https://er1.tuuk1.tk/61/need/n7w/)
 
+### [明慧网高速入口](https://er1.tuuk1.tk/61/need/t3w/)
+
 ### [退党网高速入口](https://er1.tuuk1.tk/61/cbn/n8w)
 
 ### [禁闻网高速入口](https://mm1.tgg7.ga/ban)
