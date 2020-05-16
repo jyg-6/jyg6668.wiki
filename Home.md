@@ -15,16 +15,16 @@
 
 ### [法轮功对中国社会的贡献](https://mm1.tgg7.ga/jyg2)
 
-### [聚缘阁禁闻导航](https://er1.tuuk1.tk/d2/?1477)
+### [聚缘阁禁闻导航](https://aq1.cf345.cf/d2/?1477)
 
-### [动态网加密入口](https://er1.tuuk1.tk/61/crr/o788q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://aq1.cf345.cf/61/crr/o788q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://er1.tuuk1.tk/61/e88e/y5w)
+### [新唐人高速入口](https://aq1.cf345.cf/61/e88e/y5w)
 
-### [大纪元高速入口](https://er1.tuuk1.tk/61/n23d/n7w/)
+### [大纪元高速入口](https://aq1.cf345.cf/61/n23d/n7w/)
 
-### [明慧网高速入口](https://er1.tuuk1.tk/61/t77d/t3w/)
+### [明慧网高速入口](https://aq1.cf345.cf/61/t77d/t3w/)
 
 ### [退党网高速入口](https://er1.tuuk1.tk/61/cbn/n8w)
 
