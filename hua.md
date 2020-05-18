@@ -1,2 +1,2 @@
-https://hua23.tgg5.ml
+https://ee5.tgg3.cf
 
