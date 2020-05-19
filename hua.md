@@ -1,1 +1,1 @@
-https://ppu.teewo3.tk
+https://ett2.taaw3.cf
