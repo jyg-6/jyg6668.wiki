@@ -13,7 +13,7 @@
 
 一键点击 轻松翻墙
 
-### [法轮功对中国社会的贡献](https://fg1.taaw3.cf/jyg2)
+### [法轮功对中国社会的贡献](https://ccv1.tggaee.tk/jyg2)
 
 ### [聚缘阁禁闻导航](https://up5.tgg2.ga/d2/?1477)
 
@@ -28,7 +28,7 @@
 
 ### [退党网高速入口](https://up5.tgg2.ga/61/cbn/n8w)
 
-### [禁闻网高速入口](https://fg1.taaw3.cf/ban)
+### [禁闻网高速入口](https://ccv1.tggaee.tk/ban)
 
 ***
 ### [禁闻网实事新闻](https://github.com/fqnews/bnews)
