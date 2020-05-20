@@ -1,1 +1,1 @@
-https://ett2.taaw3.cf
+https://123a.tgg7.ga
