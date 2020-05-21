@@ -1,1 +1,1 @@
-https://123a.tgg7.ga
+https://hy2.tgg1.ml
