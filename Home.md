@@ -13,7 +13,7 @@
 
 一键点击 轻松翻墙
 
-### [法轮功对中国社会的贡献](https://ccv1.tggaee.tk/jyg2)
+### [聚缘阁高速入口](https://ccv1.tggaee.tk/jyg2)
 
 ### [聚缘阁禁闻导航](https://up5.tgg2.ga/d2/?1477)
 
