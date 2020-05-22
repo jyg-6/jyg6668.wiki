@@ -1,1 +1,1 @@
-https://hy2.tgg1.ml
+https://vb1.taaw5.ga
