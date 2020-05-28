@@ -17,16 +17,16 @@
 
 ### [聚缘阁禁闻导航](https://h77.tgg7.ga/d2/?1477)
 
-### [动态网加密入口](https://h77.tgg7.ga/61/crr/o788q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://h77.tgg7.ga/61/cure/u75558q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://h77.tgg7.ga/61/e88e/y5w)
+### [新唐人高速入口](https://h77.tgg7.ga/61/eyree/u5u)
 
-### [大纪元高速入口](https://h77.tgg7.ga/61/n23d/n7w/)
+### [大纪元高速入口](https://h77.tgg7.ga/61/nmgyt/n7r/)
 
-### [明慧网高速入口](https://h77.tgg7.ga/61/t77d/t3w/)
+### [明慧网高速入口](https://h77.tgg7.ga/61/urre/h3h/)
 
-### [退党网高速入口](https://h77.tgg7.ga/61/cbn/n8w)
+### [退党网高速入口](https://h77.tgg7.ga/61/cbfd/n8o)
 
 ### [禁闻网高速入口](https://ccv1.tggaee.tk/ban)
 
