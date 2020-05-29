@@ -1,1 +1,1 @@
-https://u77.tgg1.ml
+https://149.bnd4f.ga
