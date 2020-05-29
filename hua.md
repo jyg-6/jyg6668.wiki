@@ -1,1 +1,1 @@
-https://149.bnd4f.ga
+https://hhy.505u3.ga
