@@ -1,1 +1,1 @@
-https://hhy.505u3.ga
+https://opp.erwcd.ga
