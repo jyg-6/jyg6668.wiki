@@ -17,26 +17,25 @@
 
 ### [聚缘阁禁闻导航](https://h77.tgg7.ga/d2/?1477)
 
-### [动态网加密入口](https://h77.tgg7.ga/62/ciy/f7938q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://weibo.ws/QPqSGo)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://h77.tgg7.ga/62/euu/u5f)
+### [新唐人高速入口](https://weibo.ws/NIbbCg)
 
-### [大纪元高速入口](https://h77.tgg7.ga/62/nuut/t7f/)
+### [大纪元高速入口](https://weibo.ws/ZdbZan)
 
-### [明慧网高速入口](https://h77.tgg7.ga/62/uuue/h3t/)
+### [明慧网高速入口](https://weibo.ws/khBGJZ)
 
-### [退党网高速入口](https://h77.tgg7.ga/62/uu4r/t8f)
+### [退党网高速入口](https://weibo.ws/SoASjk)
 
 ### [禁闻网高速入口](https://ccv1.tggaee.tk/ban)
 
 ***
+### [24小时实事禁闻](https://github.com/fyvn2199/djy/blob/master/gb/n24hr.md?dfh#1)
+
+### [大纪元实事新闻](https://github.com/fyvn2199/djy/blob/master/gb/nsc413.md?dfh#1)
+
 ### [禁闻网实事新闻](https://github.com/fqnews/bnews)
-
-### [24小时实事禁闻](https://git.io/fj3Go)
-
-### [大纪元实事新闻](https://git.io/fjmgE)
-
 
 ### [禁书在线阅读](https://github.com/txyzum203/djy/blob/master/gb/9p.md?flntdtv#1)
 
