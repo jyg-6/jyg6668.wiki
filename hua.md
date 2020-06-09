@@ -1,1 +1,1 @@
-https://123z.acwerw.tk
+https://tt6.jugd53.ml
