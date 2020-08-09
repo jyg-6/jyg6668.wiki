@@ -13,18 +13,18 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁高速入口](https://jyg6.gaher.tk/f445t)
+### [聚缘阁高速入口](https://jyg6.gaher.tk/hhht/f445t)
 
 
-### [动态网加密入口](https://jyg6.gaher.tk/f445t)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://jyg6.gaher.tk/jyg86/ewtt/f445t)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://jyg6.gaher.tk/f5t)
+### [新唐人高速入口](https://jyg6.gaher.tk/jyg86/fse/f5h)
 
-### [大纪元高速入口](https://jyg6.gaher.tk/f7t)
+### [大纪元高速入口](https://jyg6.gaher.tk/jyg86/fse/f7h)
 
-### [明慧网高速入口](https://jyg6.gaher.tk/f3t)
+### [明慧网高速入口](https://jyg6.gaher.tk/jyg86/fse/f3h)
 
-### [退党网高速入口](https://jyg6.gaher.tk/f8t)
+### [退党网高速入口](https://jyg6.gaher.tk/jyg86/fse/f8h)
 
 
 ***
