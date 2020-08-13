@@ -16,11 +16,11 @@
 ### [聚缘阁高速入口](https://123.vety.tk)
 
 
-### [动态网加密入口](https://gitlab.com/juyuange/2/-/wikis/6)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://ss6.gaher.tk/ssl/gaww/r554t)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
+### [新唐人高速入口](https://ss6.gaher.tk/ssl/gaww/r5t)
 
-### [大纪元高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
+### [大纪元高速入口](https://ss6.gaher.tk/ssl/gaww/r7t)
 
 ### [明慧网高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
 
