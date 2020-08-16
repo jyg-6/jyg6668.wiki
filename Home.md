@@ -4,6 +4,8 @@
 
 **电脑上如果安装了360杀毒软件，请卸掉，它们是配合封锁网址的。**
 
+### [高速、稳定，聚缘阁代理安卓802版下载](https://gitlab.com/juyuange/2/-/raw/master/jyg802.apk)2020/8/16
+
 本站固定域名:https://x.co/jyg66
 
 
@@ -28,27 +30,4 @@
 
 
 ***
-### [24小时实事禁闻](https://github.com/fyvn2199/djy/blob/master/gb/n24hr.md?dfh#1)
-
-### [大纪元实事新闻](https://github.com/fyvn2199/djy/blob/master/gb/nsc413.md?dfh#1)
-
-### [禁闻网实事新闻](https://github.com/fqnews/bnews)
-
-### [禁书在线阅读](https://github.com/txyzum203/djy/blob/master/gb/9p.md?flntdtv#1)
-
-### [电脑翻墙软件](https://github.com/Alvin9999/new-pac/wiki)
-
-### [安卓翻墙软件](https://git.io/afq)
-
-### [全球禁闻聚合](https://github.com/gfw-breaker/banned-news1/blob/master/README.md)
-
-
-
-
-
-
-
-
-
-
-
+### [24小时实事禁闻](https://github.com/fyvn2199/djy/blob/master/gb/n24
