@@ -15,7 +15,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁高速入口](https://123.vety.tk)
+### [聚缘阁高速入口](https://sj1.hedf.ga)
 
 
 ### [动态网加密入口](https://s33d.fww4e.tk/ssl/gaww/r554t)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
