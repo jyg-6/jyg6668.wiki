@@ -18,11 +18,11 @@
 ### [聚缘阁高速入口](https://we3.gaher.gq/)
 
 
-### [动态网加密入口](https://s33d.fww4e.tk/ssl/gaww/r554t)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://gitlab.com/juyuange/2/-/wikis/6)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://s33d.fww4e.tk/ssl/gaww/r5t)
+### [新唐人高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
 
-### [大纪元高速入口](https://s33d.fww4e.tk/ssl/gaww/r7t)
+### [大纪元高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
 
 ### [明慧网高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
 
