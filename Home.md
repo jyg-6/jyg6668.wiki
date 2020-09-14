@@ -15,18 +15,20 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁高速入口](https://523.4rr1.tk/dh)
+### [聚缘阁禁闻导航](https://22q.gasq.ga/haojyg/hao/j33e)
 
+### [动态网加密入口](https://22q.gasq.ga/haojyg/hao/j33e)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网加密入口](https://gitlab.com/juyuange/2/-/wikis/6)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [新唐人高速入口](https://22q.gasq.ga/haojyg/hao/j5e)
 
-### [新唐人高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
+### [大纪元高速入口](https://22q.gasq.ga/haojyg/hao/j7e)
 
-### [大纪元高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
+### [明慧网高速入口](https://22q.gasq.ga/haojyg/hao/j3e)
 
-### [明慧网高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
+### [退党网高速入口](https://22q.gasq.ga/haojyg/hao/j8e)
 
-### [退党网高速入口](https://gitlab.com/juyuange/2/-/wikis/6)
+### [禁闻网高速入口](https://22q.gasq.ga/haojyg/hao/j16e)
+
 
 
 ***
