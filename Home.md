@@ -17,19 +17,20 @@
 
 
 
-### [聚缘阁禁闻导航](http://e33.ekenworld.net/eer/hao/j33e)
+### [聚缘阁禁闻导航](https://weibo.ws/DYfuSS)
 
-### [动态网加密入口](http://e33.ekenworld.net/eer/hao/j33e)
+### [动态网加密入口](https://weibo.ws/DYfuSS)
 
-### [新唐人高速入口](http://e33.ekenworld.net/eer/hao/j5e)
+### [新唐人高速入口](https://weibo.ws/DYfuSS)
 
-### [大纪元高速入口](http://e33.ekenworld.net/eer/hao/j7e)
+### [大纪元高速入口](https://weibo.ws/DYfuSS)
 
-### [明慧网高速入口](http://e33.ekenworld.net/eer/hao/j3e)
+### [明慧网高速入口](https://weibo.ws/DYfuSS)
 
-### [退党网高速入口](http://e33.ekenworld.net/eer/hao/j8e)
+### [退党网高速入口](https://weibo.ws/DYfuSS)
 
-### [禁闻网高速入口](http://e33.ekenworld.net/eer/hao/j16e)
+### [禁闻网高速入口](https://weibo.ws/DYfuSS)
+
 
 ***
 
