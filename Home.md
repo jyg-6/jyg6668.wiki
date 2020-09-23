@@ -17,19 +17,19 @@
 
 
 
-### [聚缘阁禁闻导航](https://weibo.ws/DYfuSS)
+### [聚缘阁禁闻导航](https://x.co/zh999)
 
-### [动态网加密入口](https://weibo.ws/DYfuSS)
+### [动态网加密入口](https://x.co/zh999)
 
-### [新唐人高速入口](https://weibo.ws/DYfuSS)
+### [新唐人高速入口](https://x.co/zh999)
 
-### [大纪元高速入口](https://weibo.ws/DYfuSS)
+### [大纪元高速入口](https://x.co/zh999)
 
-### [明慧网高速入口](https://weibo.ws/DYfuSS)
+### [明慧网高速入口](https://x.co/zh999)
 
-### [退党网高速入口](https://weibo.ws/DYfuSS)
+### [退党网高速入口](https://x.co/zh999)
 
-### [禁闻网高速入口](https://weibo.ws/DYfuSS)
+### [禁闻网高速入口](https://x.co/zh999)
 
 
 ***
