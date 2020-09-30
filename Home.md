@@ -6,7 +6,7 @@
 
 本站固定域名:https://x.co/juyuange
 
-### [高速、稳定，聚缘阁代理安卓802版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg802.apk)2020/8/16
+### 聚缘阁恭祝大家中秋节快乐
 
 
 ***
