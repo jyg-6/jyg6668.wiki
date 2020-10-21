@@ -26,11 +26,11 @@
 
 ### [大纪元高速入口](https://x.co/2355)
 
-### [明慧网高速入口](https://x.co/zh999)
+### [明慧网高速入口](https://123.jd4.fun/wj8/hao/r3r)
 
-### [退党网高速入口](https://x.co/zh999)
+### [退党网高速入口](https://123.jd4.fun/wj8/hao/r8r)
 
-### [禁闻网高速入口](https://x.co/zh999)
+### [禁闻网高速入口](https://123.jd4.fun/wj8/hao/r16r)
 
 ***
 
