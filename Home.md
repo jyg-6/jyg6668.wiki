@@ -20,8 +20,6 @@
 
 ### [动态网加密入口](http://weibo.ws/ReEcxd)
 
-### [高速翻墙入口](http://weibo.ws/ReEcxd)
-
 ### [新唐人高速入口](http://weibo.ws/ReEcxd)
 
 ### [大纪元高速入口](http://weibo.ws/ReEcxd)
