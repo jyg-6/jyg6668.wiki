@@ -16,21 +16,21 @@
 
 
 
-### [聚缘阁禁闻导航](https://x.co/2244)
+### [聚缘阁禁闻导航](http://weibo.ws/ReEcxd)
 
-### [动态网加密入口](https://x.co/zh999)
+### [动态网加密入口](http://weibo.ws/ReEcxd)
 
-### [高速翻墙入口](https://rebrand.ly/hao123)
+### [高速翻墙入口](http://weibo.ws/ReEcxd)
 
-### [新唐人高速入口](https://x.co/3824)
+### [新唐人高速入口](http://weibo.ws/ReEcxd)
 
-### [大纪元高速入口](https://x.co/2355)
+### [大纪元高速入口](http://weibo.ws/ReEcxd)
 
-### [明慧网高速入口](https://123a.jd4.fun/wj8/hao/r3r)
+### [明慧网高速入口](http://weibo.ws/ReEcxd)
 
-### [退党网高速入口](https://123a.jd4.fun/wj8/hao/r8r)
+### [退党网高速入口](http://weibo.ws/ReEcxd)
 
-### [禁闻网高速入口](https://123a.jd4.fun/wj8/hao/r16r)
+### [禁闻网高速入口](http://weibo.ws/ReEcxd)
 
 ***
 
