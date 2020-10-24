@@ -20,7 +20,7 @@
 
 ### [动态网加密入口](https://x.co/zh999)
 
-### [新唐人高速入口](http://weibo.ws/ReEcxd)
+### [新唐人高速入口](https://ee3.2we2.cf/x/yyugo/g5h)
 
 ### [大纪元高速入口](http://weibo.ws/ReEcxd)
 
