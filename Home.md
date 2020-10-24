@@ -18,7 +18,7 @@
 
 ### [聚缘阁禁闻导航](http://weibo.ws/ReEcxd)
 
-### [动态网加密入口](http://weibo.ws/ReEcxd)
+### [动态网加密入口](https://x.co/zh999)
 
 ### [新唐人高速入口](http://weibo.ws/ReEcxd)
 
