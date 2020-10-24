@@ -16,7 +16,7 @@
 
 
 
-### [聚缘阁禁闻导航](http://weibo.ws/ReEcxd)
+### [聚缘阁禁闻导航](https://x.co/2244)
 
 ### [动态网加密入口](https://x.co/zh999)
 
