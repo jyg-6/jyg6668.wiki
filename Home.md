@@ -18,17 +18,17 @@
 
 ### [聚缘阁禁闻导航](https://x.co/zh999)
 
-### [动态网加密入口](https://x.co/2355)
+### [动态网加密入口](http://u7.gaher.cf/dtw/rree/e3334g)
 
-### [新唐人高速入口](https://x.co/3824)
+### [新唐人高速入口](http://u7.gaher.cf/dtw/rree/e5g)
 
-### [大纪元高速入口](https://x.co/2244)
+### [大纪元高速入口](http://u7.gaher.cf/dtw/rree/e7g)
 
-### [明慧网高速入口](https://f5.zaqwc.ml/td/hao/t3t)
+### [明慧网高速入口](http://u7.gaher.cf/dtw/rree/e3g)
 
-### [退党网高速入口](https://f5.zaqwc.ml/td/hao/t8t)
+### [退党网高速入口](http://u7.gaher.cf/dtw/rree/e8g)
 
-### [禁闻网高速入口](https://f5.zaqwc.ml/td/hao/t16t)
+### [禁闻网高速入口](http://u7.gaher.cf/dtw/rree/e16g)
 
 ***
 
