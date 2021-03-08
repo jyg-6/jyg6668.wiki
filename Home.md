@@ -18,17 +18,17 @@
 
 ### [聚缘阁禁闻导航](http://hao.2we2.gq/2)
 
-### [动态网加密入口](http://da1.cwr4.cf/d2/rree/e3334g)
+### [动态网加密入口](http://da2.cwr4.cf/d1/rree/e3334g)
 
-### [新唐人高速入口](http://da1.cwr4.cf/d2/rree/e5g)
+### [新唐人高速入口](http://da2.cwr4.cf/d1/rree/e5g)
 
-### [大纪元高速入口](http://da1.cwr4.cf/d2/rree/e7g)
+### [大纪元高速入口](http://da2.cwr4.cf/d1/rree/e7g)
 
-### [明慧网高速入口](http://da1.cwr4.cf/d2/rree/e3g)
+### [明慧网高速入口](http://da2.cwr4.cf/d1/rree/e3g)
 
-### [退党网高速入口](http://da1.cwr4.cf/d2/rree/e8g)
+### [退党网高速入口](http://da2.cwr4.cf/d1/rree/e8g)
 
-### [禁闻网高速入口](http://da1.cwr4.cf/d2/rree/e16g)
+### [禁闻网高速入口](http://da2.cwr4.cf/d1/rree/e16g)
 
 ***
 
