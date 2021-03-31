@@ -20,17 +20,17 @@
 
 ### [聚缘阁禁闻导航](http://at.gaher.tk/2)
 
-### [动态网加密入口](http://da2.cwr4.cf/d1/uuu/u3334g)
+### [动态网加密入口](http://da2.cwr4.cf/d1/aaa/u3334g)
 
-### [新唐人高速入口](http://da2.cwr4.cf/d1/uuu/u5g)
+### [新唐人高速入口](http://da2.cwr4.cf/d1/aaa/u5g)
 
-### [大纪元高速入口](http://da2.cwr4.cf/d1/uuu/u7g)
+### [大纪元高速入口](http://da2.cwr4.cf/d1/aaa/u7g)
 
-### [明慧网高速入口](http://da2.cwr4.cf/d1/uuu/e3u)
+### [明慧网高速入口](http://da2.cwr4.cf/d1/aaa/e3u)
 
-### [退党网高速入口](http://da2.cwr4.cf/d1/uuu/e8u)
+### [退党网高速入口](http://da2.cwr4.cf/d1/aaa/e8u)
 
-### [禁闻网高速入口](http://da2.cwr4.cf/d1/uuu/e16u)
+### [禁闻网高速入口](http://da2.cwr4.cf/d1/aaa/e16u)
 
 ***
 
