@@ -20,17 +20,17 @@
 
 ### [聚缘阁禁闻导航](http://125.cnr6.tk/2)
 
-### [动态网加密入口](http://411.aqqw.ga/x5/geee/u3334g)
+### [动态网加密入口](http://411.aqqw.ga/a2/gccc/u3334g)
 
-### [新唐人高速入口](http://411.aqqw.ga/x5/wwee/e5g)
+### [新唐人高速入口](http://411.aqqw.ga/a2/wwccc/g5g)
 
-### [大纪元高速入口](http://411.aqqw.ga/x5/tteeu/u7g)
+### [大纪元高速入口](http://411.aqqw.ga/a2/tccu/g7g)
 
-### [明慧网高速入口](http://411.aqqw.ga/x5/rrf/e3u)
+### [明慧网高速入口](http://411.aqqw.ga/a2/rrfcc/e3u)
 
-### [退党网高速入口](http://411.aqqw.ga/x5/tt/e8g)
+### [退党网高速入口](http://411.aqqw.ga/a2/ttcc/e8g)
 
-### [禁闻网高速入口](http://411.aqqw.ga/x5/yy/g16u)
+### [禁闻网高速入口](http://411.aqqw.ga/a2/ycc/g16u)
 
 ***
 
