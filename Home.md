@@ -20,11 +20,11 @@
 
 ### [聚缘阁禁闻导航](http://8u.c33e.ml/2)
 
-### [动态网加密入口](http://a2.hheer.cf/t2/hao/e444t)
+### [动态网加密入口](http://a2.ca.csgoit.com.np/t2/hao/e444t)
 
-### [新唐人高速入口](http://a2.hheer.cf/t2/hao/e5t)
+### [新唐人高速入口](http://a2.ca.csgoit.com.np/t2/hao/e5t)
 
-### [大纪元高速入口](http://a2.hheer.cf/t2/hao/e7t)
+### [大纪元高速入口](http://a2.ca.csgoit.com.np/t2/hao/e7t)
 
 ### [明慧网高速入口](http://a1.guuj.cf/a2/fffcc/e3u)
 
