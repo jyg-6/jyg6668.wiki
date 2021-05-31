@@ -20,17 +20,17 @@
 
 ### [聚缘阁禁闻导航](http://8u.c33e.ml/2)
 
-### [动态网加密入口](http://a2.ca.csgoit.com.np/t2/hao/e444t)
+### [动态网加密入口](http://a3.ca.csgoit.com.np/t2/hao/e444t)
 
-### [新唐人高速入口](http://a2.ca.csgoit.com.np/t2/hao/e5t)
+### [新唐人高速入口](http://a3.ca.csgoit.com.np/t2/hao/e5t)
 
-### [大纪元高速入口](http://a2.ca.csgoit.com.np/t2/hao/e7t)
+### [大纪元高速入口](http://a3.ca.csgoit.com.np/t2/hao/e7t)
 
-### [明慧网高速入口](http://a1.guuj.cf/a2/fffcc/e3u)
+### [明慧网高速入口](http://a3.guuj.cf/a2/fffcc/e3u)
 
-### [退党网高速入口](http://a1.guuj.cf/a2/tffc/e8g)
+### [退党网高速入口](http://a3.guuj.cf/a2/tffc/e8g)
 
-### [禁闻网高速入口](http://a1.guuj.cf/a2/bbbr/g16u)
+### [禁闻网高速入口](http://a3.guuj.cf/a2/bbbr/g16u)
 
 ***
 
