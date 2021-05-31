@@ -26,11 +26,11 @@
 
 ### [大纪元高速入口](http://bb.ca.csgoit.com.np/t2/hao/e7t)
 
-### [明慧网高速入口](http://e3e.guuj.cf/a2/fffcc/e3u)
+### [明慧网高速入口](http://aa.ca.csgoit.com.np/t2/hao/e3t)
 
-### [退党网高速入口](http://a3aa.guuj.cf/a2/tffc/e8g)
+### [退党网高速入口](http://aa.ca.csgoit.com.np/t2/hao/e8t)
 
-### [禁闻网高速入口](http://a3aw.guuj.cf/a2/bbbr/g16u)
+### [禁闻网高速入口](http://aa.ca.csgoit.com.np/t2/hao/e16t)
 
 ***
 
