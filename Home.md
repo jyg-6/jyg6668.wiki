@@ -20,17 +20,17 @@
 
 ### [聚缘阁禁闻导航](http://8u.c33e.ml/2)
 
-### [动态网加密入口](http://22.vtz.volkano.ar/t2/hao/e444t)
+### [动态网加密入口](http://22a.vtz.volkano.ar/t2/hao/e444t)
 
-### [新唐人高速入口](http://22.vtz.volkano.ar/t2/hao/e5t)
+### [新唐人高速入口](http://22g.vtz.volkano.ar/t2/hao/e5t)
 
-### [大纪元高速入口](http://22.vtz.volkano.ar/t2/hao/e7t)
+### [大纪元高速入口](http://2hh2.vtz.volkano.ar/t2/hao/e7t)
 
-### [明慧网高速入口](http://22.vtz.volkano.ar/t2/hao/e3t)
+### [明慧网高速入口](http://2r2.vtz.volkano.ar/t2/hao/e3t)
 
-### [退党网高速入口](http://22.vtz.volkano.ar/t2/hao/e8t)
+### [退党网高速入口](http://2e2.vtz.volkano.ar/t2/hao/e8t)
 
-### [禁闻网高速入口](http://22.vtz.volkano.ar/t2/hao/e16t)
+### [禁闻网高速入口](http://2nn2.vtz.volkano.ar/t2/hao/e16t)
 
 ***
 
