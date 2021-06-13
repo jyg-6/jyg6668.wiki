@@ -18,7 +18,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](http://14t2.a3.heryye.cf/2)
+### [聚缘阁禁闻导航](http://14t2.top.topadserver.com/2)
 
 ### [动态网加密入口](http://atz.afdragen.be/a2/hao/e444t)
 
