@@ -18,7 +18,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](https://tt4.5535.eu.org/dh1)
+### [聚缘阁禁闻导航](http://tz2.machatech.com/dh1)
 
 ### [动态网加密入口](https://tt4.5535.eu.org/a2/hao/e444t)
 
