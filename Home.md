@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://2u.5261r.xyz/tv)
+### [聚缘阁视频网](http://t6.juya.xyz/tv)
 
-### [聚缘阁禁闻导航](http://y1.pwlew.gq/dh1)
+### [聚缘阁禁闻导航](http://t6.juya.xyz/dh1)
 
-### [动态网加密入口](http://2u.5261r.xyz/a2/hao/e444t)
+### [动态网加密入口](http://t6.juya.xyz/a2/hao/e444t)
 
-### [新唐人高速入口](http://2u.5261r.xyz/a2/hao/e5t)
+### [新唐人高速入口](http://t6.juya.xyz/a2/hao/e5t)
 
-### [大纪元高速入口](http://2u.5261r.xyz/a2/hao/e7t)
+### [大纪元高速入口](http://t6.juya.xyz/a2/hao/e7t)
 
-### [明慧网高速入口](http://2u.5261r.xyz/a2/hao/e3t)
+### [明慧网高速入口](http://t6.juya.xyz/a2/hao/e3t)
 
-### [退党网高速入口](http://2u.5261r.xyz/a2/hao/e8t)
+### [退党网高速入口](http://t6.juya.xyz/a2/hao/e8t)
 
-### [禁闻网高速入口](http://2u.5261r.xyz/a2/hao/e16t)
+### [禁闻网高速入口](http://t6.juya.xyz/a2/hao/e16t)
 
 ***
 
