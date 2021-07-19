@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://tz.wiminin.be/tv)
+### [聚缘阁视频网](http://dtz.dileno.com.br/tv)
 
-### [聚缘阁禁闻导航](http://tz.wiminin.be/dh1)
+### [聚缘阁禁闻导航](http://dtz.dileno.com.br/dh1)
 
-### [动态网加密入口](http://ty.fawwa.xyz/a1/zzz/f444t)
+### [动态网加密入口](http://dtz.dileno.com.br/a1/zzz/f444t)
 
-### [新唐人高速入口](http://ty.fawwa.xyz/a1/zzz/f5t)
+### [新唐人高速入口](http://dtz.dileno.com.br/a1/zzz/f5t)
 
-### [大纪元高速入口](http://ty.fawwa.xyz/a1/zzz/f7t)
+### [大纪元高速入口](http://dtz.dileno.com.br/a1/zzz/f7t)
 
-### [明慧网高速入口](http://ty.fawwa.xyz/a1/zzz/f3t)
+### [明慧网高速入口](http://dtz.dileno.com.br/a1/zzz/f3t)
 
-### [退党网高速入口](http://ty.fawwa.xyz/a1/zzz/f8t)
+### [退党网高速入口](http://dtz.dileno.com.br/a1/zzz/f8t)
 
-### [禁闻网高速入口](http://ty.fawwa.xyz/a1/zzz/e16f)
+### [禁闻网高速入口](http://dtz.dileno.com.br/a1/zzz/e16f)
 
 ***
 
