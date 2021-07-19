@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://1ss81.dtz.dileno.com.br/tv)
+### [聚缘阁视频网](http://1yy.dtz.dileno.com.br/tv)
 
-### [聚缘阁禁闻导航](http://ys8sy.dtz.dileno.com.br/dh1)
+### [聚缘阁禁闻导航](http://yny.dtz.dileno.com.br/dh1)
 
-### [动态网加密入口](http://yys8st.dtz.dileno.com.br/a1/zzz/f444t)
+### [动态网加密入口](http://yot.dtz.dileno.com.br/a1/zzz/f444t)
 
-### [新唐人高速入口](http://66ss685.dtz.dileno.com.br/a1/zzz/f5t)
+### [新唐人高速入口](http://6y85.dtz.dileno.com.br/a1/zzz/f5t)
 
-### [大纪元高速入口](http://rrssr8t.dtz.dileno.com.br/a1/zzz/f7t)
+### [大纪元高速入口](http://rjj.dtz.dileno.com.br/a1/zzz/f7t)
 
-### [明慧网高速入口](http://ttss8y.dtz.dileno.com.br/a1/zzz/f3t)
+### [明慧网高速入口](http://ttrr.dtz.dileno.com.br/a1/zzz/f3t)
 
-### [退党网高速入口](http://rtsst8u.dtz.dileno.com.br/a1/zzz/f8t)
+### [退党网高速入口](http://77.dtz.dileno.com.br/a1/zzz/f8t)
 
-### [禁闻网高速入口](http://tt6s8s5.dtz.dileno.com.br/a1/zzz/e16f)
+### [禁闻网高速入口](http://tooo.dtz.dileno.com.br/a1/zzz/e16f)
 
 ***
 
