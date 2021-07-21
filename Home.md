@@ -21,17 +21,17 @@
 
 ### [聚缘阁禁闻导航](https://morning-lab-4e40.f32.workers.dev/dh1)
 
-### [动态网加密入口](http://tg.juyd.xyz/a1/zzza/f444t)
+### [动态网加密入口](https://morning-lab-4e40.f32.workers.dev/a1/zea/f444t)
 
-### [新唐人高速入口](http://tg.juyd.xyz/a1/zzza/f5t)
+### [新唐人高速入口](https://morning-lab-4e40.f32.workers.dev/a1/zwza/f5t)
 
-### [大纪元高速入口](http://tg.juyd.xyz/a1/zzza/f7t)
+### [大纪元高速入口](https://morning-lab-4e40.f32.workers.dev/a1/zbba/f7t)
 
-### [明慧网高速入口](http://tg.juyd.xyzr/a1/zzza/f3t)
+### [明慧网高速入口](https://morning-lab-4e40.f32.workers.dev/a1/zssza/f3t)
 
-### [退党网高速入口](http://tg.juyd.xyz/a1/zzza/f8t)
+### [退党网高速入口](https://morning-lab-4e40.f32.workers.dev/a1/eea/f8t)
 
-### [禁闻网高速入口](http://tg.juyd.xyz/a1/zzza/e16f)
+### [禁闻网高速入口](https://morning-lab-4e40.f32.workers.dev/a1/eeza/e16f)
 
 ***
 
