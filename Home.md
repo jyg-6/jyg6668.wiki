@@ -17,9 +17,9 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://tg.juyd.xyz/tv)
+### [聚缘阁视频网](https://morning-lab-4e40.f32.workers.dev/tv)
 
-### [聚缘阁禁闻导航](http://tg.juyd.xyz/dh1)
+### [聚缘阁禁闻导航](https://morning-lab-4e40.f32.workers.dev/dh1)
 
 ### [动态网加密入口](http://tg.juyd.xyz/a1/zzza/f444t)
 
