@@ -17,7 +17,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://aaa.yjtz99.jaime.ch/tv)
+### [聚缘阁视频网](http://aaa.jtz99.jaime.ch/tv)
 
 ### [聚缘阁禁闻导航](http://aaa.jtz99.jaime.ch/dh1)
 
