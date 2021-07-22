@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://aaa.jtz99.jaime.ch/tv)
+### [聚缘阁视频网](http://aaa5.jtz99.jaime.ch/tv)
 
-### [聚缘阁禁闻导航](http://aaa.jtz99.jaime.ch/dh1)
+### [聚缘阁禁闻导航](http://aaa5.jtz99.jaime.ch/dh1)
 
-### [动态网加密入口](http://aaa.jtz99.jaime.ch/a1/zea/f444t)
+### [动态网加密入口](http://aaa4.jtz99.jaime.ch/a1/zea/f444t)
 
-### [新唐人高速入口](http://aaa.jtz99.jaime.ch/a1/zwza/f5t)
+### [新唐人高速入口](http://aaa4.jtz99.jaime.ch/a1/zwza/f5t)
 
-### [大纪元高速入口](http://aaa.jtz99.jaime.ch/a1/zbba/f7t)
+### [大纪元高速入口](http://aaa8.jtz99.jaime.ch/a1/zbba/f7t)
 
-### [明慧网高速入口](http://aaa.jtz99.jaime.ch/a1/zssza/f3t)
+### [明慧网高速入口](http://aaa8.jtz99.jaime.ch/a1/zssza/f3t)
 
-### [退党网高速入口](http://aaa.jtz99.jaime.ch/a1/eea/f8t)
+### [退党网高速入口](http://aaa22.jtz99.jaime.ch/a1/eea/f8t)
 
-### [禁闻网高速入口](http://aaa.jtz99.jaime.ch/a1/eeza/e16f)
+### [禁闻网高速入口](http://aaa2d.jtz99.jaime.ch/a1/eeza/e16f)
 
 ***
 
