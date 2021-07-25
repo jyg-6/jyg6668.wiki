@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://t2.maa.miketsang.info/tv)
+### [聚缘阁视频网](http://t2a.maa.miketsang.info/tv)
 
-### [聚缘阁禁闻导航](http://t2.maa.miketsang.info/dh1)
+### [聚缘阁禁闻导航](http://ta2.maa.miketsang.info/dh1)
 
-### [动态网加密入口](http://t2.maa.miketsang.info/a1/eea/f444t)
+### [动态网加密入口](http://th2.maa.miketsang.info/a1/eea/f444t)
 
-### [新唐人高速入口](http://t2.maa.miketsang.info/a1/eeza/f5t)
+### [新唐人高速入口](http://t2e.maa.miketsang.info/a1/eeza/f5t)
 
-### [大纪元高速入口](http://t2.maa.miketsang.info/a1/eeba/f7t)
+### [大纪元高速入口](http://tn2.maa.miketsang.info/a1/eeba/f7t)
 
-### [明慧网高速入口](http://t2.maa.miketsang.info/a1/eesza/f3t)
+### [明慧网高速入口](http://t2q.maa.miketsang.info/a1/eesza/f3t)
 
-### [退党网高速入口](http://t2.maa.miketsang.info/a1/eww/f8t)
+### [退党网高速入口](http://t2b.maa.miketsang.info/a1/eww/f8t)
 
-### [禁闻网高速入口](http://t2.00069.cn/a1/gga/e16f)
+### [禁闻网高速入口](http://t2m.00069.cn/a1/gga/e16f)
 
 ***
 
