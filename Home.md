@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://t2ea.maa.miketsang.info/tv)
+### [聚缘阁视频网](http://t2ea.aup.anarchyrules.info/tv)
 
-### [聚缘阁禁闻导航](http://tba2.maa.miketsang.info/dh1)
+### [聚缘阁禁闻导航](http://tba2.aup.anarchyrules.info/dh1)
 
-### [动态网加密入口](http://thbbw2.maa.miketsang.info/a1/eea/f444t)
+### [动态网加密入口](http://thbbw2.aup.anarchyrules.info/a1/eea/f444t)
 
-### [新唐人高速入口](http://t2eew.maa.miketsang.info/a1/eeza/f5t)
+### [新唐人高速入口](http://t2eew.aup.anarchyrules.info/a1/eeza/f5t)
 
-### [大纪元高速入口](http://tn52.maa.miketsang.info/a1/eeba/f7t)
+### [大纪元高速入口](http://tn52.aup.anarchyrules.info/a1/eeba/f7t)
 
-### [明慧网高速入口](http://t2q6.maa.miketsang.info/a1/eesza/f3t)
+### [明慧网高速入口](http://t2q6.aup.anarchyrules.info/a1/eesza/f3t)
 
-### [退党网高速入口](http://t2b6.maa.miketsang.info/a1/eww/f8t)
+### [退党网高速入口](http://t2b6.aup.anarchyrules.info/a1/eww/f8t)
 
-### [禁闻网高速入口](http://t2m3.00069.cn/a1/gga/e16f)
+### [禁闻网高速入口](http://t2m3.aup.anarchyrules.info/a1/gga/e16f)
 
 ***
 
