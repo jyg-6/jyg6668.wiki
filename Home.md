@@ -17,21 +17,23 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://tbb.aup.anarchyrules.info/tv)
+### [聚缘阁视频网](http://t7a7.ftz.fikriala.com/tv)
 
-### [聚缘阁禁闻导航](http://trrr.aup.anarchyrules.info/dh1)
 
-### [动态网加密入口](http://thaa2.aup.anarchyrules.info/a1/eea/f444t)
+### [聚缘阁禁闻导航](http://st7a7.ftz.fikriala.com/dh1)
 
-### [新唐人高速入口](http://tyyy.aup.anarchyrules.info/a1/eeza/f5t)
 
-### [大纪元高速入口](http://t333.aup.anarchyrules.info/a1/eeba/f7t)
+### [动态网加密入口](http://w7b7.ftz.fikriala.com/a2/zzz/f444t)
 
-### [明慧网高速入口](http://t255.aup.anarchyrules.info/a1/eesza/f3t)
+### [新唐人高速入口](http://t5b5.ftz.fikriala.com/a2/zzz/f5t)
 
-### [退党网高速入口](http://t222.aup.anarchyrules.info/a1/eww/f8t)
+### [大纪元高速入口](http://te76.ftz.fikriala.com/a2/zzz/f7t)
 
-### [禁闻网高速入口](http://t777.aup.anarchyrules.info/a1/gga/e16f)
+### [明慧网高速入口](http://t47e7.ftz.fikriala.com/a2/zzz/f3t)
+
+### [退党网高速入口](http://t2syy.ftz.fikriala.com/a2/zzz/f8t)
+
+### [禁闻网高速入口](http://t93355.ftz.fikriala.com/a2/zzz/e16f)
 
 ***
 
