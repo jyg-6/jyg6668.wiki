@@ -17,23 +17,23 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://nn7.ktt.kh-klosterneuburg.at/tv)
+### [聚缘阁视频网](http://n1nq7.ktt.kh-klosterneuburg.at/tv)
 
 
-### [聚缘阁禁闻导航](http://nna7.ktt.kh-klosterneuburg.at/dh1)
+### [聚缘阁禁闻导航](http://nn337.ktt.kh-klosterneuburg.at/dh1)
 
 
-### [动态网加密入口](http://w7nn.ktt.kh-klosterneuburg.at/a62/zzz/f444t)
+### [动态网加密入口](http://w7n4n.ktt.kh-klosterneuburg.at/a62/zzz/f444t)
 
-### [新唐人高速入口](http://tff5.ktt.kh-klosterneuburg.at/a62/zzz/f5t)
+### [新唐人高速入口](http://tff45.ktt.kh-klosterneuburg.at/a62/zzz/f5t)
 
-### [大纪元高速入口](http://fff6.ktt.kh-klosterneuburg.at/a62/zzz/f7t)
+### [大纪元高速入口](http://ff4f6.ktt.kh-klosterneuburg.at/a62/zzz/f7t)
 
-### [明慧网高速入口](http://twwe7.ktt.kh-klosterneuburg.at/a62/zzz/f3t)
+### [明慧网高速入口](http://tw4we7.ktt.kh-klosterneuburg.at/a62/zzz/f3t)
 
-### [退党网高速入口](http://hhyy.ktt.kh-klosterneuburg.at/a62/zzz/f8t)
+### [退党网高速入口](http://hh4yy.ktt.kh-klosterneuburg.at/a62/zzz/f8t)
 
-### [禁闻网高速入口](http://t4445.ktt.kh-klosterneuburg.at/a62/zzz/e16f)
+### [禁闻网高速入口](http://t44h45.ktt.kh-klosterneuburg.at/a62/zzz/e16f)
 
 ***
 
