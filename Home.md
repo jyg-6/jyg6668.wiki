@@ -23,17 +23,17 @@
 ### [聚缘阁禁闻导航](http://nn337.d1.djcbenjamin.com/dh1)
 
 
-### [动态网加密入口](http://w7n4n.d1.djcbenjamin.com/a62/zzz/f444t)
+### [动态网加密入口](http://b3.brightpearlhk.org/3/zzz/f444t)
 
-### [新唐人高速入口](http://tff45.d1.djcbenjamin.com/a62/zzz/f5t)
+### [新唐人高速入口](http://b3.brightpearlhk.org/3/zzz/f5t)
 
-### [大纪元高速入口](http://ff4f6.d1.djcbenjamin.com/a62/zzz/f7t)
+### [大纪元高速入口](http://b3.brightpearlhk.org/3/zzz/f7t)
 
-### [明慧网高速入口](http://tw4we7.d1.djcbenjamin.com/a62/zzz/f3t)
+### [明慧网高速入口](http://b3.brightpearlhk.org/3/zzz/f3t)
 
-### [退党网高速入口](http://hh4yy.d1.djcbenjamin.com/a62/zzz/f8t)
+### [退党网高速入口](http://b3.brightpearlhk.org/3/zzz/f8t)
 
-### [禁闻网高速入口](http://t44h45.d1.djcbenjamin.com/a62/zzz/e16f)
+### [禁闻网高速入口](http://b3.brightpearlhk.org/3/zzz/e16f)
 
 ***
 
