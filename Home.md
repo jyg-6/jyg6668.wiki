@@ -17,10 +17,10 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://n1nq7.d1.djcbenjamin.com/tv)
+### [聚缘阁视频网](http://b3.brightpearlhk.org/v)
 
 
-### [聚缘阁禁闻导航](http://nn337.d1.djcbenjamin.com/dh1)
+### [聚缘阁禁闻导航](http://b3.brightpearlhk.org/h1)
 
 
 ### [动态网加密入口](http://b3.brightpearlhk.org/3/zzz/f444t)
