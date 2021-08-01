@@ -17,7 +17,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://b3.brightpearlhk.org/v)
+### [聚缘阁视频网](http://b3.brightpearlhk.org/v1)
 
 
 ### [聚缘阁禁闻导航](http://b3.brightpearlhk.org/h1)
