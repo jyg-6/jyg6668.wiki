@@ -17,24 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://b3.brightpearlhk.org/v1)
+### [聚缘阁视频网](http://br1.as2.afengenharia.com/tv)
 
+### [聚缘阁禁闻导航](http://ba1.as2.afengenharia.com/h1)
 
-### [聚缘阁禁闻导航](http://b3.brightpearlhk.org/h1)
+### [动态网加密入口](http://bw1.as2.afengenharia.com/a61/hao/e555f)
 
+### [新唐人高速入口](http://be1.as2.afengenharia.com/a61/hao/e5f)
 
-### [动态网加密入口](http://b3.brightpearlhk.org/3/zzz/f444t)
+### [大纪元高速入口](http://b331.as2.afengenharia.com/a61/yyy/f7t)
 
-### [新唐人高速入口](http://b3.brightpearlhk.org/3/zzz/f5t)
+### [明慧网高速入口](http://bee21.as2.afengenharia.com/a61/ooo/f3t)
 
-### [大纪元高速入口](http://b3.brightpearlhk.org/3/zzz/f7t)
+### [退党网高速入口](http://b1eee.as2.afengenharia.com/a61/uuu/f8t)
 
-### [明慧网高速入口](http://b3.brightpearlhk.org/3/zzz/f3t)
-
-### [退党网高速入口](http://b3.brightpearlhk.org/3/zzz/f8t)
-
-### [禁闻网高速入口](http://b3.brightpearlhk.org/3/zzz/e16f)
-
+### [禁闻网高速入口](http://bnnn1.as2.afengenharia.com/a61/ppp/e16f)
 ***
 
 
