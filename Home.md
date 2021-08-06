@@ -21,17 +21,17 @@
 
 ### [聚缘阁禁闻导航](http://ba1.as2.afengenharia.com/h1)
 
-### [动态网加密入口](http://bw1.nuaa.niyari.org/a62/hao/e5535f)
+### [动态网加密入口](http://b661.nuaa.niyari.org/a62/hao/e5535f)
 
-### [新唐人高速入口](http://be1.nuaa.niyari.org/a62/hao/e5f)
+### [新唐人高速入口](http://b3312.nuaa.niyari.org/a62/hao/e5f)
 
-### [大纪元高速入口](http://b331.nuaa.niyari.org/a62/yyy/f7t)
+### [大纪元高速入口](http://bnnn1.nuaa.niyari.org/a62/yyy/f7t)
 
-### [明慧网高速入口](http://bee21.nuaa.niyari.org/a62/ooo/f3t)
+### [明慧网高速入口](http://rrr1.nuaa.niyari.org/a62/ooo/f3t)
 
-### [退党网高速入口](http://b1eee.nuaa.niyari.org/a62/uuu/f8t)
+### [退党网高速入口](http://b1jjje.nuaa.niyari.org/a62/uuu/f8t)
 
-### [禁闻网高速入口](http://bnnn1.nuaa.niyari.org/a62/ppp/e16f)
+### [禁闻网高速入口](http://b665n1.nuaa.niyari.org/a62/ppp/e16f)
 
 ***
 
