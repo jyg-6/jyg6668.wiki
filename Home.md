@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://br1.as2.afengenharia.com/tv)
+### [聚缘阁视频网](http://baa1.as2.afengenharia.com/tv)
 
-### [聚缘阁禁闻导航](http://ba1.as2.afengenharia.com/h1)
+### [聚缘阁禁闻导航](http://ggge.as2.afengenharia.com/h1)
 
-### [动态网加密入口](http://b661.ktt5.k4gsl.org/a62/hao/e5535f)
+### [动态网加密入口](http://nnnr.ktt5.k4gsl.org/a62/hao/e5535f)
 
-### [新唐人高速入口](http://b3312.ktt5.k4gsl.org/a62/hao/e5f)
+### [新唐人高速入口](http://bwww3.ktt5.k4gsl.org/a62/hao/e5f)
 
-### [大纪元高速入口](http://bnnn1.ktt5.k4gsl.org/a62/yyy/f7t)
+### [大纪元高速入口](http://bwww3h.ktt5.k4gsl.org/a62/yyy/f7t)
 
-### [明慧网高速入口](http://rrr1.ktt5.k4gsl.org/a62/ooo/f3t)
+### [明慧网高速入口](http://rww1.ktt5.k4gsl.org/a62/ooo/f3t)
 
-### [退党网高速入口](http://b1jjje.ktt5.k4gsl.org/a62/uuu/f8t)
+### [退党网高速入口](http://b666je.ktt5.k4gsl.org/a62/uuu/f8t)
 
-### [禁闻网高速入口](http://b665n1.ktt5.k4gsl.org/a62/ppp/e16f)
+### [禁闻网高速入口](http://byyyn1.ktt5.k4gsl.org/a62/ppp/e16f)
 
 ***
 
