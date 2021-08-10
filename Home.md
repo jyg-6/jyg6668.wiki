@@ -23,15 +23,15 @@
 
 ### [动态网加密入口](http://ii4.imog.info/a62/rro/e555f)
 
-### [新唐人高速入口](http://imog.info/a62/rrf/e5f)
+### [新唐人高速入口](http://ii4.imog.info/a62/rrf/e5f)
 
-### [大纪元高速入口](http://imog.info/a62/bbby/f7t)
+### [大纪元高速入口](http://ii4.imog.info/a62/bbby/f7t)
 
-### [明慧网高速入口](http://imog.info/a62/onnn/f3t)
+### [明慧网高速入口](http://ii4.imog.info/a62/onnn/f3t)
 
 ### [退党网高速入口](http://ii4.imog.info/a62/ooo/f8t)
 
-### [禁闻网高速入口](http://imog.info/a62/xxx/e16f)
+### [禁闻网高速入口](http://ii4.imog.info/a62/xxx/e16f)
 
 ***
 
