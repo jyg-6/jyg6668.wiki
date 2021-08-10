@@ -23,9 +23,9 @@
 
 ### [动态网加密入口](http://sf.sorteio.pt/rro/e555f)
 
-### [新唐人高速入口](http://sf.sorteio.pt/rrf/e5f)
+### [新唐人高速入口](http://abc.authr.ca/rrf/e5f)
 
-### [大纪元高速入口](http://sf.sorteio.pt/bbby/f7t)
+### [大纪元高速入口](http://abc.authr.ca/bbby/f7t)
 
 ### [明慧网高速入口](http://abc.authr.ca/onnn/f3t)
 
