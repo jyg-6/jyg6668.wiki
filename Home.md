@@ -17,9 +17,6 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://ii4.imog.info/tv)
-
-### [聚缘阁禁闻导航](http://ii4.imog.info/h1)
 
 ### [动态网加密入口](http://esa.estudioloop.com.br/rro/e555f)
 
