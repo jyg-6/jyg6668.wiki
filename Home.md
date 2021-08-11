@@ -21,17 +21,17 @@
 
 ### [聚缘阁禁闻导航](http://ii4.imog.info/h1)
 
-### [动态网加密入口](http://sf.sorteio.pt/rro/e555f)
+### [动态网加密入口](http://esa.estudioloop.com.br/rro/e555f)
 
-### [新唐人高速入口](http://abc.authr.ca/rrf/e5f)
+### [新唐人高速入口](http://esa.estudioloop.com.br/rrf/e5f)
 
-### [大纪元高速入口](http://abc.authr.ca/bbby/f7t)
+### [大纪元高速入口](http://esa.estudioloop.com.br/bbby/f7t)
 
-### [明慧网高速入口](http://abc.authr.ca/onnn/f3t)
+### [明慧网高速入口](http://esa.estudioloop.com.br/onnn/f3t)
 
-### [退党网高速入口](http://abc.authr.ca/ooo/f8t)
+### [退党网高速入口](http://esa.estudioloop.com.br/ooo/f8t)
 
-### [禁闻网高速入口](http://abc.authr.ca/xxx/e16f)
+### [禁闻网高速入口](http://esa.estudioloop.com.br/xxx/e16f)
 
 ***
 
