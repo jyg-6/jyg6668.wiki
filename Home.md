@@ -18,17 +18,17 @@
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](http://c66c.curlfan.xyz/dtt/e555f)
+### [动态网加密入口](http://wr.wretchedghost.com/dtt/e778u)
 
-### [新唐人高速入口](http://c66c.curlfan.xyz/dgg/e5f)
+### [新唐人高速入口](http://wr.wretchedghost.com/dgg/e5f)
 
-### [大纪元高速入口](http://c66c.curlfan.xyz/ssc/f7t)
+### [大纪元高速入口](http://wr.wretchedghost.com/ssc/f7o)
 
-### [明慧网高速入口](http://c66c.curlfan.xyz/com/f3t)
+### [明慧网高速入口](http://wr.wretchedghost.com/com/f3o)
 
-### [退党网高速入口](http://c66c.curlfan.xyz/bbs/f8t)
+### [退党网高速入口](http://wr.wretchedghost.com/bbs/f8u)
 
-### [禁闻网高速入口](http://c66c.curlfan.xyz/upp/e16f)
+### [禁闻网高速入口](http://wr.wretchedghost.com/upp/e16u)
 
 ***
 
