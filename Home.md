@@ -18,17 +18,17 @@
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](http://b6b.bnk.li/rro/e555f)
+### [动态网加密入口](http://ca.catlift.com.ar/rro/e555f)
 
-### [新唐人高速入口](http://b6b.bnk.li/rrf/e5f)
+### [新唐人高速入口](http://ca.catlift.com.ar/rrf/e5f)
 
-### [大纪元高速入口](http://b6b.bnk.li/bbby/f7t)
+### [大纪元高速入口](http://ca.catlift.com.ar/bby/f7t)
 
-### [明慧网高速入口](http://b6b.bnk.li/onnn/f3t)
+### [明慧网高速入口](http://ca.catlift.com.ar/onnn/f3t)
 
-### [退党网高速入口](http://b6b.bnk.li/ooo/f8t)
+### [退党网高速入口](http://ca.catlift.com.ar/ooo/f8t)
 
-### [禁闻网高速入口](http://b6b.bnk.li/xxx/e16f)
+### [禁闻网高速入口](http://ca.catlift.com.ar/xxx/e16f)
 
 ***
 
