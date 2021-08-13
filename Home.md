@@ -18,17 +18,17 @@
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](https://ste99.fei99.workers.dev/hao/e333t)
+### [动态网加密入口](https://tz4.fei99.workers.dev/hao/e333t)
 
-### [新唐人高速入口](https://ste99.fei99.workers.dev/dgg/e5f)
+### [新唐人高速入口](https://tz4.fei99.workers.dev/dgg/e5f)
 
-### [大纪元高速入口](https://ste99.fei99.workers.dev/ssc/f7o)
+### [大纪元高速入口](https://tz4.fei99.workers.dev/ssc/f7o)
 
-### [明慧网高速入口](https://ste99.fei99.workers.dev/com/f3o)
+### [明慧网高速入口](https://tz4.fei99.workers.dev/com/f3o)
 
-### [退党网高速入口](https://ste99.fei99.workers.dev/bbs/f8u)
+### [退党网高速入口](https://tz4.fei99.workers.dev/bbs/f8u)
 
-### [禁闻网高速入口](https://ste99.fei99.workers.dev/upp/e16u)
+### [禁闻网高速入口](https://tz4.fei99.workers.dev/upp/e16u)
 
 ***
 
