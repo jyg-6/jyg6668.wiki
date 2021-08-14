@@ -17,6 +17,8 @@
 
 一键点击 轻松翻墙
 
+### [聚缘阁禁闻导航](https://jygdh.fei99.workers.dev/)
+
 ### [聚缘阁视频网](https://holy-moon-51d2.254oij.workers.dev)
 
 ### [动态网加密入口](https://square-king-9b01.gaew3.workers.dev/hao/e333t)
