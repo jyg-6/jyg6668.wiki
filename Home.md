@@ -19,17 +19,17 @@
 
 ### [聚缘阁视频网](https://holy-moon-51d2.254oij.workers.dev)
 
-### [动态网加密入口](https://patient-math-d6b3.fwtg3.workers.dev/hao/e333t)
+### [动态网加密入口](https://square-king-9b01.gaew3.workers.dev/hao/e333t)
 
-### [新唐人高速入口](https://divine-union-9949.rebeccalane27.workers.dev/dgg/e5f)
+### [新唐人高速入口](https://square-king-9b01.gaew3.workers.dev/dgg/e5f)
 
-### [大纪元高速入口](https://patient-math-d6b3.fwtg3.workers.dev/ssc/f7o)
+### [大纪元高速入口](https://square-king-9b01.gaew3.workers.dev/ssc/f7o)
 
-### [明慧网高速入口](https://patient-math-d6b3.fwtg3.workers.dev/com/f3o)
+### [明慧网高速入口](https://square-king-9b01.gaew3.workers.dev/com/f3o)
 
-### [退党网高速入口](https://patient-math-d6b3.fwtg3.workers.dev/bbs/f8u)
+### [退党网高速入口](https://square-king-9b01.gaew3.workers.dev/bbs/f8u)
 
-### [禁闻网高速入口](https://patient-math-d6b3.fwtg3.workers.dev/upp/e16u)
+### [禁闻网高速入口](https://square-king-9b01.gaew3.workers.dev/upp/e16u)
 
 ***
 
