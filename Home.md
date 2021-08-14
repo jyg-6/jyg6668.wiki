@@ -21,7 +21,7 @@
 
 ### [动态网加密入口](https://patient-math-d6b3.fwtg3.workers.dev/hao/e333t)
 
-### [新唐人高速入口](https://patient-math-d6b3.fwtg3.workers.dev/dgg/e5f)
+### [新唐人高速入口](https://divine-union-9949.rebeccalane27.workers.dev/dgg/e5f)
 
 ### [大纪元高速入口](https://patient-math-d6b3.fwtg3.workers.dev/ssc/f7o)
 
