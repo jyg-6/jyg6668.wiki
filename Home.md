@@ -25,7 +25,7 @@
 
 ### [新唐人高速入口](https://flat-violet-cba4.fwtg3.workers.dev/ffg/e5f)
 
-### [大纪元高速入口](https://flat-violet-cba4.fwtg3.workers.dev/ffc/f7o)
+### [大纪元高速入口](https://wandering-sound-fcd1.gaew3.workers.dev/ffc/f7o)
 
 ### [明慧网高速入口](https://flat-violet-cba4.fwtg3.workers.dev/cff/f3o)
 
