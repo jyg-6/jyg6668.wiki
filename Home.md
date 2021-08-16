@@ -21,17 +21,17 @@
 
 ### [聚缘阁视频网](https://holy-moon-51d2.254oij.workers.dev)
 
-### [动态网加密入口](https://bitter-thunder-f00f.gaew3.workers.dev/ffao/e333t)
+### [动态网加密入口](https://flat-violet-cba4.fwtg3.workers.dev/ffao/e333t)
 
-### [新唐人高速入口](https://bitter-thunder-f00f.gaew3.workers.dev/ffg/e5f)
+### [新唐人高速入口](https://flat-violet-cba4.fwtg3.workers.dev/ffg/e5f)
 
-### [大纪元高速入口](https://bitter-thunder-f00f.gaew3.workers.dev/ffc/f7o)
+### [大纪元高速入口](https://flat-violet-cba4.fwtg3.workers.dev/ffc/f7o)
 
-### [明慧网高速入口](https://bitter-thunder-f00f.gaew3.workers.dev/cff/f3o)
+### [明慧网高速入口](https://flat-violet-cba4.fwtg3.workers.dev/cff/f3o)
 
-### [退党网高速入口](https://bitter-thunder-f00f.gaew3.workers.dev/bnn/f8u)
+### [退党网高速入口](https://flat-violet-cba4.fwtg3.workers.dev/bnn/f8u)
 
-### [禁闻网高速入口](https://bitter-thunder-f00f.gaew3.workers.dev/rrp/e16u)
+### [禁闻网高速入口](https://flat-violet-cba4.fwtg3.workers.dev/rrp/e16u)
 
 ***
 
