@@ -17,21 +17,18 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://jygdh.fei99.workers.dev/)
 
-### [聚缘阁视频网](https://holy-moon-51d2.254oij.workers.dev)
+### [动态网加密入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/e998e)
 
-### [动态网加密入口](https://flat-violet-cba4.fwtg3.workers.dev/ffao/e333t)
+### [新唐人高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/e5f)
 
-### [新唐人高速入口](https://flat-violet-cba4.fwtg3.workers.dev/ffg/e5f)
+### [大纪元高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/f7t)
 
-### [大纪元高速入口](https://wandering-sound-fcd1.gaew3.workers.dev/ffc/f7o)
+### [明慧网高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/f3t)
 
-### [明慧网高速入口](https://flat-violet-cba4.fwtg3.workers.dev/cff/f3o)
+### [退党网高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/f8t)
 
-### [退党网高速入口](https://flat-violet-cba4.fwtg3.workers.dev/bnn/f8u)
-
-### [禁闻网高速入口](https://flat-violet-cba4.fwtg3.workers.dev/rrp/e16u)
+### [禁闻网高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eeww/e16f)
 
 ***
 
