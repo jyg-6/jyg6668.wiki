@@ -18,17 +18,17 @@
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/e998e)
+### [动态网加密入口](https://369.4343f.workers.dev/eeeg/e998e)
 
-### [新唐人高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/e5f)
+### [新唐人高速入口](https://369.4343f.workers.dev/eeeg/e5f)
 
-### [大纪元高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/f7t)
+### [大纪元高速入口](https://369.4343f.workers.dev/eeeg/f7t)
 
-### [明慧网高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/f3t)
+### [明慧网高速入口](https://369.4343f.workers.dev/eeeg/f3t)
 
-### [退党网高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eee/f8t)
+### [退党网高速入口](https://369.4343f.workers.dev/eeeg/f8t)
 
-### [禁闻网高速入口](https://wandering-bonus-dc98.fwtg3.workers.dev/eeww/e16f)
+### [禁闻网高速入口](https://369.4343f.workers.dev/eewwg/e16f)
 
 ***
 
