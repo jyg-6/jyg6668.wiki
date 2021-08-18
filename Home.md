@@ -18,17 +18,17 @@
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](http://bf.bnk.li/eeeg/e998e)
+### [动态网加密入口](http://iuu.icefumy.nl/eeeg/e998e)
 
-### [新唐人高速入口](http://bf.bnk.li/eeeg/e5f)
+### [新唐人高速入口](http://iuu.icefumy.nl/eeeg/e5f)
 
-### [大纪元高速入口](http://bf.bnk.li/eeeg/f7t)
+### [大纪元高速入口](http://iuu.icefumy.nl/eeeg/f7t)
 
-### [明慧网高速入口](http://bf.bnk.li/eeeg/f3t)
+### [明慧网高速入口](http://iuu.icefumy.nl/eeeg/f3t)
 
-### [退党网高速入口](http://bf.bnk.li/eeeg/f8t)
+### [退党网高速入口](http://iuu.icefumy.nl/eeeg/f8t)
 
-### [禁闻网高速入口](http://bf.bnk.li/eewwg/e16f)
+### [禁闻网高速入口](http://iuu.icefumy.nl/eewwg/e16f)
 
 ***
 
