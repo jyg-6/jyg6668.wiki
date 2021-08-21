@@ -18,17 +18,17 @@
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](https://kuua.254oij.workers.dev/ejj/e998e)
+### [动态网加密入口](http://muus.medicontrolrex.com/ejj/e998e)
 
-### [新唐人高速入口](https://kuua.254oij.workers.dev/euu/e5f)
+### [新唐人高速入口](http://muus.medicontrolrex.com/euu/e5f)
 
-### [大纪元高速入口](https://kuua.254oij.workers.dev/ett/f7t)
+### [大纪元高速入口](http://muus.medicontrolrex.com/ett/f7t)
 
-### [明慧网高速入口](https://kuua.254oij.workers.dev/ett/f3t)
+### [明慧网高速入口](http://muus.medicontrolrex.com/ett/f3t)
 
-### [退党网高速入口](https://kuua.254oij.workers.dev/eee/f8t)
+### [退党网高速入口](http://muus.medicontrolrex.com/eee/f8t)
 
-### [禁闻网高速入口](https://kuua.254oij.workers.dev/ewww/e16f)
+### [禁闻网高速入口](http://muus.medicontrolrex.com/ewww/e16f)
 
 ***
 
