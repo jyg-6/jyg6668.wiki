@@ -18,17 +18,18 @@
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](https://daaw.fwtg3.workers.dev/ejj/e998e)
 
-### [新唐人高速入口](https://daaw.fwtg3.workers.dev/euu/e5f)
+### [动态网加密入口](https://w33g.eww3.workers.dev/aaae/y555f)
 
-### [大纪元高速入口](https://daaw.fwtg3.workers.dev/ett/f7t)
+### [新唐人高速入口](https://w33g.eww3.workers.dev/ttcc/y5f)
 
-### [明慧网高速入口](https://daaw.fwtg3.workers.dev/ett/f3t)
+### [大纪元高速入口](https://w33g.eww3.workers.dev/mttt/y7t)
 
-### [退党网高速入口](https://daaw.fwtg3.workers.dev/eee/f8t)
+### [明慧网高速入口](https://w33g.eww3.workers.dev/ttbb/y3t)
 
-### [禁闻网高速入口](https://daaw.fwtg3.workers.dev/ewww/e16f)
+### [退党网高速入口](https://w33g.eww3.workers.dev/ttuyy/y8t)
+
+### [禁闻网高速入口](https://w33g.eww3.workers.dev/ttkk/y16f)
 
 ***
 
