@@ -19,17 +19,18 @@
 
 
 
-### [动态网加密入口](https://twilight-tree-78b1.eww3.workers.dev/aaae/y555f)
 
-### [新唐人高速入口](https://twilight-tree-78b1.eww3.workers.dev/ttcc/y5f)
+### [动态网加密入口](https://rapid-moon-267c.wewlpj.workers.dev/aaa3e/y555f)
 
-### [大纪元高速入口](https://twilight-tree-78b1.eww3.workers.dev/mttt/y7t)
+### [新唐人高速入口](https://rapid-moon-267c.wewlpj.workers.dev/ttcc3/y5f)
 
-### [明慧网高速入口](https://twilight-tree-78b1.eww3.workers.dev/ttbb/y3t)
+### [大纪元高速入口](https://rapid-moon-267c.wewlpj.workers.dev/mtt3t/y7t)
 
-### [退党网高速入口](https://twilight-tree-78b1.eww3.workers.dev/ttuyy/y8t)
+### [明慧网高速入口](https://rapid-moon-267c.wewlpj.workers.dev/tt3bb/y3t)
 
-### [禁闻网高速入口](https://twilight-tree-78b1.eww3.workers.dev/ttkk/y16f)
+### [退党网高速入口](https://rapid-moon-267c.wewlpj.workers.dev/ttu3yy/y8t)
+
+### [禁闻网高速入口](https://rapid-moon-267c.wewlpj.workers.dev/ttk3k/y16f)
 
 ***
 
