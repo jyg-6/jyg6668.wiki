@@ -20,17 +20,17 @@
 
 
 
-### [动态网加密入口](https://dark-sunset-c840.gasr.workers.dev/aa5/y555f)
+### [动态网加密入口](https://yellow-bird-8d4b.gaew3.workers.dev/aaae/y555f)
 
-### [新唐人高速入口](https://dark-sunset-c840.gasr.workers.dev/t5cc/y5f)
+### [新唐人高速入口](https://yellow-bird-8d4b.gaew3.workers.dev/ttcc/y5f)
 
-### [大纪元高速入口](https://dark-sunset-c840.gasr.workers.dev/5t/y7t)
+### [大纪元高速入口](https://yellow-bird-8d4b.gaew3.workers.dev/mttt/y7t)
 
-### [明慧网高速入口](https://dark-sunset-c840.gasr.workers.dev/t5b/y3t)
+### [明慧网高速入口](https://yellow-bird-8d4b.gaew3.workers.dev/ttbb/y3t)
 
-### [退党网高速入口](https://dark-sunset-c840.gasr.workers.dev/t5yy/y8t)
+### [退党网高速入口](https://yellow-bird-8d4b.gaew3.workers.dev/ttuyy/y8t)
 
-### [禁闻网高速入口](https://dark-sunset-c840.gasr.workers.dev/t5k/y16f)
+### [禁闻网高速入口](https://yellow-bird-8d4b.gaew3.workers.dev/ttkk/y16f)
 
 ***
 
