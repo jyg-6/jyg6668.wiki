@@ -18,7 +18,7 @@
 一键点击 轻松翻墙
 
 
-
+### [聚缘阁视频入口](https://tv2.reeww.workers.dev/)
 
 ### [动态网加密入口](https://yellow-bird-8d4b.gaew3.workers.dev/aaae/y555f)
 
