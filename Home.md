@@ -20,17 +20,18 @@
 
 
 
-### [动态网加密入口](https://curly-voice-39d1.reeww.workers.dev/ayyc/y555f)
 
-### [新唐人高速入口](https://curly-voice-39d1.reeww.workers.dev/syyc/y5f)
+### [动态网加密入口](https://66a.gaew3.workers.dev/ayyc/y555f)
 
-### [大纪元高速入口](https://curly-voice-39d1.reeww.workers.dev/yyy/y7t)
+### [新唐人高速入口](https://66a.gaew3.workers.dev/syyc/y5f)
 
-### [明慧网高速入口](https://curly-voice-39d1.reeww.workers.dev/tyysb/y3t)
+### [大纪元高速入口](https://66a.gaew3.workers.dev/yyy/y7t)
 
-### [退党网高速入口](https://curly-voice-39d1.reeww.workers.dev/bbbsy/y8t)
+### [明慧网高速入口](https://66a.gaew3.workers.dev/tyysb/y3t)
 
-### [禁闻网高速入口](https://curly-voice-39d1.reeww.workers.dev/thhh/y16f)
+### [退党网高速入口](https://66a.gaew3.workers.dev/bbbsy/y8t)
+
+### [禁闻网高速入口](https://66a.gaew3.workers.dev/thhh/y16f)
 
 
 
