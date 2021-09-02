@@ -19,17 +19,17 @@
 
 
 
-### [动态网加密入口](https://ancient-voice-d79f.gaew3.workers.dev/auuc/y555f)
+### [动态网加密入口](https://64.wewlpj.workers.dev/auuc/y555f)
 
-### [新唐人高速入口](https://ancient-voice-d79f.gaew3.workers.dev/uuft/y5f)
+### [新唐人高速入口](https://64.wewlpj.workers.dev/uuft/y5f)
 
-### [大纪元高速入口](https://ancient-voice-d79f.gaew3.workers.dev/ccct/y7t)
+### [大纪元高速入口](https://64.wewlpj.workers.dev/ccct/y7t)
 
-### [明慧网高速入口](https://ancient-voice-d79f.gaew3.workers.dev/twww/y3t)
+### [明慧网高速入口](https://64.wewlpj.workers.dev/twww/y3t)
 
-### [退党网高速入口](https://ancient-voice-d79f.gaew3.workers.dev/bbeery/y8t)
+### [退党网高速入口](https://64.wewlpj.workers.dev/bbeery/y8t)
 
-### [禁闻网高速入口](https://ancient-voice-d79f.gaew3.workers.dev/tnnn/y16f)
+### [禁闻网高速入口](https://64.wewlpj.workers.dev/tnnn/y16f)
 
 
 
