@@ -19,17 +19,17 @@
 
 ### [聚缘阁视频网站](https://tight-sun-523d.dawew3.workers.dev/)
 
-### [动态网加密入口](https://wandering-sky-bd2e.dawew3.workers.dev/auuc/y555f)
+### [动态网加密入口](https://little-butterfly-0ba5.dawew3.workers.dev/auuc/y555f)
 
-### [新唐人高速入口](https://wandering-sky-bd2e.dawew3.workers.dev/uuft/y5f)
+### [新唐人高速入口](https://little-butterfly-0ba5.dawew3.workers.dev/uuft/y5f)
 
-### [大纪元高速入口](https://wandering-sky-bd2e.dawew3.workers.dev/ccct/y7t)
+### [大纪元高速入口](https://little-butterfly-0ba5.dawew3.workers.dev/ccct/y7t)
 
-### [明慧网高速入口](https://wandering-sky-bd2e.dawew3.workers.dev/twww/y3t)
+### [明慧网高速入口](https://little-butterfly-0ba5.dawew3.workers.dev/twww/y3t)
 
-### [退党网高速入口](https://wandering-sky-bd2e.dawew3.workers.dev/bbeery/y8t)
+### [退党网高速入口](https://little-butterfly-0ba5.dawew3.workers.dev/bbeery/y8t)
 
-### [禁闻网高速入口](https://wandering-sky-bd2e.dawew3.workers.dev/tnnn/y16f)
+### [禁闻网高速入口](https://little-butterfly-0ba5.dawew3.workers.dev/tnnn/y16f)
 
 
 
