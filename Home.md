@@ -17,6 +17,8 @@
 
 一键点击 轻松翻墙
 
+### [聚缘阁禁闻导航](https://lucky-field-be24.rwyw43.workers.dev/)
+
 ### [聚缘阁视频网站](https://tight-sun-523d.dawew3.workers.dev/)
 
 ### [动态网加密入口](https://floral-union-2fe0.rwyw43.workers.dev/abc/y555f)
