@@ -17,17 +17,17 @@
 
 一键点击 轻松翻墙
 
-### [动态网加密入口](https://jolly-feather-d100.f32.workers.dev/auuc/y555f)
+### [动态网加密入口](https://frosty-frost-c0c6.gasr.workers.dev/avv/y555f)
 
-### [新唐人高速入口](https://jolly-feather-d100.f32.workers.dev/uuft/y5f)
+### [新唐人高速入口](https://frosty-frost-c0c6.gasr.workers.dev/uff/y5f)
 
-### [大纪元高速入口](https://jolly-feather-d100.f32.workers.dev/ccct/y7t)
+### [大纪元高速入口](https://frosty-frost-c0c6.gasr.workers.dev/cctt/y7t)
 
-### [明慧网高速入口](https://jolly-feather-d100.f32.workers.dev/twww/y3t)
+### [明慧网高速入口](https://frosty-frost-c0c6.gasr.workers.dev/twuuu/y3t)
 
-### [退党网高速入口](https://jolly-feather-d100.f32.workers.dev/bbeery/y8t)
+### [退党网高速入口](https://frosty-frost-c0c6.gasr.workers.dev/bmmmy/y8t)
 
-### [禁闻网高速入口](https://jolly-feather-d100.f32.workers.dev/tnnn/y16f)
+### [禁闻网高速入口](https://frosty-frost-c0c6.gasr.workers.dev/tn6/y16f)
 
 
 
