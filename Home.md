@@ -19,18 +19,17 @@
 
 ### [聚缘阁视频网站](https://lively-smoke-4e79.gaew3.workers.dev/ahhc/y555f)
 
-### [动态网加密入口](https://lingering-pine-e227.gaew3.workers.dev/ahhc/y555f)
+### [动态网加密入口](https://crimson-feather-732c.gasr.workers.dev/ahjjc/y555f)
 
-### [新唐人高速入口](https://lingering-pine-e227.gaew3.workers.dev/chht/y5f)
+### [新唐人高速入口](https://crimson-feather-732c.gasr.workers.dev/chjj/y5f)
 
-### [大纪元高速入口](https://lingering-pine-e227.gaew3.workers.dev/chhh/y7t)
+### [大纪元高速入口](https://crimson-feather-732c.gasr.workers.dev/chjj/y7t)
 
-### [明慧网高速入口](https://lingering-pine-e227.gaew3.workers.dev/tyhhh/y3t)
+### [明慧网高速入口](https://crimson-feather-732c.gasr.workers.dev/tyoo/y3t)
 
-### [退党网高速入口](https://lingering-pine-e227.gaew3.workers.dev/bkyry/y8t)
+### [退党网高速入口](https://crimson-feather-732c.gasr.workers.dev/bkkk/y8t)
 
-### [禁闻网高速入口](https://lingering-pine-e227.gaew3.workers.dev/ccvy/y16f)
-
+### [禁闻网高速入口](https://crimson-feather-732c.gasr.workers.dev/ccvy/y16f)
 
 
 ***
