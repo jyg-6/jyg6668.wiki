@@ -19,7 +19,7 @@
 
 ### [聚缘阁视频网站](https://nameless-frog-617a.qarfew.workers.dev/)
 
-### [聚缘阁禁闻导航](https://wild-boat-30e4.rsaa.workers.dev/)
+### [聚缘阁禁闻导航](http://mu.mkalantar.ir/h1/)
 
 ### [动态网加密入口](https://rapid-scene-aa95.lian.workers.dev/aoov/y555f)
 
