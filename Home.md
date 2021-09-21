@@ -21,17 +21,17 @@
 
 ### [聚缘阁禁闻导航](https://curly-frog-bb0b.rsaa.workers.dev/)
 
-### [动态网加密入口](https://rapid-scene-aa95.lian.workers.dev/aoov/y555f)
+### [动态网加密入口](https://yellow-dream-c72f.rsaa.workers.dev/aoov/y555f)
 
-### [新唐人高速入口](https://rapid-scene-aa95.lian.workers.dev/uooo/y5f)
+### [新唐人高速入口](https://yellow-dream-c72f.rsaa.workers.dev/uooo/y5f)
 
-### [大纪元高速入口](https://rapid-scene-aa95.lian.workers.dev/cooo/y7t)
+### [大纪元高速入口](https://yellow-dream-c72f.rsaa.workers.dev/cooo/y7t)
 
-### [明慧网高速入口](https://rapid-scene-aa95.lian.workers.dev/tmmm/y3t)
+### [明慧网高速入口](https://yellow-dream-c72f.rsaa.workers.dev/tmmm/y3t)
 
-### [退党网高速入口](https://rapid-scene-aa95.lian.workers.dev/bmmm/y8t)
+### [退党网高速入口](https://yellow-dream-c72f.rsaa.workers.dev/bmmm/y8t)
 
-### [禁闻网高速入口](https://rapid-scene-aa95.lian.workers.dev/tyyy/y16f)
+### [禁闻网高速入口](https://yellow-dream-c72f.rsaa.workers.dev/tyyy/y16f)
 
 
 ***
