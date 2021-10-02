@@ -17,7 +17,7 @@
 
 一键点击 轻松翻墙
 
-
+### [聚缘阁视频入口](http://az.avis-solutions.com)
 
 ### [动态网加密入口](http://aaw.3t.emprendefe.org/aoov/y555f)
 
