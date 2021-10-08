@@ -19,17 +19,17 @@
 
 
 
-### [动态网加密入口](http://aaw.3t.emprendefe.org/aoov/y555f)
+### [动态网加密入口](http://22xz.xsocksathome.ch/aaae/y555f)
 
-### [新唐人高速入口](http://aaw.3t.emprendefe.org/uooo/y5f)
+### [新唐人高速入口](http://22xz.xsocksathome.ch/ttcc/y5f)
 
-### [大纪元高速入口](http://aaw.3t.emprendefe.org/cooo/y7t)
+### [大纪元高速入口](http://22xz.xsocksathome.ch/mttt/y7t)
 
-### [明慧网高速入口](http://aaw.3t.emprendefe.org/tmmm/y3t)
+### [明慧网高速入口](http://22xz.xsocksathome.ch/ttbb/y3t)
 
-### [退党网高速入口](http://aaw.3t.emprendefe.org/bmmm/y8t)
+### [退党网高速入口](http://22xz.xsocksathome.ch/ttuyy/y8t)
 
-### [禁闻网高速入口](http://aaw.3t.emprendefe.org/tyyy/y16f)
+### [禁闻网高速入口](http://22xz.xsocksathome.ch/ttkk/y16f)
 
 ***
 
