@@ -19,17 +19,17 @@
 
 
 
-### [动态网加密入口](https://soft-tree-453e.254oij.workers.dev/ahhe/y555f)
+### [动态网加密入口](https://666h.rwyw43.workers.dev/ayyy/y555f)
 
-### [新唐人高速入口](https://soft-tree-453e.254oij.workers.dev/tthh/y5f)
+### [新唐人高速入口](https://666h.rwyw43.workers.dev/tyyy/y5f)
 
-### [大纪元高速入口](https://soft-tree-453e.254oij.workers.dev/mhht/y7t)
+### [大纪元高速入口](https://666h.rwyw43.workers.dev/myyy/y7t)
 
-### [明慧网高速入口](https://soft-tree-453e.254oij.workers.dev/tnnb/y3t)
+### [明慧网高速入口](https://666h.rwyw43.workers.dev/tkkk/y3t)
 
-### [退党网高速入口](https://soft-tree-453e.254oij.workers.dev/tnnyy/y8t)
+### [退党网高速入口](https://666h.rwyw43.workers.dev/tnkkk/y8t)
 
-### [禁闻网高速入口](https://soft-tree-453e.254oij.workers.dev/tkkk/y16f)
+### [禁闻网高速入口](https://666h.rwyw43.workers.dev/tccc/y16f)
 
 
 ***
