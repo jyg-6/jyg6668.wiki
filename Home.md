@@ -17,6 +17,8 @@
 
 一键点击 轻松翻墙
 
+### [聚缘阁视频网站](https://mjygtv.miniair.tw)
+
 ### [聚缘阁禁闻导航](http://bdh.baconko.ca/)
 
 ### [动态网加密入口](http://b66.baconko.ca/ayyy/y555f)
