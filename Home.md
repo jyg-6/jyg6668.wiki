@@ -17,17 +17,19 @@
 
 一键点击 轻松翻墙
 
-### [动态网加密入口](https://muddy-braaa.adga.workers.dev/ayyy/y555f)
+### [聚缘阁禁闻导航](https://bdh.baconko.ca/)
 
-### [新唐人高速入口](https://muddy-braaa.adga.workers.dev/tyyy/y5f)
+### [动态网加密入口](http://b66.baconko.ca/ayyy/y555f)
 
-### [大纪元高速入口](https://muddy-braaa.adga.workers.dev/myyy/y7t)
+### [新唐人高速入口](http://b66.baconko.ca/tuuy/y5f)
 
-### [明慧网高速入口](https://muddy-braaa.adga.workers.dev/tkkk/y3t)
+### [大纪元高速入口](http://b66.baconko.ca/muuy/y7t)
 
-### [退党网高速入口](https://muddy-braaa.adga.workers.dev/tnkkk/y8t)
+### [明慧网高速入口](http://b66.baconko.ca/tuuk/y3t)
 
-### [禁闻网高速入口](https://muddy-braaa.adga.workers.dev/tccc/y16f)
+### [退党网高速入口](http://b66.baconko.ca/hhkk/y8t)
+
+### [禁闻网高速入口](http://b66.baconko.ca/hhhc/y16f)
 
 
 ***
