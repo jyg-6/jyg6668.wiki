@@ -19,7 +19,7 @@
 
 ### [聚缘阁视频网站](http://mjygtv.miniair.tw)
 
-### [聚缘阁禁闻导航](http://bdh.baconko.ca/)
+### [聚缘阁禁闻导航](https://dark-dream-7733.fwtg3.workers.dev/)
 
 ### [动态网加密入口](http://b66.baconko.ca/ayyy/y555f)
 
