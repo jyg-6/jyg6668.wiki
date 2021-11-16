@@ -19,7 +19,7 @@
 
 ### [聚缘阁视频网站](http://va.3l736.xyz)
 
-### [聚缘阁禁闻导航](https://withered-salad-a514.geerh.workers.dev/)
+### [聚缘阁禁闻导航](http://dh4.fawwa.xyz)
 
 ### [动态网加密入口](http://b66.baconko.ca/ayyeey/y555f)
 
