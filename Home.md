@@ -21,7 +21,7 @@
 
 ### [聚缘阁禁闻导航](https://withered-salad-a514.geerh.workers.dev/)
 
-### [动态网加密入口](http://b66.baconko.ca/ayyy/y555f)
+### [动态网加密入口](http://b66.baconko.ca/ayyeey/y555f)
 
 ### [新唐人高速入口](http://b66.baconko.ca/tuuy/y5f)
 
