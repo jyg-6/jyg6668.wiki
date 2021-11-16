@@ -17,7 +17,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://jtv.geerh.workers.dev/)
+### [聚缘阁视频网站](http://va.3l736.xyz)
 
 ### [聚缘阁禁闻导航](https://withered-salad-a514.geerh.workers.dev/)
 
