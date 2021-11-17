@@ -21,17 +21,17 @@
 
 ### [聚缘阁禁闻导航](http://dh1.yuum3.xyz)
 
-### [动态网加密入口](http://b66.baconko.ca/ayyeey/y555f)
+### [动态网加密入口](http://j66.asse2.xyz/ayyeey/y555f)
 
-### [新唐人高速入口](http://b66.baconko.ca/tuuy/y5f)
+### [新唐人高速入口](http://j66.asse2.xyz/tuuy/y5f)
 
-### [大纪元高速入口](http://b66.baconko.ca/muuy/y7t)
+### [大纪元高速入口](http://j66.asse2.xyz/muuy/y7t)
 
-### [明慧网高速入口](http://b66.baconko.ca/tuuk/y3t)
+### [明慧网高速入口](http://j66.asse2.xyz/tuuk/y3t)
 
-### [退党网高速入口](http://b66.baconko.ca/hhkk/y8t)
+### [退党网高速入口](http://j66.asse2.xyz/hhkk/y8t)
 
-### [禁闻网高速入口](http://b66.baconko.ca/hhhc/y16f)
+### [禁闻网高速入口](http://j66.asse2.xyz/hhhc/y16f)
 
 
 ***
