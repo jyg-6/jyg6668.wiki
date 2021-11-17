@@ -19,7 +19,7 @@
 
 ### [聚缘阁视频网站](http://tv1.yuum3.xyz)
 
-### [聚缘阁禁闻导航](http://dh4.fawwa.xyz)
+### [聚缘阁禁闻导航](http://dh1.yuum3.xyz)
 
 ### [动态网加密入口](http://b66.baconko.ca/ayyeey/y555f)
 
