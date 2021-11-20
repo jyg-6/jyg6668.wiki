@@ -23,15 +23,15 @@
 
 ### [动态网加密入口](http://j66.asse2.xyz/ayyeey/y555f)
 
-### [新唐人高速入口](http://j66.asse2.xyz/tuuy/y5f)
+### [新唐人高速入口](http://dt1.aewa3.ml/tuuy/y5f)
 
-### [大纪元高速入口](http://j66.asse2.xyz/muuy/y7t)
+### [大纪元高速入口](http://dt1.aewa3.ml/muuy/y7t)
 
-### [明慧网高速入口](http://j66.asse2.xyz/tuuk/y3t)
+### [明慧网高速入口](http://dt1.aewa3.ml/tuuk/y3t)
 
-### [退党网高速入口](http://j66.asse2.xyz/hhkk/y8t)
+### [退党网高速入口](http://dt1.aewa3.ml/hhkk/y8t)
 
-### [禁闻网高速入口](http://j66.asse2.xyz/hhhc/y16f)
+### [禁闻网高速入口](http://dt1.aewa3.ml/hhhc/y16f)
 
 
 ***
