@@ -19,7 +19,7 @@
 
 ### [聚缘阁视频网站](http://tv1.aewb4.tk)
 
-### [聚缘阁禁闻导航](http://dh1.yuum3.xyz)
+### [聚缘阁禁闻导航](http://dh3.aewb4.tk)
 
 ### [动态网加密入口](http://dt1.aewa3.ml/aaaay/y555f)
 
