@@ -17,7 +17,7 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://tv1.yuum3.xyz)
+### [聚缘阁视频网站](http://tv1.aewb4.tk)
 
 ### [聚缘阁禁闻导航](http://dh1.yuum3.xyz)
 
