@@ -45,8 +45,6 @@
 
 ### [大纪元实事新闻](https://github.com/fyvn2199/djy/blob/master/gb/nsc413.md?dfh#1)
 
-### [禁闻网实事新闻](https://github.com/fqnews/bnews)
-
 ### [禁书在线阅读](https://github.com/txyzum203/djy/blob/master/gb/9p.md?flntdtv#1)
 
 ### [电脑翻墙软件](https://github.com/Alvin9999/new-pac/wiki)
