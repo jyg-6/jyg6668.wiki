@@ -8,7 +8,7 @@
 
 ### [聚缘阁代理电脑j325增强翻墙版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/j325dn.rar)2021/3/25
 
-本站新域名:https://git.io/jyg666
+本站新域名:https://yun.ir/jyg6
 
 
 
