@@ -31,7 +31,7 @@
 
 ### [退党网高速入口](http://6a.yuum3.xyz/hyyy/y8a)
 
-### [禁闻网高速入口](http://6a.yuum3.xyz/htvvv/y16a)
+### [看中国高速入口](http://6a.yuum3.xyz/htvvv/y11a)
 
 
 ***
