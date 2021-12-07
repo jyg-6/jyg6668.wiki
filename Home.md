@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://v1.49cr.ga)
+### [聚缘阁视频网站](https://yun.ir/66y)
 
-### [聚缘阁禁闻导航](http://dh1.49cr.ga)
+### [聚缘阁禁闻导航](https://yun.ir/66y)
 
-### [动态网加密入口](http://6y.aewd9.cf/veee/f555a)
+### [动态网加密入口](https://yun.ir/66y)
 
-### [新唐人高速入口](http://6y.aewd9.cf/baaa/f5a)
+### [新唐人高速入口](https://yun.ir/66y)
 
-### [大纪元高速入口](http://6y.aewd9.cf/bccc/d7a)
+### [大纪元高速入口](https://yun.ir/66y)
 
-### [明慧网高速入口](http://6y.aewd9.cf/bccc/d3a)
+### [明慧网高速入口](https://yun.ir/66y)
 
-### [退党网高速入口](http://6y.aewd9.cf/beee/a8a)
+### [退党网高速入口](https://yun.ir/66y)
 
-### [看中国高速入口](http://6y.aewd9.cf/bbwww/a11a)
+### [看中国高速入口](https://yun.ir/66y)
 
 
 ***
