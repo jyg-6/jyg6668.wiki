@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://yun.ir/66y)
+### [聚缘阁视频网站](http://egaa.1a.aktie.mx/aaaw/e332245r)
 
-### [聚缘阁禁闻导航](https://yun.ir/66y)
+### [聚缘阁禁闻导航](http://egaa.1a.aktie.mx/aaaw/e5545r)
 
-### [动态网加密入口](https://yun.ir/66y)
+### [动态网加密入口](http://e66a.1a.aktie.mx/aaaw/e33555r)
 
-### [新唐人高速入口](https://yun.ir/66y)
+### [新唐人高速入口](http://eg444aa.1a.aktie.mx/aaaw/e5r)
 
-### [大纪元高速入口](https://yun.ir/66y)
+### [大纪元高速入口](http://ega444a.1a.aktie.mx/aaaw/e7r)
 
-### [明慧网高速入口](https://yun.ir/66y)
+### [明慧网高速入口](http://ega44a.1a.aktie.mx/aaaw/e3r)
 
-### [退党网高速入口](https://yun.ir/66y)
+### [退党网高速入口](http://ega433a.1a.aktie.mx/aaaw/e8r)
 
-### [看中国高速入口](https://yun.ir/66y)
+### [看中国高速入口](http://eg322a.1a.aktie.mx/aaaw/e11r)
 
 
 ***
