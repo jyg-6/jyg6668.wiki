@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://egaa.1a.aktie.mx/aaaw/e332245r)
+### [聚缘阁视频网站](https://6t.vbs2.ml/ggaga/e7778u)
 
-### [聚缘阁禁闻导航](http://egaa.1a.aktie.mx/aaaw/e5545r)
+### [聚缘阁禁闻导航](https://6t.vbs2.ml/ggaga/e213u)
 
-### [动态网加密入口](http://e66a.1a.aktie.mx/aaaw/e33555r)
+### [动态网加密入口](https://6t.vbs2.ml/ggaga/e88866u)
 
-### [新唐人高速入口](http://eg444aa.1a.aktie.mx/aaaw/e5r)
+### [新唐人高速入口](https://6t.vbs2.ml/ggaga/e5u)
 
-### [大纪元高速入口](http://ega444a.1a.aktie.mx/aaaw/e7r)
+### [大纪元高速入口](https://6t.vbs2.ml/ggaga/e7333566u)
 
-### [明慧网高速入口](http://ega44a.1a.aktie.mx/aaaw/e3r)
+### [明慧网高速入口](https://6t.vbs2.ml/ggaga/e3u)
 
-### [退党网高速入口](http://ega433a.1a.aktie.mx/aaaw/e8r)
+### [退党网高速入口](https://6t.vbs2.ml/ggaga/e8u)
 
-### [看中国高速入口](http://eg322a.1a.aktie.mx/aaaw/e11r)
+### [看中国高速入口](https://6t.vbs2.ml/ggaga/e11u)
 
 
 ***
