@@ -17,21 +17,21 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://699v96.sos.shanewelsh.com/)
+### [聚缘阁视频网站](http://pyy.protectwoodlandvalley.com/)
 
-### [聚缘阁禁闻导航](http://699vvs96.sos.shanewelsh.com/)
+### [聚缘阁禁闻导航](http://pyy.protectwoodlandvalley.com/)
 
-### [动态网加密入口](http://699sss96.sos.shanewelsh.com/)
+### [动态网加密入口](http://pyy.protectwoodlandvalley.com/)
 
-### [新唐人高速入口](http://6999sss6.sos.shanewelsh.com/)
+### [新唐人高速入口](http://pyy.protectwoodlandvalley.com/)
 
-### [大纪元高速入口](http://6aaqaa9996.sos.shanewelsh.com/)
+### [大纪元高速入口](http://pyy.protectwoodlandvalley.com/)
 
-### [明慧网高速入口](http://699wwww96.sos.shanewelsh.com/)
+### [明慧网高速入口](http://pyy.protectwoodlandvalley.com/)
 
-### [退党网高速入口](http://699rrrr96.sos.shanewelsh.com/)
+### [退党网高速入口](http://pyy.protectwoodlandvalley.com/)
 
-### [看中国高速入口](http://699rrr96.sos.shanewelsh.com/)
+### [看中国高速入口](http://pyy.protectwoodlandvalley.com/)
 
 
 ***
