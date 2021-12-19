@@ -14,17 +14,17 @@
 
 
 ***
-### [聚缘阁禁闻导航](http://556.zwoa3.tk/aaa/e333r)
+### [聚缘阁禁闻导航](http://rrq.rudmud.com/aaa/e333r)
 
-### [动态网加密入口](http://556.zwoa3.tk/aaa/e333r)
+### [动态网加密入口](http://rrq.rudmud.com/aaa/e333r)
 
-### [新唐人高速入口](http://556.zwoa3.tk/aaa/e5t)
+### [新唐人高速入口](http://rrq.rudmud.com/aaa/e5t)
 
-### [大纪元高速入口](http://556.zwoa3.tk/aaa/e7t)
+### [大纪元高速入口](http://rrq.rudmud.com/aaa/e7t)
 
-### [明慧网高速入口](http://556.zwoa3.tk/aaa/e3t)
+### [明慧网高速入口](http://rrq.rudmud.com/aaa/e3t)
 
-### [退党网高速入口](http://556.zwoa3.tk/aaa/e8t)
+### [退党网高速入口](http://rrq.rudmud.com/aaa/e8t)
 
 
 一键点击 轻松翻墙
