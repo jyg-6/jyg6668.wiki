@@ -16,17 +16,17 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](http://223.fawwa.xyz/aaa/e333r)
+### [聚缘阁禁闻导航](http://667.zwoa9.ga/aaa/e333r)
 
-### [动态网加密入口](http://223.fawwa.xyz/aaa/e333r)
+### [动态网加密入口](http://667.zwoa9.ga/aaa/e333r)
 
-### [新唐人高速入口](http://223.fawwa.xyz/aaa/e5t)
+### [新唐人高速入口](http://667.zwoa9.ga/aaa/e5t)
 
-### [大纪元高速入口](http://223.fawwa.xyz/aaa/e7t)
+### [大纪元高速入口](http://667.zwoa9.ga/aaa/e7t)
 
-### [明慧网高速入口](http://223.fawwa.xyz/aaa/e3t)
+### [明慧网高速入口](http://667.zwoa9.ga/aaa/e3t)
 
-### [退党网高速入口](http://223.fawwa.xyz/aaa/e8t)
+### [退党网高速入口](http://667.zwoa9.ga/aaa/e8t)
 
 
 
