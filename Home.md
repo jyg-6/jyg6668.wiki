@@ -16,15 +16,15 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://a1.zwoa4.ga/aaa/e333r)
+### [聚缘阁禁闻导航](https://b1.zwoa9.cf/cccc/e333r)
 
-### [动态网加密入口](https://a1.zwoa4.ga/aaae/e666u)
+### [动态网加密入口](https://b1.zwoa9.cf/cccc/e666u)
 
-### [新唐人高速入口](https://a1.zwoa4.ga/aaa/e5t)
+### [新唐人高速入口](https://b1.zwoa9.cf/cccc/e5t)
 
-### [大纪元高速入口](https://a1.zwoa4.ga/aaa/e7t)
+### [大纪元高速入口](https://b1.zwoa9.cf/cccc/e7t)
 
-### [明慧网高速入口](https://a1.zwoa4.ga/aaa/e3t)
+### [明慧网高速入口](https://b1.zwoa9.cf/cccc/e3t)
 
 ### [退党网高速入口](https://a1.zwoa4.ga/aaa/e8t)
 
