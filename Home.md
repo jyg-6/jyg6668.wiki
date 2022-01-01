@@ -16,17 +16,17 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://332.zwoa9.cf/cbvvv/g333r)
+### [聚缘阁禁闻导航](http://tttt6.bbe.beingwhimsical.com/)
 
-### [动态网加密入口](https://332.zwoa9.cf/vvvv/g666u)
+### [动态网加密入口](http://wwww36.bbe.beingwhimsical.com/)
 
-### [新唐人高速入口](https://332.zwoa9.cf/dddd/r5t)
+### [新唐人高速入口](http://6ghhh6.bbe.beingwhimsical.com/)
 
-### [大纪元高速入口](https://332.zwoa9.cf/tyyyy/r7t)
+### [大纪元高速入口](http://699aa6.bbe.beingwhimsical.com/)
 
-### [明慧网高速入口](https://332.zwoa9.cf/ssee/e3m)
+### [明慧网高速入口](http://699w6.bbe.beingwhimsical.com/)
 
-### [退党网高速入口](https://332.zwoa9.cf/oooah/e8m)
+### [退党网高速入口](http://69e296.bbe.beingwhimsical.com/)
 
 
 
