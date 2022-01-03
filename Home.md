@@ -16,17 +16,17 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](http://tttt6.bbe.beingwhimsical.com/)
+### [聚缘阁禁闻导航](http://za.zerleyimoveis.com.br/aeww/e445t)
 
-### [动态网加密入口](http://wwww36.bbe.beingwhimsical.com/)
+### [动态网加密入口](http://za.zerleyimoveis.com.br/aeww/e4245t)
 
-### [新唐人高速入口](http://6ghhh6.bbe.beingwhimsical.com/)
+### [新唐人高速入口](http://za.zerleyimoveis.com.br/aeww/e5t)
 
-### [大纪元高速入口](http://699aa6.bbe.beingwhimsical.com/)
+### [大纪元高速入口](http://za.zerleyimoveis.com.br/aeww/e7t)
 
-### [明慧网高速入口](http://699w6.bbe.beingwhimsical.com/)
+### [明慧网高速入口](http://za.zerleyimoveis.com.br/aeww/e3t)
 
-### [退党网高速入口](http://69e296.bbe.beingwhimsical.com/)
+### [退党网高速入口](http://za.zerleyimoveis.com.br/aeww/e8t)
 
 
 
