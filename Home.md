@@ -16,17 +16,17 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](http://za.zerleyimoveis.com.br/aeww/e445t)
+### [聚缘阁禁闻导航](http://hra.henrycurry.net/aeww/e445t)
 
-### [动态网加密入口](http://za.zerleyimoveis.com.br/aeww/e4245t)
+### [动态网加密入口](http://hra.henrycurry.net/aeww/e4245t)
 
-### [新唐人高速入口](http://za.zerleyimoveis.com.br/aeww/e5t)
+### [新唐人高速入口](http://hra.henrycurry.net/aeww/e5t)
 
-### [大纪元高速入口](http://za.zerleyimoveis.com.br/aeww/e7t)
+### [大纪元高速入口](http://hra.henrycurry.net/aeww/e7t)
 
-### [明慧网高速入口](http://za.zerleyimoveis.com.br/aeww/e3t)
+### [明慧网高速入口](http://hra.henrycurry.net/aeww/e3t)
 
-### [退党网高速入口](http://za.zerleyimoveis.com.br/aeww/e8t)
+### [退党网高速入口](http://hra.henrycurry.net/aeww/e8t)
 
 
 
