@@ -16,17 +16,17 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://36v.pl605.xyz/aeww/e445t)
+### [聚缘阁禁闻导航](https://147.3l736.xyz/aeww/e445t)
 
-### [动态网加密入口](https://36v.pl605.xyz/aeww/e4245t)
+### [动态网加密入口](https://147.3l736.xyz/aeww/e4245t)
 
-### [新唐人高速入口](https://j6.aewv9.ml/aeww/e5t)
+### [新唐人高速入口](https://147.3l736.xyz/aeww/e5t)
 
-### [大纪元高速入口](https://j6.aewv9.ml/aeww/e7t)
+### [大纪元高速入口](https://147.3l736.xyz/aeww/e7t)
 
-### [明慧网高速入口](https://36v.pl605.xyz/aeww/e3t)
+### [明慧网高速入口](https://147.3l736.xyz/aeww/e3t)
 
-### [退党网高速入口](https://36v.pl605.xyz/aeww/e8t)
+### [退党网高速入口](https://147.3l736.xyz/aeww/e8t)
 
 
 
