@@ -18,15 +18,15 @@
 
 ### [聚缘阁禁闻导航](https://dh99.juu5.cf)
 
-### [动态网加密入口](https://a6.caw2.gq/aeww/e4245t)
+### [动态网加密入口](https://89.bpbz7.ml/aeww/e4245t)
 
-### [新唐人高速入口](https://a6.caw2.gq/aeww/e5t)
+### [新唐人高速入口](https://89.bpbz7.ml/aeww/e5t)
 
-### [大纪元高速入口](https://a6.caw2.gq/aeww/e7t)
+### [大纪元高速入口](https://89.bpbz7.ml/aeww/e7t)
 
-### [明慧网高速入口](https://a6.caw2.gq/aeww/e3t)
+### [明慧网高速入口](https://89.bpbz7.ml/aeww/e3t)
 
-### [退党网高速入口](https://a6.caw2.gq/aeww/e8t)
+### [退党网高速入口](https://89.bpbz7.ml/aeww/e8t)
 
 
 
