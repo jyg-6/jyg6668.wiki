@@ -16,7 +16,7 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://a6.caw2.gq/aeww/e445t)
+### [聚缘阁禁闻导航](https://dh99.juu5.cf)
 
 ### [动态网加密入口](https://a6.caw2.gq/aeww/e4245t)
 
