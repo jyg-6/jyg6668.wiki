@@ -16,7 +16,7 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://d33.bpbz6.gq)
+### [聚缘阁禁闻导航](https://8e.aewv5.ml)
 
 ### [动态网加密入口](https://cc3.aewte.cf/aeww/e4245t)
 
