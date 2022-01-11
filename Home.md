@@ -16,7 +16,7 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://66t.gccbv.ga)
+### [聚缘阁禁闻导航](https://d2.gccbv.cf)
 
 ### [动态网加密入口](https://r4.gccbv.cf/aeww/e4245t)
 
