@@ -18,7 +18,7 @@
 
 ### [聚缘阁禁闻导航](https://d2.gccbv.cf)
 
-### [动态网加密入口](https://r4.gccbv.cf/aeww/e4245t)
+### [动态网加密入口](https://6y.guut.ga/aeww/e4245t)
 
 ### [新唐人高速入口](https://66a.u9a0f.xyz/aeww/e5t)
 
