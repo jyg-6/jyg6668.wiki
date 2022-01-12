@@ -16,21 +16,22 @@
 ***
 一键点击 轻松翻墙
 
-### [动态网加密入口](https://8t.gccbv.tk/afff/n333r)
+### [动态网加密入口](https://567.upks.gq//afff/n333r)
 
-### [无界网加密入口](https://8t.gccbv.tk/afff/n12r)
+### [无界网加密入口](https://567.upks.gq//afff/n12r)
 
-### [新唐人高速入口](https://8t.gccbv.tk/mmmg/e5n)
+### [新唐人高速入口](https://567.upks.gq//mmmg/e5n)
 
-### [大纪元高速入口](https://8t.gccbv.tk/yyyyy/e7n)
+### [大纪元高速入口](https://567.upks.gq//yyyyy/e7n)
 
-### [明慧网高速入口](https://8t.gccbv.tk/aakkk/e3m)
+### [明慧网高速入口](https://567.upks.gq//aakkk/e3m)
 
-### [阿波罗高速入口](https://8t.gccbv.tk/aakkk/e13m)
+### [阿波罗高速入口](https://567.upks.gq//aakkk/e13m)
 
-### [看中国高速入口](https://8t.gccbv.tk/aakkk/e11m)
+### [看中国高速入口](https://567.upks.gq//aakkk/e11m)
 
-### [美国之音高速入口](https://8t.gccbv.tk/aakkk/e18m)
+### [美国之音高速入口](https://567.upks.gq//aakkk/e18m)
+
 
 
 
