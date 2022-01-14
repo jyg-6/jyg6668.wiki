@@ -16,7 +16,7 @@
 ***
 一键点击 轻松翻墙
 
-#### [动态网加密入口](https://66a.waba8.cf/afff/n333r)
+### [动态网加密入口](https://66a.waba8.cf/afff/n333r)
 
 ### [无界网加密入口](https://66a.waba8.cf/afff/n12r)
 
