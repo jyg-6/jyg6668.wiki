@@ -16,7 +16,7 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://885.fawwa.buzz)
+### [聚缘阁禁闻导航](https://old-shadow-362b.a225.workers.dev/)
 
 ### [动态网加密入口](https://jyg66.lian.workers.dev/jyg/e444r)
 
@@ -25,6 +25,8 @@
 ### [新唐人高速入口](https://jyg66.lian.workers.dev/mmmg/e5n)
 
 ### [大纪元高速入口](https://jyg66.lian.workers.dev/yyyyy/e7n)
+
+### [退党网高速入口](https://jyg66.lian.workers.dev/aakkk/e8m)
 
 ### [明慧网高速入口](https://jyg66.lian.workers.dev/aakkk/e3m)
 
