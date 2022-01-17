@@ -16,7 +16,7 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](http://t5.iooza2.gq)
+### [聚缘阁禁闻导航](https://147.a225.workers.dev)
 
 ### [动态网加密入口](https://663.iooza8.gq/jyg/e444r)
 
