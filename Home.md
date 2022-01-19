@@ -18,24 +18,23 @@
 
 ### [聚缘阁禁闻导航](https://147.a225.workers.dev)
 
-### [动态网加密入口](http://77.iooza5.tk/jwwg/e444r)
+### [动态网加密入口](https://b2.zwoa9.cf/jyg/e444r)
 
-### [无界网加密入口](http://77.iooza5.tk/awwf/n12r)
+### [无界网加密入口](https://b2.zwoa9.cf/afff/n12r)
 
-### [新唐人高速入口](http://77.iooza5.tk/meeg/e5n)
+### [新唐人高速入口](https://b2.zwoa9.cf/mmmg/e5n)
 
-### [大纪元高速入口](http://77.iooza5.tk/yeyy/e7n)
+### [大纪元高速入口](https://b2.zwoa9.cf/yyyyy/e7n)
 
-### [退党网高速入口](http://77.iooza5.tk/aaeeek/e8m)
+### [退党网高速入口](https://b2.zwoa9.cf/aakkk/e8m)
 
-### [明慧网高速入口](http://77.iooza5.tk/aeekk/e3m)
+### [明慧网高速入口](https://b2.zwoa9.cf/aakkk/e3m)
 
-### [阿波罗高速入口](http://77.iooza5.tk/abbkk/e13m)
+### [阿波罗高速入口](https://b2.zwoa9.cf/aakkk/e13m)
 
-### [看中国高速入口](http://77.iooza5.tk/bbbbk/e11m)
+### [看中国高速入口](https://b2.zwoa9.cf/aakkk/e11m)
 
-### [美国之音高速入口](http://77.iooza5.tk/dddd/e18m)
-
+### [美国之音高速入口](https://b2.zwoa9.cf/aakkk/e18m)
 
 
 
