@@ -17,7 +17,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](https://go.3ee.workers.dev)
+### [聚缘阁禁闻导航](https://6t.oooa7.ga)
 
 ### [动态网加密入口](https://6t.oooa5.ga/jyg/e444r)
 
