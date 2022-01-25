@@ -19,21 +19,21 @@
 
 ### [聚缘阁禁闻导航](https://dh1.a225.workers.dev)
 
-### [动态网加密入口](https://aa2.oooa4.tk/jyg/e444r)
+### [动态网加密入口](https://bg4.3l736.xyz/jyg/e444r)
 
-### [无界网加密入口](https://aa2.oooa4.tk/afff/n12r)
+### [无界网加密入口](https://bg4.3l736.xyz/afff/n12r)
 
-### [新唐人高速入口](https://aa2.oooa4.tk/mmmg/e5n)
+### [新唐人高速入口](https://bg4.3l736.xyz/mmmg/e5n)
 
-### [大纪元高速入口](https://aa2.oooa4.tk/yyyyy/e7n)
+### [大纪元高速入口](https://bg4.3l736.xyz/yyyyy/e7n)
 
-### [退党网高速入口](https://aa2.oooa4.tk/aakkk/e8m)
+### [退党网高速入口](https://bg4.3l736.xyz/aakkk/e8m)
 
-### [明慧网高速入口](https://aa2.oooa4.tk/aakkk/e3m)
+### [明慧网高速入口](https://bg4.3l736.xyz/aakkk/e3m)
 
-### [阿波罗高速入口](https://aa2.oooa4.tk/aakkk/e13m)
+### [阿波罗高速入口](https://bg4.3l736.xyz/aakkk/e13m)
 
-### [看中国高速入口](https://aa2.oooa4.tk/aakkk/e11m)
+### [看中国高速入口](https://bg4.3l736.xyz/aakkk/e11m)
 
 ### [美国之音高速入口](https://aa2.oooa4.tk/aakkk/e18m)
 
