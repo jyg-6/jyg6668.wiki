@@ -18,7 +18,7 @@
 
 ### [聚缘阁视频网站](https://jygtv2.gaew3.workers.dev)
 
-### [聚缘阁禁闻导航](https://dh3.a225.workers.dev)
+### [聚缘阁禁闻导航](https://dht1.lian.workers.dev)
 
 ### [动态网加密入口](https://6c6.asse2.xyz/jyg/e444r)
 
