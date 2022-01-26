@@ -16,6 +16,7 @@
 ***
 一键点击 轻松翻墙
 
+### [聚缘阁禁闻导航](https://jygtv2.gaew3.workers.dev)
 
 ### [聚缘阁禁闻导航](https://dh3.a225.workers.dev)
 
