@@ -17,7 +17,7 @@
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](https://d4.lian.workers.dev)
+### [聚缘阁禁闻导航](https://dh3.a225.workers.dev)
 
 ### [动态网加密入口](https://147.oooa9.cf/jyg/e444r)
 
