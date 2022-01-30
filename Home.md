@@ -16,7 +16,7 @@
 ***
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://dh2.baop.workers.dev)
+### [聚缘阁禁闻导航](httpos://dh.bftw8.tk)
 
 ### [动态网加密入口](https://123.bftw8.tk/dwwe3/e444r)
 
