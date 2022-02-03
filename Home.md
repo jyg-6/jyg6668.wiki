@@ -20,23 +20,23 @@
 
 ### [聚缘阁禁闻导航](https://dh.bftw8.tk)
 
-### [动态网加密入口](https://66y.domia.gq/dwwe3/e444a)
+### [动态网加密入口](https://y6.bttfk.gq/dwwe3/e444a)
 
-### [无界网加密入口](https://66y.domia.gq/abbbb/n12a)
+### [无界网加密入口](https://y6.bttfk.gq/abbbb/n12a)
 
-### [新唐人高速入口](https://66y.domia.gq/mtttt/e5r)
+### [新唐人高速入口](https://y6.bttfk.gq/mtttt/e5r)
 
-### [大纪元高速入口](https://66y.domia.gq/yyyyy/e7b)
+### [大纪元高速入口](https://y6.bttfk.gq/yyyyy/e7b)
 
-### [退党网高速入口](https://66y.domia.gq/aakkk/e8h)
+### [退党网高速入口](https://y6.bttfk.gq/aakkk/e8h)
 
-### [明慧网高速入口](https://66y.domia.gq/aakkk/e3r)
+### [明慧网高速入口](https://y6.bttfk.gq/aakkk/e3r)
 
-### [阿波罗高速入口](https://66y.domia.gq/aakkk/e13e)
+### [阿波罗高速入口](https://y6.bttfk.gq/aakkk/e13e)
 
-### [看中国高速入口](https://66y.domia.gq/aakkk/e11n)
+### [看中国高速入口](https://y6.bttfk.gq/aakkk/e11n)
 
-### [美国之音高速入口](https://123.bftw8.tk/aakkk/e18m)
+### [美国之音高速入口](https://y6.bttfk.gq/aakkk/e18m)
 
 
 ***
