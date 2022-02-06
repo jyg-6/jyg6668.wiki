@@ -20,7 +20,7 @@
 
 ### [聚缘阁禁闻导航](https://dh66.jopk.workers.dev)
 
-### [动态网加密入口](https://s2.manhf.ml/dwwe3/e444a)
+### [动态网加密入口](https://git.pooum.gq/dwoo/u444p)
 
 ### [无界网加密入口](https://s2.manhf.ml/abbbb/n12a)
 
