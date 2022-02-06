@@ -18,7 +18,7 @@
 
 **新年礼包，无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
-### [聚缘阁禁闻导航](https://dh6.ngbc.tk)
+### [聚缘阁禁闻导航](https://dh66.jopk.workers.dev)
 
 ### [动态网加密入口](https://s2.manhf.ml/dwwe3/e444a)
 
