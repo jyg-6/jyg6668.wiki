@@ -20,23 +20,23 @@
 
 ### [聚缘阁禁闻导航](https://dh66.jopk.workers.dev)
 
-### [动态网加密入口](https://git.pooum.gq/dwoo/u444p)
+### [动态网加密入口](https://g24.riiek.tk/dwoo/u444p)
 
-### [无界网加密入口](https://s2.manhf.ml/abbbb/n12a)
+### [无界网加密入口](https://g24.riiek.tk/abbbb/n12a)
 
-### [新唐人高速入口](https://s2.manhf.ml/mtttt/e5r)
+### [新唐人高速入口](https://g23.riiek.tk/mtttt/e5r)
 
-### [大纪元高速入口](https://s2.manhf.ml/yyyyy/e7b)
+### [大纪元高速入口](https://g23.riiek.tk/yyyyy/e7b)
 
-### [退党网高速入口](https://s2.manhf.ml/aakkk/e8h)
+### [退党网高速入口](https://g21.riiek.tk/aakkk/e8h)
 
-### [明慧网高速入口](https://s2.manhf.ml/aakkk/e3r)
+### [明慧网高速入口](https://g24.riiek.tk/aakkk/e3r)
 
-### [阿波罗高速入口](https://s2.manhf.ml/aakkk/e13e)
+### [阿波罗高速入口](https://g24.riiek.tk/aakkk/e13e)
 
-### [看中国高速入口](https://s2.manhf.ml/aakkk/e11n)
+### [看中国高速入口](https://g24.riiek.tk/aakkk/e11n)
 
-### [美国之音高速入口](https://s2.manhf.ml/aakkk/e18m)
+### [美国之音高速入口](https://g24.riiek.tk/aakkk/e18m)
 
 
 ***
