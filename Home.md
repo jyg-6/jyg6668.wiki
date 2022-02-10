@@ -20,23 +20,23 @@
 
 ### [聚缘阁禁闻导航](https://dh77.49op.ga)
 
-### [动态网加密入口](https://4r.dokuu.cf/dwoo/u444p)
+### [动态网加密入口](https://66w.bfaac.gq/dwoo/u444p)
 
-### [无界网加密入口](https://4r.dokuu.cf/abbbb/n12a)
+### [无界网加密入口](https://66w.bfaac.gq/abbbb/n12a)
 
-### [新唐人高速入口](https://4r.dokuu.cf/mtttt/e5r)
+### [新唐人高速入口](https://66w.bfaac.gq/mtttt/e5r)
 
-### [大纪元高速入口](https://4r.dokuu.cf/yyyyy/e7b)
+### [大纪元高速入口](https://66w.bfaac.gq/yyyyy/e7b)
 
-### [退党网高速入口](https://4r.dokuu.cf/aakkk/e8h)
+### [退党网高速入口](https://66w.bfaac.gq/aakkk/e8h)
 
-### [明慧网高速入口](https://4r.dokuu.cf/aakkk/e3r)
+### [明慧网高速入口](https://66w.bfaac.gq/aakkk/e3r)
 
-### [阿波罗高速入口](https://4r.dokuu.cf/aakkk/e13e)
+### [阿波罗高速入口](https://66w.bfaac.gq/aakkk/e13e)
 
-### [看中国高速入口](https://4r.dokuu.cf/aakkk/e11n)
+### [看中国高速入口](https://66w.bfaac.gq/aakkk/e11n)
 
-### [美国之音高速入口](https://4r.dokuu.cf/aakkk/e18m)
+### [美国之音高速入口](https://66w.bfaac.gq/aakkk/e18m)
 
 
 ***
