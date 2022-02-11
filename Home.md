@@ -20,23 +20,23 @@
 
 ### [聚缘阁禁闻导航](https://d9.utrd.tk)
 
-### [动态网加密入口](https://24.utrd.tk/dwoo/u444p)
+### [动态网加密入口](https://4e.muuyt.cf/dwoo/u444p)
 
-### [无界网加密入口](https://24.utrd.tk/abbbb/n12a)
+### [无界网加密入口](https://4e.muuyt.cf/abbbb/n12a)
 
-### [新唐人高速入口](https://24.utrd.tk/mtttt/e5r)
+### [新唐人高速入口](https://4e.muuyt.cf/mtttt/e5r)
 
-### [大纪元高速入口](https://24.utrd.tk/yyyyy/e7b)
+### [大纪元高速入口](https://4e.muuyt.cf/yyyyy/e7b)
 
-### [退党网高速入口](https://24.utrd.tk/aakkk/e8h)
+### [退党网高速入口](https://4e.muuyt.cf/aakkk/e8h)
 
-### [明慧网高速入口](https://24.utrd.tk/aakkk/e3r)
+### [明慧网高速入口](https://4e.muuyt.cf/aakkk/e3r)
 
-### [阿波罗高速入口](https://24.utrd.tk/aakkk/e13e)
+### [阿波罗高速入口](https://4e.muuyt.cf/aakkk/e13e)
 
-### [看中国高速入口](https://24.utrd.tk/aakkk/e11n)
+### [看中国高速入口](https://4e.muuyt.cf/aakkk/e11n)
 
-### [美国之音高速入口](https://24.utrd.tk/aakkk/e18m)
+### [美国之音高速入口](https://4e.muuyt.cf/aakkk/e18m)
 
 
 ***
