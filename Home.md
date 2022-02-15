@@ -19,7 +19,7 @@
 
 ### [聚缘阁禁闻导航](https://dt.hyytr.ml)
 
-### [动态网加密入口](https://25.iuytf.tk/dwoo/u444p)
+### [动态网加密入口](https://a1.ffnfy.tk/dwoo/u444p)
 
 ### [无界网加密入口](https://6t.ffnfy.cf/abbbb/n12a)
 
