@@ -21,11 +21,11 @@
 
 ### [动态网加密入口](https://24.ffnfy.cf/dwoo/u444p)
 
-### [无界网加密入口](https://24.ffnfy.cf/abbbb/n12a)
+### [无界网加密入口](https://e6.yeee4.cf/abbbb/n12a)
 
-### [新唐人高速入口](https://24.ffnfy.cf/mtttt/e5r)
+### [新唐人高速入口](https://e6.yeee4.cf/mtttt/e5r)
 
-### [大纪元高速入口](https://24.ffnfy.cf/yyyyy/e7b)
+### [大纪元高速入口](https://e6.yeee4.cf/yyyyy/e7b)
 
 ### [退党网高速入口](https://24.ffnfy.cf/aakkk/e8h)
 
