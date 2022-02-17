@@ -23,9 +23,9 @@
 
 ### [无界网加密入口](https://46.nggtr.tk/abbbb/n12a)
 
-### [新唐人高速入口](https://46.nggtr.tk/mtttt/e5r)
+### [新唐人高速入口](https://6t.nggtr.cf/mtttt/e5r)
 
-### [大纪元高速入口](https://46.nggtr.tk/yyyyy/e7b)
+### [大纪元高速入口](https://6t.nggtr.cf/yyyyy/e7b)
 
 ### [退党网高速入口](https://46.nggtr.tk/aakkk/e8h)
 
