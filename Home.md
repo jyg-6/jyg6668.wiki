@@ -17,7 +17,7 @@
 
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
-### [聚缘阁禁闻导航](https://d14.glne2.cf)
+### [聚缘阁禁闻导航](http://d14.glne2.cf)
 
 ### [动态网加密入口](https://ac.fryu.cf/dho/u444p)
 
