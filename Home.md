@@ -19,23 +19,23 @@
 
 ### [聚缘阁禁闻导航](http://d6.nggtr.gq)
 
-### [动态网加密入口](https://46.nggtr.tk/dwoo/u444p)
+### [动态网加密入口](https://14.hheer.ml/dho/u444p)
 
-### [无界网加密入口](https://46.nggtr.tk/abbbb/n12a)
+### [无界网加密入口](https://14.hheer.ml/ayb/n12a)
 
-### [新唐人高速入口](https://6t.nggtr.cf/mtttt/e5r)
+### [新唐人高速入口](https://14.hheer.ml/mthhtt/a5r)
 
-### [大纪元高速入口](https://6t.nggtr.cf/yyyyy/e7b)
+### [大纪元高速入口](https://14.hheer.ml/yhhhy/e7e)
 
-### [退党网高速入口](https://46.nggtr.tk/aakkk/e8h)
+### [退党网高速入口](https://14.hheer.ml/arrrkk/e8e)
 
-### [明慧网高速入口](https://46.nggtr.tk/aakkk/e3r)
+### [明慧网高速入口](https://14.hheer.ml/urrk/e3b)
 
-### [阿波罗高速入口](https://46.nggtr.tk/aakkk/e13e)
+### [阿波罗高速入口](https://14.hheer.ml/asskk/e13a)
 
-### [看中国高速入口](https://46.nggtr.tk/aakkk/e11n)
+### [看中国高速入口](https://14.hheer.ml/aakkk/y11n)
 
-### [美国之音高速入口](https://46.nggtr.tk/aakkk/e18m)
+### [美国之音高速入口](https://14.hheer.ml/annhkk/e18m)
 
 ***
 
