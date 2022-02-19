@@ -17,25 +17,25 @@
 
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
-### [聚缘阁禁闻导航](http://d6.nggtr.gq)
+### [聚缘阁禁闻导航](http://d5.fgae.ml)
 
-### [动态网加密入口](https://25.zdaa2.ga/dwoo/u444p)
+### [动态网加密入口](https://74.fgae.ml/dho/u444p)
 
-### [无界网加密入口](https://25.zdaa2.ga/abbbb/n12a)
+### [无界网加密入口](https://74.fgae.ml/ayb/n12a)
 
-### [新唐人高速入口](https://25.zdaa2.ga/mtttt/e5r)
+### [新唐人高速入口](https://74.fgae.ml/mthhtt/a5r)
 
-### [大纪元高速入口](https://25.zdaa2.ga/yyyyy/e7b)
+### [大纪元高速入口](https://74.fgae.ml/yhhhy/e7e)
 
-### [退党网高速入口](https://25.zdaa2.ga/aakkk/e8h)
+### [退党网高速入口](https://74.fgae.ml/arrrkk/e8e)
 
-### [明慧网高速入口](https://25.zdaa2.ga/aakkk/e3r)
+### [明慧网高速入口](https://74.fgae.ml/urrk/e3b)
 
-### [阿波罗高速入口](https://25.zdaa2.ga/aakkk/e13e)
+### [阿波罗高速入口](https://74.fgae.ml/asskk/e13a)
 
-### [看中国高速入口](https://25.zdaa2.ga/aakkk/e11n)
+### [看中国高速入口](https://74.fgae.ml/aakkk/y11n)
 
-### [美国之音高速入口](https://25.zdaa2.ga/aakkk/e18m)
+### [美国之音高速入口](https://74.fgae.ml/annhkk/e18m)
 
 ***
 
