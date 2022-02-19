@@ -19,21 +19,21 @@
 
 ### [聚缘阁禁闻导航](http://d5.fgae.ml)
 
-### [动态网加密入口](https://67.geryk.ga/dho/u444p)
+### [动态网加密入口](https://fee.ffa-trading.nl/dho/u444p)
 
-### [无界网加密入口](https://67.geryk.ga/ayb/n12a)
+### [无界网加密入口](https://fee.ffa-trading.nl/ayb/n12a)
 
-### [新唐人高速入口](https://67.geryk.ga/mthhtt/a5r)
+### [新唐人高速入口](https://fee.ffa-trading.nl/mthhtt/a5r)
 
-### [大纪元高速入口](https://67.geryk.ga/yhhhy/e7e)
+### [大纪元高速入口](https://fee.ffa-trading.nl/yhhhy/e7e)
 
-### [退党网高速入口](https://67.geryk.ga/arrrkk/e8e)
+### [退党网高速入口](https://fee.ffa-trading.nl/arrrkk/e8e)
 
-### [明慧网高速入口](https://67.geryk.ga/urrk/e3b)
+### [明慧网高速入口](https://fee.ffa-trading.nl/urrk/e3b)
 
-### [阿波罗高速入口](https://67.geryk.ga/asskk/e13a)
+### [阿波罗高速入口](https://fee.ffa-trading.nl/asskk/e13a)
 
-### [看中国高速入口](https://67.geryk.ga/aakkk/y11n)
+### [看中国高速入口](https://fee.ffa-trading.nl/aakkk/y11n)
 
 ### [美国之音高速入口](https://67.geryk.ga/annhkk/e18m)
 
