@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://jygtv.jopk.workers.dev/)
 
-### [聚缘阁禁闻导航](https://du.jopk.workers.dev)
+### [聚缘阁禁闻导航](https://aaattt6.s3.ap-east-1.amazonaws.com/index.html)
 
 ### [动态网加密入口](https://23.uooph.cf/dwoo/u444p)
 
