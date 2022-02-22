@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://325.eww3.workers.dev)
 
-### [聚缘阁禁闻导航](https://d557.eww3.workers.dev)
+### [聚缘阁禁闻导航](https://dh98.qarfew.workers.dev)
 
 ### [动态网加密入口](https://g4.byoon.ml/dhott/u444p)
 
