@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://d557.eww3.workers.dev)
 
-### [动态网加密入口](https://62.byoon.cf/dwoo/u444p)
+### [动态网加密入口](https://g4.byoon.ml/dhott/u444p)
 
-### [无界网加密入口](https://62.byoon.cf/abbbb/n12a)
+### [无界网加密入口](https://g4.byoon.ml/auuu/n12a)
 
-### [新唐人高速入口](https://62.byoon.cf/mtttt/e5r)
+### [新唐人高速入口](https://g4.byoon.ml/moot/a5r)
 
-### [大纪元高速入口](https://62.byoon.cf/yyyyy/e7b)
+### [大纪元高速入口](https://g4.byoon.ml/yhhpp/e7e)
 
-### [退党网高速入口](https://62.byoon.cf/aakkk/e8h)
+### [退党网高速入口](https://g4.byoon.ml/arrw/e8e)
 
-### [明慧网高速入口](https://62.byoon.cf/aakkk/e3r)
+### [明慧网高速入口](https://g4.byoon.ml/urbb/e3b)
 
-### [阿波罗高速入口](https://62.byoon.cf/aakkk/e13e)
+### [阿波罗高速入口](https://g4.byoon.ml/asop/e13a)
 
-### [看中国高速入口](https://62.byoon.cf/aakkk/e11n)
+### [看中国高速入口](https://g4.byoon.ml/aaker/y11n)
 
-### [美国之音高速入口](https://62.byoon.cf/aakkk/e18m)
+### [美国之音高速入口](https://g4.byoon.ml/annkl/e18m)
 
 ***
 
