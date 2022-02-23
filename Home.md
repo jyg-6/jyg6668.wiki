@@ -18,9 +18,9 @@
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
 
-### [聚缘阁视频网站](https://vaae3.rwyw43.workers.dev)
+### [聚缘阁视频网站](https://v657.uioj.workers.dev/)
 
-### [聚缘阁禁闻导航](https://dh789o.rwyw43.workers.dev)
+### [聚缘阁禁闻导航](https://d456.uioj.workers.dev)
 
 ### [动态网加密入口](https://64.muyyt.cf/dhott/u444p)
 
