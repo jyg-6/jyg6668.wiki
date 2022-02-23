@@ -22,11 +22,11 @@
 
 ### [聚缘阁禁闻导航](https://dh789o.rwyw43.workers.dev)
 
-### [动态网加密入口](https://gj.gopee.tk/dhott/u444p)
+### [动态网加密入口](https://61.gopee.ga/dhott/u444p)
 
-### [无界网加密入口](https://gj.gopee.tk/auuu/n12a)
+### [无界网加密入口](https://62.gopee.ga/auuu/n12a)
 
-### [新唐人高速入口](https://gj.gopee.tk/moot/a5r)
+### [新唐人高速入口](https://61.gopee.ga/moot/a5r)
 
 ### [大纪元高速入口](https://gj.gopee.tk/yhhpp/e7e)
 
