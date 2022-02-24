@@ -22,7 +22,7 @@
 
 ### [聚缘阁禁闻导航](https://v23221.254oij.workers.dev)
 
-### [动态网加密入口](https://67.ebra3.gq/duutt/u444p)
+### [动态网加密入口](https://t9.vcnng.gq/daauutt/r45655p)
 
 ### [无界网加密入口](https://67.ebra3.gq/abbru/n12a)
 
