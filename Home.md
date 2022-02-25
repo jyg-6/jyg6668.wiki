@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://v2.fmrb1.cf)
 
-### [聚缘阁禁闻导航](https://d2.ebra7.gq/)
+### [聚缘阁禁闻导航](https://d4.haaqq.gq)
 
 ### [动态网加密入口](https://66y.haaqq.gq/duutt/u444p)
 
