@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://v-shape-2a5d.owge.workers.dev)
 
-### [聚缘阁禁闻导航](https://d4.haaqq.gq)
+### [聚缘阁禁闻导航](https://d-dust-1640.owge.workers.dev)
 
 ### [动态网加密入口](https://66.hyyr5.ga/deett/u4555p)
 
