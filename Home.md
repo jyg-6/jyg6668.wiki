@@ -22,23 +22,24 @@
 
 ### [聚缘阁禁闻导航](https://d4.haaqq.gq)
 
-### [动态网加密入口](https://ju.here4.ml/duutt/u444p)
+### [动态网加密入口](https://66.hyyr5.ga/deett/u4555p)
 
-### [无界网加密入口](https://ju.here4.ml/abbru/n12a)
+### [无界网加密入口](https://66.hyyr5.ga/aeeu/r12a)
 
-### [新唐人高速入口](https://ju.here4.ml/morrt/a5r)
+### [新唐人高速入口](https://66.hyyr5.ga/moeert/rb5r)
 
-### [大纪元高速入口](https://ju.here4.ml/yuup/e7e)
+### [大纪元高速入口](https://66.hyyr5.ga/yvvv/r7e)
 
-### [退党网高速入口](https://ju.here4.ml/akkkw/e8e)
+### [退党网高速入口](https://66.hyyr5.ga/akvvkw/g8e)
 
-### [明慧网高速入口](https://ju.here4.ml/urtb/e3b)
+### [明慧网高速入口](https://66.hyyr5.ga/uvvvb/n3b)
 
-### [阿波罗高速入口](https://ju.here4.ml/aso5p/e13a)
+### [阿波罗高速入口](https://66.hyyr5.ga/asvvvp/o13a)
 
-### [看中国高速入口](https://ju.here4.ml/aa5ker/y11n)
+### [看中国高速入口](https://66.hyyr5.ga/avvver/b11n)
 
-### [美国之音高速入口](https://ju.here4.ml/nn3kl/e18m)
+### [美国之音高速入口](https://66.hyyr5.ga/nnewwl/l18m)
+
 ***
 
 
