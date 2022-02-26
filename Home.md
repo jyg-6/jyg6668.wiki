@@ -38,7 +38,7 @@
 
 ### [看中国高速入口](https://66.hyyr5.ga/avvver/b11n)
 
-### [美国之音高速入口](https://66.hyyr5.ga/nnewwl/l18m)
+### [美国之音高速入口](https://66.hyyr5.ga/nnewwl/el18m)
 
 ***
 
