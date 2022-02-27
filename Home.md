@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://d-dust-1640.owge.workers.dev)
 
-### [动态网加密入口](https://67.apioo.ga/duyytt/t444p)
+### [动态网加密入口](https://66.gvba.cf/duyytt/t444p)
 
-### [无界网加密入口](https://67.apioo.ga/avvru/n12t)
+### [无界网加密入口](https://66.gvba.cf/avvru/n12t)
 
-### [新唐人高速入口](https://67.apioo.ga/ooort/a5t)
+### [新唐人高速入口](https://66.gvba.cf/ooort/a5t)
 
-### [大纪元高速入口](https://67.apioo.ga/yeep/e7b)
+### [大纪元高速入口](https://66.gvba.cf/yeep/e7b)
 
-### [退党网高速入口](https://67.apioo.ga/akttw/w8e)
+### [退党网高速入口](https://66.gvba.cf/akttw/w8e)
 
-### [明慧网高速入口](https://67.apioo.ga/utttb/e3w)
+### [明慧网高速入口](https://66.gvba.cf/utttb/e3w)
 
-### [阿波罗高速入口](https://67.apioo.ga/aso5p/p13a)
+### [阿波罗高速入口](https://66.gvba.cf/aso5p/p13a)
 
-### [看中国高速入口](https://67.apioo.ga/aa5ker/p11n)
+### [看中国高速入口](https://66.gvba.cf/aa5ker/p11n)
 
-### [美国之音高速入口](https://67.apioo.ga/nn3kl/y18m)
+### [美国之音高速入口](https://66.gvba.cf/nn3kl/y18m)
 
 ***
 
