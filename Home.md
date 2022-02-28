@@ -26,7 +26,7 @@
 
 ### [无界网加密入口](https://gy.6666f.ga/aeeu/n12a)
 
-### [新唐人高速入口](https://gy.6666f.ga/moeert/cb5r)
+### [新唐人高速入口](https://gy.6666f.ga/moeert/c5r)
 
 ### [大纪元高速入口](https://gy.6666f.ga/yvvv/r7c)
 
