@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://v43.aaaew.tk/)
 
-### [聚缘阁禁闻导航](https://d-dust-1640.owge.workers.dev)
+### [聚缘阁禁闻导航](https://d67.5678a.ml/)
 
 ### [动态网加密入口](https://66.23tr.ga/deertt/u45565p)
 
