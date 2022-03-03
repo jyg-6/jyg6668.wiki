@@ -38,7 +38,7 @@
 
 ### [看中国高速入口](https://66t.baowd.gq/accer/c11n)
 
-### [美国之音高速入口](https://66t.baowd.gq/noewwl/cl18m)
+### [美国之音高速入口](https://66t.baowd.gq/noewwl/g18m)
 ***
 
 
