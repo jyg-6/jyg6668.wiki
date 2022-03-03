@@ -22,7 +22,7 @@
 
 ### [聚缘阁禁闻导航](https://d44.hssse.ga/)
 
-### [动态网加密入口](https://667.baonj.ga/jjttt/u45565p)
+### [动态网加密入口](https://6r.gsr3.tk/jjttt/u45565p)
 
 ### [无界网加密入口](https://667.baonj.ga/auuuu/r12a)
 
