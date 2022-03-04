@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://v6.aegge.gq/)
 
-### [聚缘阁禁闻导航](https://fdd.ebra2.cf/)
+### [聚缘阁禁闻导航](https://d1.502yy.tk/)
 
 ### [动态网加密入口](https://6y.aewb1.tk/jjttt/u45565p)
 
