@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://fdd.ebra2.cf/)
 
-### [动态网加密入口](https://8877.ebra1.cf/duyytt/t444p)
+### [动态网加密入口](https://6y.aewb1.tk/jjttt/u45565p)
 
-### [无界网加密入口](https://8877.ebra1.cf/abbu/n12t)
+### [无界网加密入口](https://6y.aewb1.tk/auuuu/r12a)
 
-### [新唐人高速入口](https://8877.ebra1.cf/oofft/a5t)
+### [新唐人高速入口](https://6y.aewb1.tk/vvvrt/r5r)
 
-### [大纪元高速入口](https://8877.ebra1.cf/yyyye/e7b)
+### [大纪元高速入口](https://6y.aewb1.tk/yvee/b7c)
 
-### [退党网高速入口](https://8877.ebra1.cf/akccc/w8e)
+### [退党网高速入口](https://6y.aewb1.tk/aeekw/b8c)
 
-### [明慧网高速入口](https://8877.ebra1.cf/utbbbb/e3w)
+### [明慧网高速入口](https://6y.aewb1.tk/uvnnb/n3c)
 
-### [阿波罗高速入口](https://8877.ebra1.cf/acccs/p13a)
+### [阿波罗高速入口](https://6y.aewb1.tk/aaanp/c13a)
 
-### [看中国高速入口](https://8877.ebra1.cf/abbbr/p11n)
+### [看中国高速入口](https://6y.aewb1.tk/accer/c11n)
 
-### [美国之音高速入口](https://8877.ebra1.cf/nngg/y18m)
+### [美国之音高速入口](https://6y.aewb1.tk/noewwl/t18m)
 
 ***
 
