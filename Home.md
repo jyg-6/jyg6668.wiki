@@ -22,11 +22,11 @@
 
 ### [聚缘阁禁闻导航](https://ddellow-heart-7d10.gi6vi15d.workers.dev)
 
-### [动态网加密入口](https://fa.aabvg.cf/cccst/g444p)
+### [动态网加密入口](https://aq.aabvg.cf/cccst/g444p)
 
-### [无界网加密入口](https://fa.aabvg.cf/bhhhu/g12t)
+### [无界网加密入口](https://aw.aabvg.cf/bhhhu/g12t)
 
-### [新唐人高速入口](https://fa.aabvg.cf/dddd/d5t)
+### [新唐人高速入口](https://ae.aabvg.cf/dddd/d5t)
 
 ### [大纪元高速入口](https://fa.aabvg.cf/fddde/d7b)
 
