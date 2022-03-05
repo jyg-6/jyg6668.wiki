@@ -22,23 +22,24 @@
 
 ### [聚缘阁禁闻导航](https://6t.nfbp2.cf/)
 
-### [动态网加密入口](https://cca.nfbp1.ml/duyytt/t444p)
+### [动态网加密入口](https://66y.baonj.ml/jjcbc/u45565p)
 
-### [无界网加密入口](https://cca.nfbp1.ml/abbu/n12t)
+### [无界网加密入口](https://66y.baonj.ml/yybbb/r12a)
 
-### [新唐人高速入口](https://cca.nfbp1.ml/oofft/a5t)
+### [新唐人高速入口](https://66y.baonj.ml/ccmmm/r5r)
 
-### [大纪元高速入口](https://cca.nfbp1.ml/yyyye/e7b)
+### [大纪元高速入口](https://66y.baonj.ml/ymmm/b7c)
 
-### [退党网高速入口](https://cca.nfbp1.ml/akccc/w8e)
+### [退党网高速入口](https://66y.baonj.ml/ffwww/b8c)
 
-### [明慧网高速入口](https://cca.nfbp1.ml/utbbbb/e3w)
+### [明慧网高速入口](https://66y.baonj.ml/cgggff/n3c)
 
-### [阿波罗高速入口](https://cca.nfbp1.ml/acccs/p13a)
+### [阿波罗高速入口](https://66y.baonj.ml/ccceee/c13a)
 
-### [看中国高速入口](https://cca.nfbp1.ml/abbbr/p11n)
+### [看中国高速入口](https://66y.baonj.ml/nnnqqq/c11n)
 
-### [美国之音高速入口](https://cca.nfbp1.ml/nngg/y18m)
+### [美国之音高速入口](https://66y.baonj.ml/ccmml/t18m)
+
 
 ***
 
