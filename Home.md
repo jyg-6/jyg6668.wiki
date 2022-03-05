@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://v2.naeyu.ml)
 
-### [聚缘阁禁闻导航](https://6t.nfbp2.cf/)
+### [聚缘阁禁闻导航](https://ddellow-heart-7d10.gi6vi15d.workers.dev)
 
 ### [动态网加密入口](https://66y.baonj.ml/jjcbc/u45565p)
 
