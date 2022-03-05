@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://vvnt-king-bd8a.uysmoo4r.workers.dev)
 
-### [聚缘阁禁闻导航](https://ddellow-heart-7d10.gi6vi15d.workers.dev)
+### [聚缘阁禁闻导航](https://divine-sun-e4a8.vbw0kjvu59.workers.dev/)
 
 ### [动态网加密入口](https://aq.aabvg.cf/cccst/g444p)
 
