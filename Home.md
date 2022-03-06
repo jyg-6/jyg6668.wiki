@@ -18,27 +18,28 @@
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
 
-### [聚缘阁视频网站](https://vvnt-king-bd8a.uysmoo4r.workers.dev)
+### [聚缘阁视频网站](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [聚缘阁禁闻导航](https://divine-sun-e4a8.vbw0kjvu59.workers.dev/)
+### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [动态网加密入口](https://t55.ccddr.ml/cuuu/g444p)
+### [动态网加密入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [无界网加密入口](https://t55.ccddr.ml/buuuu/g12t)
+### [无界网加密入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [新唐人高速入口](https://t55.ccddr.ml/dkkkk/d5t)
+### [新唐人高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [大纪元高速入口](https://t55.ccddr.ml/fyyyy/d7b)
+### [大纪元高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [退党网高速入口](https://t55.ccddr.ml/reee/d8e)
+### [退党网高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [明慧网高速入口](https://t55.ccddr.ml/rwwww/d3w)
+### [明慧网高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [阿波罗高速入口](https://t55.ccddr.ml/wooo/d13a)
+### [阿波罗高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [看中国高速入口](https://t55.ccddr.ml/geeee/d11n)
+### [看中国高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [美国之音高速入口](https://t55.ccddr.ml/qyyyy/d18m)
+### [美国之音高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
+
 
 
 ***
