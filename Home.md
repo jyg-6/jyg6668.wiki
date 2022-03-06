@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://d-bold-river-9b70.n8569.workers.dev)
 
-### [动态网高速入口](https://667.yyrru.tk/cuuu/y444p)
+### [动态网高速入口](https://aae.yyrru.gq/cuuu/y444p)
 
-### [无界网高速入口](https://667.yyrru.tk/buuuu/u12t)
+### [无界网高速入口](https://aae.yyrru.gq/buuuu/u12t)
 
-### [新唐人高速入口](https://667.yyrru.tk/dkkkk/u5t)
+### [新唐人高速入口](https://aae.yyrru.gq/dkkkk/u5t)
 
-### [大纪元高速入口](https://667.yyrru.tk/fyyyy/d7t)
+### [大纪元高速入口](https://aae.yyrru.gq/fyyyy/d7t)
 
-### [退党网高速入口](https://667.yyrru.tk/reee/d8t)
+### [退党网高速入口](https://aae.yyrru.gq/reee/d8t)
 
-### [明慧网高速入口](https://667.yyrru.tk/rwwww/d3e)
+### [明慧网高速入口](https://aae.yyrru.gq/rwwww/d3e)
 
-### [阿波罗高速入口](https://667.yyrru.tk/wooo/e13a)
+### [阿波罗高速入口](https://aae.yyrru.gq/wooo/e13a)
 
-### [看中国高速入口](https://667.yyrru.tk/geeee/a11n)
+### [看中国高速入口](https://aae.yyrru.gq/geeee/a11n)
 
-### [美国之音高速入口](https://667.yyrru.tk/qyyyy/a18m)
+### [美国之音高速入口](https://aae.yyrru.gq/qyyyy/a18m)
 
 
 ***
