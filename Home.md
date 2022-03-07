@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://d-bold-river-9b70.n8569.workers.dev)
 
-### [动态网高速入口](https://346.frtty.ga/jjcbc/u45565p)
+### [动态网高速入口](https://33e.getop.cf/jjcbc/u45565p)
 
-### [无界网高速入口](https://346.frtty.ga/yybbb/r12a)
+### [无界网高速入口](https://33e.getop.cf/yybbb/r12a)
 
-### [新唐人高速入口](https://346.frtty.ga/ccmmm/r5r)
+### [新唐人高速入口](https://33e.getop.cf/ccmmm/r5r)
 
-### [大纪元高速入口](https://346.frtty.ga/ymmm/b7c)
+### [大纪元高速入口](https://33e.getop.cf/ymmm/b7c)
 
-### [退党网高速入口](https://346.frtty.ga/ffwww/b8c)
+### [退党网高速入口](https://33e.getop.cf/ffwww/b8c)
 
-### [明慧网高速入口](https://346.frtty.ga/cgggff/n3c)
+### [明慧网高速入口](https://33e.getop.cf/cgggff/n3c)
 
-### [阿波罗高速入口](https://346.frtty.ga/ccceee/c13a)
+### [阿波罗高速入口](https://33e.getop.cf/ccceee/c13a)
 
-### [看中国高速入口](https://346.frtty.ga/nnnqqq/c11n)
+### [看中国高速入口](https://33e.getop.cf/nnnqqq/c11n)
 
-### [美国之音高速入口](https://346.frtty.ga/ccmml/t18m)
+### [美国之音高速入口](https://33e.getop.cf/ccmml/t18m)
 
 
 ***
