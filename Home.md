@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://e2.uuuny.tk/)
 
-### [聚缘阁禁闻导航](https://d-bold-river-9b70.n8569.workers.dev)
+### [聚缘阁禁闻导航](https://h4.uuuny.ml/)
 
 ### [动态网高速入口](https://qq3.domhy.tk/creee/y444p)
 
