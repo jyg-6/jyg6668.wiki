@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](http://h4.uuuny.ml/)
 
-### [动态网高速入口](https://qq3.domhy.tk/creee/y444p)
+### [动态网高速入口](https://u6.haoel.tk/jjcbc/u45565p)
 
-### [无界网高速入口](https://qq3.domhy.tk/aauuu/u12t)
+### [无界网高速入口](https://u6.haoel.tk/yybbb/r12a)
 
-### [新唐人高速入口](https://qq3.domhy.tk/yyyyk/u5t)
+### [新唐人高速入口](https://u6.haoel.tk/ccmmm/r5r)
 
-### [大纪元高速入口](https://qq3.domhy.tk/uuuuuy/d7t)
+### [大纪元高速入口](https://u6.haoel.tk/ymmm/b7c)
 
-### [退党网高速入口](https://qq3.domhy.tk/xxee/d8t)
+### [退党网高速入口](https://u6.haoel.tk/ffwww/b8c)
 
-### [明慧网高速入口](https://qq3.domhy.tk/xxwww/d3e)
+### [明慧网高速入口](https://u6.haoel.tk/cgggff/n3c)
 
-### [阿波罗高速入口](https://qq3.domhy.tk/xxoo/e13a)
+### [阿波罗高速入口](https://u6.haoel.tk/ccceee/c13a)
 
-### [看中国高速入口](https://qq3.domhy.tk/xxeee/a11n)
+### [看中国高速入口](https://u6.haoel.tk/nnnqqq/c11n)
 
-### [美国之音高速入口](https://qq3.domhy.tk/xxyyy/a18m)
+### [美国之音高速入口](https://u6.haoel.tk/ccmml/t18m)
 
 
 ***
