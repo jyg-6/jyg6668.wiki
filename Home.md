@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://g2.hygtr.ml)
 
-### [聚缘阁禁闻导航](https://snowy-rice-6946.uioj.workers.dev)
+### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
 
 ### [动态网高速入口](https://95.ertyu.cf/creee/y444p)
 
