@@ -22,23 +22,24 @@
 
 ### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
 
-### [动态网高速入口](https://3e.swewg.gq/creee/t444p)
+### [动态网高速入口](https://4u.feeep.gq/rree/h444p)
 
-### [无界网高速入口](https://3e.swewg.gq/acccuu/g12t)
+### [无界网高速入口](https://4u.feeep.gq/ahhcuu/h12t)
 
-### [新唐人高速入口](https://3e.swewg.gq/ycccck/u5t)
+### [新唐人高速入口](https://4u.feeep.gq/mmmmck/h5t)
 
-### [大纪元高速入口](https://3e.swewg.gq/ucccuy/g7t)
+### [大纪元高速入口](https://4u.feeep.gq/uufuuy/h7t)
 
-### [退党网高速入口](https://3e.swewg.gq/xxee/d8g)
+### [退党网高速入口](https://4u.feeep.gq/ddooe/d8h)
 
-### [明慧网高速入口](https://3e.swewg.gq/xxwww/d6g)
+### [明慧网高速入口](https://4u.feeep.gq/dddww/d6v)
 
-### [阿波罗高速入口](https://3e.swewg.gq/xxgoo/g13a)
+### [阿波罗高速入口](https://4u.feeep.gq/ddoo/v13a)
 
-### [看中国高速入口](https://3e.swewg.gq/xttge/g11n)
+### [看中国高速入口](https://4u.feeep.gq/dddge/d11n)
 
-### [美国之音高速入口](https://3e.swewg.gq/ccgggy/g18m)
+### [美国之音高速入口](https://4u.feeep.gq/ccddgy/d18m)
+
 
 
 ***
