@@ -20,7 +20,7 @@
 
 ### [聚缘阁视频网站](https://1e.finna.tk/)
 
-### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
+### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
 ### [动态网高速入口](https://uu4.rotec.gq/creee/t444p)
 
