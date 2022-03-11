@@ -22,23 +22,24 @@
 
 ### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
 
-### [动态网高速入口](https://6u.vaaae.gq/rreue/h8864p)
+### [动态网高速入口](https://gy.geeui.cf/creee/t444p)
 
-### [无界网高速入口](https://6u.vaaae.gq/gggguu/h12t)
+### [无界网高速入口](https://gy.geeui.cf/acccuu/g12t)
 
-### [新唐人高速入口](https://6u.vaaae.gq/mcccd/h5t)
+### [新唐人高速入口](https://gy.geeui.cf/ycccck/u5t)
 
-### [大纪元高速入口](https://6u.vaaae.gq/uufuuy/h7t)
+### [大纪元高速入口](https://gy.geeui.cf/ucccuy/g7t)
 
-### [退党网高速入口](https://6u.vaaae.gq/ddooe/d8h)
+### [退党网高速入口](https://gy.geeui.cf/xxee/d8g)
 
-### [明慧网高速入口](https://6u.vaaae.gq/dddww/d6v)
+### [明慧网高速入口](https://gy.geeui.cf/xxwww/d6g)
 
-### [阿波罗高速入口](https://6u.vaaae.gq/ddoo/v13a)
+### [阿波罗高速入口](https://gy.geeui.cf/xxgoo/g13a)
 
-### [看中国高速入口](https://6u.vaaae.gq/dddge/d11n)
+### [看中国高速入口](https://gy.geeui.cf/xttge/g11n)
 
-### [美国之音高速入口](https://6u.vaaae.gq/ccddgy/d18m)
+### [美国之音高速入口](https://gy.geeui.cf/ccgggy/g18m)
+
 
 ***
 
