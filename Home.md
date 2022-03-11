@@ -22,24 +22,23 @@
 
 ### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
 
-### [动态网高速入口](https://6y.ouuyt.ml/creee/t444p)
+### [动态网高速入口](https://uu4.rotec.gq/creee/t444p)
 
-### [无界网高速入口](https://6y.ouuyt.ml/acccuu/g12t)
+### [无界网高速入口](https://uu4.rotec.gq/anvuu/v12t)
 
-### [新唐人高速入口](https://6y.ouuyt.ml/ycccck/u5t)
+### [新唐人高速入口](https://uu4.rotec.gq/ycccck/v5t)
 
-### [大纪元高速入口](https://6y.ouuyt.ml/ucccuy/g7t)
+### [大纪元高速入口](https://uu4.rotec.gq/ucvvuy/v7t)
 
-### [退党网高速入口](https://6y.ouuyt.ml/xxee/d8g)
+### [退党网高速入口](https://uu4.rotec.gq/xeeee/d8g)
 
-### [明慧网高速入口](https://6y.ouuyt.ml/xxwww/d6g)
+### [明慧网高速入口](https://uu4.rotec.gq/xxwww/e6g)
 
-### [阿波罗高速入口](https://6y.ouuyt.ml/xxgoo/g13a)
+### [阿波罗高速入口](https://uu4.rotec.gq/xxgoo/g13a)
 
-### [看中国高速入口](https://6y.ouuyt.ml/xttge/g11n)
+### [看中国高速入口](https://uu4.rotec.gq/xttege/g11n)
 
-### [美国之音高速入口](https://6y.ouuyt.ml/ccgggy/g18m)
-
+### [美国之音高速入口](https://uu4.rotec.gq/cbbggy/g18m)
 
 ***
 
