@@ -22,9 +22,9 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://6u7.gotll.tk/creee/y444p)
+### [动态网高速入口](https://r1.gotll.tk/creee/y444p)
 
-### [无界网高速入口](https://6u7.gotll.tk/anvuu/y12t)
+### [无界网高速入口](https://r2.gotll.tk/anvuu/y12t)
 
 ### [新唐人高速入口](https://6u7.gotll.tk/ycccck/m5t)
 
