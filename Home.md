@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://bbc.gotll.gq/cffee/u44774p)
+### [动态网高速入口](https://6u7.gotll.tk/creee/y444p)
 
-### [无界网高速入口](https://bbc.gotll.gq/accuu/u12t)
+### [无界网高速入口](https://6u7.gotll.tk/anvuu/y12t)
 
-### [新唐人高速入口](https://bbc.gotll.gq/jjjck/t5t)
+### [新唐人高速入口](https://6u7.gotll.tk/ycccck/m5t)
 
-### [大纪元高速入口](https://bbc.gotll.gq/uccvv/g7t)
+### [大纪元高速入口](https://6u7.gotll.tk/ucvvuy/m7t)
 
-### [退党网高速入口](https://bbc.gotll.gq/xxeew/d8g)
+### [退党网高速入口](https://6u7.gotll.tk/xeeee/d8m)
 
-### [明慧网高速入口](https://bbc.gotll.gq/xxaaaw/e6g)
+### [明慧网高速入口](https://6u7.gotll.tk/xxwww/e6m)
 
-### [阿波罗高速入口](https://bbc.gotll.gq/xbbbb/e13a)
+### [阿波罗高速入口](https://6u7.gotll.tk/xxgoo/m13a)
 
-### [看中国高速入口](https://bbc.gotll.gq/xttge/e11n)
+### [看中国高速入口](https://6u7.gotll.tk/xttege/m11n)
 
-### [美国之音高速入口](https://bbc.gotll.gq/ccgggy/e18m)
+### [美国之音高速入口](https://6u7.gotll.tk/cbbggy/m18m)
 
 
 
