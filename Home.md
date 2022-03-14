@@ -22,24 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://r2.jsrcc.cf/cffee/u44774p)
+### [动态网高速入口](https://4r.kukua.ml/cffee/u44774p)
 
-### [无界网高速入口](https://r2.jsrcc.cf/accuu/u12t)
+### [无界网高速入口](https://4r.kukua.ml/accuu/u12t)
 
-### [新唐人高速入口](https://r2.jsrcc.cf/jjjck/t5t)
+### [新唐人高速入口](https://4r.kukua.ml/jjjck/t5t)
 
-### [大纪元高速入口](https://r2.jsrcc.cf/uccvv/g7t)
+### [大纪元高速入口](https://4r.kukua.ml/uccvv/g7t)
 
-### [退党网高速入口](https://r2.jsrcc.cf/xxeew/d8g)
+### [退党网高速入口](https://4r.kukua.ml/xxeew/d8g)
 
-### [明慧网高速入口](https://r2.jsrcc.cf/xxaaaw/e6g)
+### [明慧网高速入口](https://4r.kukua.ml/xxaaaw/e6g)
 
-### [阿波罗高速入口](https://r2.jsrcc.cf/xbbbb/e13a)
+### [阿波罗高速入口](https://4r.kukua.ml/xbbbb/e13a)
 
-### [看中国高速入口](https://r2.jsrcc.cf/xttge/e11n)
+### [看中国高速入口](https://4r.kukua.ml/xttge/e11n)
 
-### [美国之音高速入口](https://r2.jsrcc.cf/ccgggy/e18m)
-
+### [美国之音高速入口](https://4r.kukua.ml/ccgggy/e18m)
 
 
 ***
