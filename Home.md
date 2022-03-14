@@ -22,23 +22,24 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://b2.finna.gq/cffee/u44774p)
+### [动态网高速入口](https://ga.aabtu.cf/ccsd/u44774p)
 
-### [无界网高速入口](https://b2.finna.gq/accuu/u12t)
+### [无界网高速入口](https://ga.aabtu.cf/aaauu/u12t)
 
-### [新唐人高速入口](https://b2.finna.gq/jjjck/t5t)
+### [新唐人高速入口](https://ga.aabtu.cf/jjcc/t5t)
 
-### [大纪元高速入口](https://b2.finna.gq/uccvv/g7t)
+### [大纪元高速入口](https://ga.aabtu.cf/bbvv/g7t)
 
-### [退党网高速入口](https://b2.finna.gq/xxeew/d8g)
+### [退党网高速入口](https://ga.aabtu.cf/xwww/d8g)
 
-### [明慧网高速入口](https://b2.finna.gq/xxaaaw/e6g)
+### [明慧网高速入口](https://ga.aabtu.cf/ggaaw/e6g)
 
-### [阿波罗高速入口](https://b2.finna.gq/xbbbb/e13a)
+### [阿波罗高速入口](https://ga.aabtu.cf/xnnn/e13a)
 
-### [看中国高速入口](https://b2.finna.gq/xttge/e11n)
+### [看中国高速入口](https://ga.aabtu.cf/xaaa/e11n)
 
-### [美国之音高速入口](https://b2.finna.gq/ccgggy/e18m)
+### [美国之音高速入口](https://ga.aabtu.cf/eeegy/e18m)
+
 
 
 
