@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://ga.aabtu.cf/ccsd/u44774p)
+### [动态网高速入口](https://mm4.asse2.xyz/rreee/y444p)
 
-### [无界网高速入口](https://ga.aabtu.cf/aaauu/u12t)
+### [无界网高速入口](https://mm4.asse2.xyz/anttu/b12t)
 
-### [新唐人高速入口](https://ga.aabtu.cf/jjcc/t5t)
+### [新唐人高速入口](https://mm4.asse2.xyz/vvvaak/m5b)
 
-### [大纪元高速入口](https://ga.aabtu.cf/bbvv/g7t)
+### [大纪元高速入口](https://mm4.asse2.xyz/aaaauy/m7b)
 
-### [退党网高速入口](https://ga.aabtu.cf/xwww/d8g)
+### [退党网高速入口](https://mm4.asse2.xyz/xnnnn/d8w)
 
-### [明慧网高速入口](https://ga.aabtu.cf/ggaaw/e6g)
+### [明慧网高速入口](https://mm4.asse2.xyz/rrrrrw/w6m)
 
-### [阿波罗高速入口](https://ga.aabtu.cf/xnnn/e13a)
+### [阿波罗高速入口](https://mm4.asse2.xyz/ggggoo/w13a)
 
-### [看中国高速入口](https://ga.aabtu.cf/xaaa/e11n)
+### [看中国高速入口](https://mm4.asse2.xyz/xttege/w11n)
 
-### [美国之音高速入口](https://ga.aabtu.cf/eeegy/e18m)
+### [美国之音高速入口](https://mm4.asse2.xyz/ccaaay/w18m)
 
 
 
