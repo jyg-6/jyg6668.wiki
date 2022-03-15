@@ -22,24 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://66.acbbr.tk/ccssd/u44774p)
+### [动态网高速入口](https://at.kuacc.cf/rreee/y444p)
 
-### [无界网高速入口](https://66.acbbr.tk/sssuu/u12t)
+### [无界网高速入口](https://at.kuacc.cf/anttu/b12t)
 
-### [新唐人高速入口](https://66.acbbr.tk/jjsssc/t5t)
+### [新唐人高速入口](https://at.kuacc.cf/vvvaak/m5b)
 
-### [大纪元高速入口](https://66.acbbr.tk/bbvsv/g7t)
+### [大纪元高速入口](https://at.kuacc.cf/aaaauy/m7b)
 
-### [退党网高速入口](https://66.acbbr.tk/xssw/d8g)
+### [退党网高速入口](https://at.kuacc.cf/xnnnn/d8w)
 
-### [明慧网高速入口](https://66.acbbr.tk/ggaasw/e6g)
+### [明慧网高速入口](https://at.kuacc.cf/rrrrrw/w6m)
 
-### [阿波罗高速入口](https://66.acbbr.tk/xnnsn/e13a)
+### [阿波罗高速入口](https://at.kuacc.cf/ggggoo/w13a)
 
-### [看中国高速入口](https://66.acbbr.tk/xaasa/e11n)
+### [看中国高速入口](https://at.kuacc.cf/xttege/w11n)
 
-### [美国之音高速入口](https://66.acbbr.tk/ssssy/e18m)
-
+### [美国之音高速入口](https://at.kuacc.cf/ccaaay/w18m)
 
 
 ***
