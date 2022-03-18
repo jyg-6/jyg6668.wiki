@@ -22,23 +22,23 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://2b.wams.ro/rreee/y444p)
+### [动态网高速入口](https://3e.getaa.ga/ccssd/u44774p)
 
-### [无界网高速入口](https://2b.wams.ro/anttu/b12t)
+### [无界网高速入口](https://3e.getaa.ga/sssuu/u12t)
 
-### [新唐人高速入口](https://2b.wams.ro/vvvaak/m5b)
+### [新唐人高速入口](https://3e.getaa.ga/jjsssc/t5t)
 
-### [大纪元高速入口](https://2b.wams.ro/aaaauy/m7b)
+### [大纪元高速入口](https://3e.getaa.ga/bbvsv/g7t)
 
-### [退党网高速入口](https://2b.wams.ro/xnnnn/d8w)
+### [退党网高速入口](https://3e.getaa.ga/xssw/d8g)
 
-### [明慧网高速入口](https://2b.wams.ro/rrrrrw/w6m)
+### [明慧网高速入口](https://3e.getaa.ga/ggaasw/e6g)
 
-### [阿波罗高速入口](https://2b.wams.ro/ggggoo/w13a)
+### [阿波罗高速入口](https://3e.getaa.ga/xnnsn/e13a)
 
-### [看中国高速入口](https://2b.wams.ro/xttege/w11n)
+### [看中国高速入口](https://3e.getaa.ga/xaasa/e11n)
 
-### [美国之音高速入口](https://2b.wams.ro/ccaaay/w18m)
+### [美国之音高速入口](https://3e.getaa.ga/ssssy/e18m)
 
 ***
 
