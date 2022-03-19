@@ -22,23 +22,24 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://3k.youre.cf/ccssd/u44774p)
+### [动态网高速入口](https://56.aaecf.ga/rreee/y444p)
 
-### [无界网高速入口](https://3k.youre.cf/sssuu/u12t)
+### [无界网高速入口](https://56.aaecf.ga/anttu/b12t)
 
-### [新唐人高速入口](https://3k.youre.cf/jjsssc/t5t)
+### [新唐人高速入口](https://56.aaecf.ga/vvvaak/m5b)
 
-### [大纪元高速入口](https://3k.youre.cf/bbvsv/g7t)
+### [大纪元高速入口](https://56.aaecf.ga/aaaauy/m7b)
 
-### [退党网高速入口](https://3k.youre.cf/xssw/d8g)
+### [退党网高速入口](https://56.aaecf.ga/xnnnn/d8w)
 
-### [明慧网高速入口](https://3k.youre.cf/ggaasw/e6g)
+### [明慧网高速入口](https://56.aaecf.ga/rrrrrw/w6m)
 
-### [阿波罗高速入口](https://3k.youre.cf/xnnsn/e13a)
+### [阿波罗高速入口](https://56.aaecf.ga/ggggoo/w13a)
 
-### [看中国高速入口](https://3k.youre.cf/xaasa/e11n)
+### [看中国高速入口](https://56.aaecf.ga/xttege/w11n)
 
-### [美国之音高速入口](https://3k.youre.cf/ssssy/e18m)
+### [美国之音高速入口](https://56.aaecf.ga/ccaaay/w18m)
+
 ***
 
 
