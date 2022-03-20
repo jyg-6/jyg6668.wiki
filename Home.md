@@ -17,6 +17,7 @@
 
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
+### [新世纪视频系列](https://v-violet-7a4a.ccse.workers.dev/sj.html)
 
 ### [聚缘阁视频网站](https://v-violet-7a4a.ccse.workers.dev)
 
