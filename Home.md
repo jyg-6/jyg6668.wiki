@@ -33,7 +33,7 @@
 
 ### [退党网高速入口](https://5t.oowwc.ga/xssw/d8g)
 
-### [明慧网高速入口](https://5t.oowwc.ga/ggaasw/e6g)
+### [明慧网高速入口](https://5t.oowwc.ga/ggaasw/e3g)
 
 ### [阿波罗高速入口](https://5t.oowwc.ga/xnnsn/e13a)
 
