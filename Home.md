@@ -23,24 +23,23 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://u8.etyyy.ml/ccssd/u44774p)
+### [动态网高速入口](https://a3.opptk.ga/ccssd/u44774p)
 
-### [无界网高速入口](https://u8.etyyy.ml/sssuu/u12t)
+### [无界网高速入口](https://a3.opptk.ga/sssuu/u12t)
 
-### [新唐人高速入口](https://u8.etyyy.ml/jjsssc/t5t)
+### [新唐人高速入口](https://a3.opptk.ga/jjsssc/t5t)
 
-### [大纪元高速入口](https://u8.etyyy.ml/bbvsv/g7t)
+### [大纪元高速入口](https://a3.opptk.ga/bbvsv/g7t)
 
-### [退党网高速入口](https://u8.etyyy.ml/xssw/d8g)
+### [退党网高速入口](https://a3.opptk.ga/xssw/d8g)
 
-### [明慧网高速入口](https://u8.etyyy.ml/ggaasw/e3g)
+### [明慧网高速入口](https://a3.opptk.ga/ggaasw/e3g)
 
-### [阿波罗高速入口](https://u8.etyyy.ml/xnnsn/e13a)
+### [阿波罗高速入口](https://a3.opptk.ga/xnnsn/e13a)
 
-### [看中国高速入口](https://u8.etyyy.ml/xaasa/e11n)
+### [看中国高速入口](https://a3.opptk.ga/xaasa/e11n)
 
-### [美国之音高速入口](https://u8.etyyy.ml/ssssy/e18m)
-
+### [美国之音高速入口](https://a3.opptk.ga/ssssy/e18m)
 ***
 
 
