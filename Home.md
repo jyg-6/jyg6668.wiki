@@ -17,9 +17,9 @@
 
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
-### [新世纪视频系列](https://4.maiye.tk/sj.html)
+### [新世纪视频系列](https://v6.mqia2.gq/sj.html)
 
-### [聚缘阁视频网站](https://4.maiye.tk)
+### [聚缘阁视频网站](https://v6.mqia2.gq)
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
