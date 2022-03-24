@@ -21,7 +21,7 @@
 
 ### [聚缘阁视频网站](https://v6.mqia2.gq)
 
-### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
+### [聚缘阁禁闻导航](https://d-resonance-7644.abjt.workers.dev)
 
 ### [动态网高速入口](https://7.accct.cf/ccssd/r44774p)
 
