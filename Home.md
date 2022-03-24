@@ -23,23 +23,23 @@
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://61.mqia2.tk/ccssd/u44774p)
+### [动态网高速入口](https://7.accct.cf/ccssd/r44774p)
 
-### [无界网高速入口](https://61.mqia2.tk/sssuu/y12t)
+### [无界网高速入口](https://6.accct.cf/ssgg/b12t)
 
-### [新唐人高速入口](https://61.mqia2.tk/jjsssc/b5t)
+### [新唐人高速入口](https://6.accct.cf/ggssc/w5t)
 
-### [大纪元高速入口](https://61.mqia2.tk/bbvsv/b7t)
+### [大纪元高速入口](https://6.accct.cf/bbvgg/e7t)
 
-### [退党网高速入口](https://61.mqia2.tk/xssw/b8g)
+### [退党网高速入口](https://6.accct.cf/xshh/b8e)
 
-### [明慧网高速入口](https://61.mqia2.tk/ggaasw/b3g)
+### [明慧网高速入口](https://6.accct.cf/ggaasw/b3e)
 
-### [阿波罗高速入口](https://61.mqia2.tk/xnnsn/t13a)
+### [阿波罗高速入口](https://6.accct.cf/xnnsn/t13e)
 
-### [看中国高速入口](https://61.mqia2.tk/xaasa/t11n)
+### [看中国高速入口](https://6.accct.cf/xaasa/t11n)
 
-### [美国之音高速入口](https://61.mqia2.tk/ssssy/t18m)
+### [美国之音高速入口](https://6.accct.cf/ssssy/q18m)
 
 ***
 
