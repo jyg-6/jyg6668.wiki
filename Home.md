@@ -23,24 +23,23 @@
 
 ### [聚缘阁禁闻导航](https://d-resonance-7644.abjt.workers.dev)
 
-### [动态网高速入口](https://66a.cffe.ga/rrrd/r4554p)
+### [动态网高速入口](https://6u.fwe3.gq/rrrd/r44774p)
 
-### [无界网高速入口](https://66a.cffe.ga/rrrrf/b12t)
+### [无界网高速入口](https://6u.fwe3.gq/rrrr/b12t)
 
-### [新唐人高速入口](https://66a.cffe.ga/geeefc/w5t)
+### [新唐人高速入口](https://6u.fwe3.gq/geeec/w5t)
 
-### [大纪元高速入口](https://66a.cffe.ga/beefee/e7t)
+### [大纪元高速入口](https://6u.fwe3.gq/beeee/e7t)
 
-### [退党网高速入口](https://66a.cffe.ga/xeefee/b8e)
+### [退党网高速入口](https://6u.fwe3.gq/xeeee/b8e)
 
-### [明慧网高速入口](https://66a.cffe.ga/geefee/b3e)
+### [明慧网高速入口](https://6u.fwe3.gq/geeee/b3e)
 
-### [阿波罗高速入口](https://66a.cffe.ga/xwfwww/t13e)
+### [阿波罗高速入口](https://6u.fwe3.gq/xwwww/t13e)
 
-### [看中国高速入口](https://66a.cffe.ga/xwwfww/t11n)
+### [看中国高速入口](https://6u.fwe3.gq/xwwww/t11n)
 
-### [美国之音高速入口](https://66a.cffe.ga/sfsssy/q18m)
-
+### [美国之音高速入口](https://6u.fwe3.gq/ssssy/q18m)
 ***
 
 
