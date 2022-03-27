@@ -23,23 +23,24 @@
 
 ### [聚缘阁禁闻导航](https://d5.aafe.ml)
 
-### [动态网高速入口](https://ge.aafe.tk/36695/t44774p)
+### [动态网高速入口](https://6y.goou.ml/3622/t44774p)
 
-### [无界网高速入口](https://ge.aafe.tk/36695/b12t)
+### [无界网高速入口](https://6y.goou.ml/3622/b12t)
 
-### [新唐人高速入口](https://ge.aafe.tk/36695/b5t)
+### [新唐人高速入口](https://6y.goou.ml/3622/b5t)
 
-### [大纪元高速入口](https://ge.aafe.tk/36695/b7t)
+### [大纪元高速入口](https://6y.goou.ml/3622/b7t)
 
-### [退党网高速入口](https://ge.aafe.tk/36695/b8e)
+### [退党网高速入口](https://6y.goou.ml/3622/b8e)
 
-### [明慧网高速入口](https://ge.aafe.tk/36695/v3e)
+### [明慧网高速入口](https://6y.goou.ml/3622/v3e)
 
-### [阿波罗高速入口](https://ge.aafe.tk/36695/v13e)
+### [阿波罗高速入口](https://6y.goou.ml/3622/v13e)
 
-### [看中国高速入口](https://ge.aafe.tk/36695/v11n)
+### [看中国高速入口](https://6y.goou.ml/3622/v11n)
 
-### [美国之音高速入口](https://ge.aafe.tk/36695/v18m)
+### [美国之音高速入口](https://6y.goou.ml/3622/v18m)
+
 ***
 
 
