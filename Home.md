@@ -17,11 +17,11 @@
 
 **无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
-### [新世纪视频系列](https://v6.mqia2.gq/sj.html)
+### [新世纪视频系列](https://v2.goou.gq/sj.html)
 
-### [聚缘阁视频网站](https://v6.mqia2.gq)
+### [聚缘阁视频网站](https://v2.goou.gq)
 
-### [聚缘阁禁闻导航](https://d5.aafe.ml)
+### [聚缘阁禁闻导航](https://v2.goou.gq)
 
 ### [动态网高速入口](https://64.aafe.gq/158745/u44774p)
 
