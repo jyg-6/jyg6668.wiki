@@ -21,7 +21,7 @@
 
 ### [聚缘阁视频网站](https://6s.aaew.gq)
 
-### [聚缘阁禁闻导航](https://6s.aaew.gq)
+### [聚缘阁禁闻导航](https://dh-art-557b.baaw.workers.dev)
 
 ### [动态网高速入口](https://fee.ffa-trading.nl/54786/u44774p)
 
