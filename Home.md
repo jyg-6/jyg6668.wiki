@@ -20,7 +20,7 @@
 
 ### [聚缘阁禁闻导航](https://dh-paper-a444.bacte.workers.dev/aaawe/e20g)
 
-### [动态网高速入口](https://66m.byui.gq/214789/u44774p)
+### [动态网高速入口](https://x3.cx/t99)
 
 ### [无界网高速入口](https://66m.byui.gq/214789/u12t)
 
