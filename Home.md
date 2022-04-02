@@ -8,7 +8,7 @@
 
 ### [聚缘阁代理电脑j331增强翻墙版隆重推出](https://gitlab.com/j25414/jyg/-/raw/master/j331.apk)2022/4/1
 
-本站新域名:https://x3.cx/abc
+本站新域名:https://x3.cx/abc  https://x3.cx/664
 
 
 
