@@ -18,7 +18,7 @@
 ***
 
 
-### [聚缘阁禁闻导航](https://dh-paper-a444.bacte.workers.dev/aaawe/e20g)
+### [聚缘阁禁闻导航](https://d1.vccro.ml/aaawe/e20g)
 
 ### [动态网高速入口](https://b.vccro.tk/25448/u44774p)
 
