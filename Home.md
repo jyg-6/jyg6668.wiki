@@ -18,7 +18,7 @@
 ***
 
 
-### [聚缘阁禁闻导航](https://6h.aaeca.tk/aaawe/e20g)
+### [聚缘阁禁闻导航](https://6u.nvaae.ml/ajuyt/e20k)
 
 ### [动态网高速入口](https://6u.nvaae.ml/14758/t44774p)
 
