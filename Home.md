@@ -18,7 +18,7 @@
 ***
 
 
-### [聚缘阁禁闻导航](https://6y.nzca.workers.dev/aabe/j20e)
+### [聚缘阁禁闻导航](https://mute-lake-465f.f32.workers.dev)
 
 ### [动态网高速入口](https://royal-union-d560.geerh.workers.dev/acbe/u44774p)
 
