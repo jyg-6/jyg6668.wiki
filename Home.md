@@ -18,25 +18,26 @@
 ***
 
 
-### [聚缘阁禁闻导航](https://cs.vaae.tk/kaac/j20e)
+### [聚缘阁禁闻导航](https://3e.aooc.tk/kaac/j20e)
 
-### [动态网高速入口](https://369.kuyr.cf/aaae/e46544p)
+### [动态网高速入口](https://3e.aooc.tk/aaae/e46544p)
 
-### [无界网高速入口](https://369.kuyr.cf/aaae/u12r)
+### [无界网高速入口](https://3e.aooc.tk/aaae/u12r)
 
-### [新唐人高速入口](https://369.kuyr.cf/aaae/t5r)
+### [新唐人高速入口](https://3e.aooc.tk/aaae/t5r)
 
-### [大纪元高速入口](https://369.kuyr.cf/aaae/r7t)
+### [大纪元高速入口](https://3e.aooc.tk/aaae/r7t)
 
-### [退党网高速入口](https://369.kuyr.cf/aaae/r8g)
+### [退党网高速入口](https://3e.aooc.tk/aaae/r8g)
 
-### [明慧网高速入口](https://369.kuyr.cf/aaae/r3g)
+### [明慧网高速入口](https://3e.aooc.tk/aaae/r3g)
 
-### [阿波罗高速入口](https://369.kuyr.cf/aaae/e13w)
+### [阿波罗高速入口](https://3e.aooc.tk/aaae/e13w)
 
-### [看中国高速入口](https://369.kuyr.cf/aaae/w11n)
+### [看中国高速入口](https://3e.aooc.tk/aaae/w11n)
 
-### [美国之音高速入口](https://369.kuyr.cf/aaae/w18m)
+### [美国之音高速入口](https://3e.aooc.tk/aaae/w18m)
+
 ***
 
 
