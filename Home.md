@@ -22,7 +22,7 @@
 
 ### [动态网高速入口](https://662.aqoo7.cf/acbe/u44774p)
 
-### [无界网高速入口](https://662.aqoo7.cf/acbe/u12t)
+### [无界网高速入口](https://66t.nzca.workers.dev/acbe/u12t)
 
 ### [新唐人高速入口](https://662.aqoo7.cf/acbe/t5t)
 
