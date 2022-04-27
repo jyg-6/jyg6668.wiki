@@ -17,27 +17,8 @@
 
 ***
 
-### [重点推荐翻墙入口](https://x3.cx/jyg6)
+### [重点推荐翻墙入口](https://bitbucket.org/ewwmakye/jyg6/src/master/)
 
-### [聚缘阁禁闻导航](https://x3.cx/jyg6)
-
-### [动态网高速入口](https://x3.cx/jyg6)
-
-### [无界网高速入口](https://x3.cx/jyg6)
-
-### [新唐人高速入口](https://x3.cx/jyg6)
-
-### [大纪元高速入口](https://x3.cx/jyg6)
-
-### [退党网高速入口](https://x3.cx/jyg6)
-
-### [明慧网高速入口](https://x3.cx/jyg6)
-
-### [阿波罗高速入口](https://x3.cx/jyg6)
-
-### [看中国高速入口](https://x3.cx/jyg6)
-
-### [美国之音高速入口](https://x3.cx/jyg6)
 
 ***
 
