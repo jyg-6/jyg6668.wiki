@@ -21,21 +21,21 @@
 
 ### [动态网高速入口](https://dik.si/tiao1)
 
-### [无界网高速入口](https://5aa.bace.cf/2)
+### [无界网高速入口](https://dik.si/tiao2)
 
-### [新唐人高速入口](https://5cce.bace.cf/5)
+### [新唐人高速入口](https://dik.si/tiao2)
 
-### [大纪元高速入口](https://52cc3e.bace.cf/7)
+### [大纪元高速入口](https://dik.si/tiao2)
 
-### [退党网高速入口](https://52gge.bace.cf/8)
+### [退党网高速入口](https://dik.si/tiao2)
 
-### [明慧网高速入口](https://52aa.bace.cf/3)
+### [明慧网高速入口](https://dik.si/tiao2)
 
-### [阿波罗高速入口](https://5aaaee.bace.cf/13)
+### [阿波罗高速入口](https://dik.si/tiao2)
 
-### [看中国高速入口](https://52555e.bace.cf/11)
+### [看中国高速入口](https://dik.si/tiao2)
 
-### [美国之音高速入口](https://5223e.bace.cf/18)
+### [美国之音高速入口](https://dik.si/tiao2)
 
 
 ***
