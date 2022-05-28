@@ -10,7 +10,7 @@
 
 本站新域名:
 
-### https://x3.cx/664
+### https://cut.gt/jyg66
 
 
 
