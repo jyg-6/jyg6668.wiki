@@ -19,23 +19,23 @@
 **请来信索取私有稳定网址 [juyuange@gmail.com](mailto:juyuange@gmail.com)**
 
 
-### [动态网高速入口](https://525ae3.bace.cf/6)
+### [动态网高速入口](https://dik.si/tiao1)
 
-### [无界网高速入口](https://525ae3.bace.cf/2)
+### [无界网高速入口](https://5aa.bace.cf/2)
 
-### [新唐人高速入口](https://525a3e.bace.cf/5)
+### [新唐人高速入口](https://5cce.bace.cf/5)
 
-### [大纪元高速入口](https://525a3e.bace.cf/7)
+### [大纪元高速入口](https://52cc3e.bace.cf/7)
 
-### [退党网高速入口](https://525a3e.bace.cf/8)
+### [退党网高速入口](https://52gge.bace.cf/8)
 
-### [明慧网高速入口](https://5235ae.bace.cf/3)
+### [明慧网高速入口](https://52aa.bace.cf/3)
 
-### [阿波罗高速入口](https://525tae.bace.cf/13)
+### [阿波罗高速入口](https://5aaaee.bace.cf/13)
 
-### [看中国高速入口](https://52t5ae.bace.cf/11)
+### [看中国高速入口](https://52555e.bace.cf/11)
 
-### [美国之音高速入口](https://52t5ae.bace.cf/18)
+### [美国之音高速入口](https://5223e.bace.cf/18)
 
 
 ***
