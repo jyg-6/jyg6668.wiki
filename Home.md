@@ -13,7 +13,7 @@
 ### https://x3.cx/664
 
 
-### 无需技术制作聚缘阁代理教程[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)  ![](http://daohang.juyuange.eu.org/j2.gif)
+
 
 ***
 **请来信索取私有稳定网址 [juyuange@gmail.com](mailto:juyuange@gmail.com)**
