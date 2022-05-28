@@ -16,24 +16,26 @@
 ### 无需技术制作聚缘阁代理教程[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)  ![](http://daohang.juyuange.eu.org/j2.gif)
 
 ***
+**请来信索取私有稳定网址 [juyuange@gmail.com](mailto:juyuange@gmail.com)**
 
-### [动态网高速入口](https://525ae.bace.cf/6)
 
-### [无界网高速入口](https://525ae.bace.cf/2)
+### [动态网高速入口](https://525ae3.bace.cf/6)
 
-### [新唐人高速入口](https://525ae.bace.cf/5)
+### [无界网高速入口](https://525ae3.bace.cf/2)
 
-### [大纪元高速入口](https://525ae.bace.cf/7)
+### [新唐人高速入口](https://525a3e.bace.cf/5)
 
-### [退党网高速入口](https://525ae.bace.cf/8)
+### [大纪元高速入口](https://525a3e.bace.cf/7)
 
-### [明慧网高速入口](https://525ae.bace.cf/3)
+### [退党网高速入口](https://525a3e.bace.cf/8)
 
-### [阿波罗高速入口](https://525ae.bace.cf/13)
+### [明慧网高速入口](https://5235ae.bace.cf/3)
 
-### [看中国高速入口](https://525ae.bace.cf/11)
+### [阿波罗高速入口](https://525tae.bace.cf/13)
 
-### [美国之音高速入口](https://525ae.bace.cf/18)
+### [看中国高速入口](https://52t5ae.bace.cf/11)
+
+### [美国之音高速入口](https://52t5ae.bace.cf/18)
 
 
 ***
