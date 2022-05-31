@@ -20,25 +20,24 @@
 
 ### [聚缘阁视频网站](https://cut.webs.com.gt/jygdh)
 
-### [聚缘阁视频网站](https://cut.gt/jyttv)
 
-### [动态网高速入口](https://dik.si/tiao1)
+### [动态网高速入口](https://cut.webs.com.gt/66-t1)
 
-### [无界网高速入口](https://dik.si/tiao2)
+### [无界网高速入口](https://cut.webs.com.gt/66-t1)
 
-### [新唐人高速入口](https://dik.si/tiao2)
+### [新唐人高速入口](https://cut.webs.com.gt/66-t1)
 
-### [大纪元高速入口](https://dik.si/tiao2)
+### [大纪元高速入口](https://cut.webs.com.gt/66-t1)
 
-### [退党网高速入口](https://dik.si/tiao2)
+### [退党网高速入口](https://cut.webs.com.gt/66-t1)
 
-### [明慧网高速入口](https://dik.si/tiao2)
+### [明慧网高速入口](https://cut.webs.com.gt/66-t1)
 
-### [阿波罗高速入口](https://dik.si/tiao2)
+### [阿波罗高速入口](https://cut.webs.com.gt/66-t1)
 
-### [看中国高速入口](https://dik.si/tiao2)
+### [看中国高速入口](https://cut.webs.com.gt/66-t1)
 
-### [美国之音高速入口](https://dik.si/tiao2)
+### [美国之音高速入口](https://cut.webs.com.gt/66-t1)
 
 
 ***
