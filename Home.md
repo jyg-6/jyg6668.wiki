@@ -18,7 +18,7 @@
 ***
 **请来信索取私有稳定网址 [juyuange@gmail.com](mailto:juyuange@gmail.com)**
 
-### [聚缘阁视频网站]([https://goo.by/jygtv)
+### [聚缘阁视频网站](https://goo.by/jygtv)
 
 ### [动态网高速入口](https://dik.si/tiao1)
 
