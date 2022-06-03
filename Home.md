@@ -25,7 +25,7 @@
 
 ### [无界网高速入口](https://dik.si/tiao1)
 
-### [新唐人高速入口](https://dik.si/tiao1)
+### [新唐人高速入口](https://goo.by/jyg6)
 
 ### [大纪元高速入口](https://dik.si/tiao1)
 
