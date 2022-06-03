@@ -10,7 +10,7 @@
 
 本站新域名:
 
-### https://cut.gt/jyg66
+### https://goo.gs/jyg6
 
 
 
