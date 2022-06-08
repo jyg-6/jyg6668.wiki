@@ -18,26 +18,24 @@
 ***
 **请来信索取私有稳定网址 [juyuange@gmail.com](mailto:juyuange@gmail.com)**
 
-### [聚缘阁视频网站](https://cut.webs.com.gt/66-t1)
 
-### [动态网高速入口](https://cut.webs.com.gt/66-t1)
+### [动态网高速入口](https://668.maeac.cf/ssew/g75559m)
 
-### [无界网高速入口](https://cut.webs.com.gt/66-t1)
+### [无界网高速入口](https://668.maeac.cf/ssew/g2m)
 
-### [新唐人高速入口](https://cut.webs.com.gt/66-t1)
+### [新唐人高速入口](https://668.maeac.cf/ssew/g5m)
 
-### [大纪元高速入口](https://cut.webs.com.gt/66-t1)
+### [大纪元高速入口](https://668.maeac.cf/ssew/g7m)
 
-### [退党网高速入口](https://cut.webs.com.gt/66-t1)
+### [退党网高速入口](https://668.maeac.cf/ssew/g8m)
 
-### [明慧网高速入口](https://cut.webs.com.gt/66-t1)
+### [明慧网高速入口](https://668.maeac.cf/ssew/g3m)
 
-### [阿波罗高速入口](https://cut.webs.com.gt/66-t1)
+### [阿波罗高速入口](https://668.maeac.cf/ssew/g13m)
 
-### [看中国高速入口](https://cut.webs.com.gt/66-t1)
+### [看中国高速入口](https://668.maeac.cf/ssew/g11m)
 
-### [美国之音高速入口](https://cut.webs.com.gt/66-t1)
-
+### [美国之音高速入口](https://668.maeac.cf/ssew/g18m)
 
 ***
 
