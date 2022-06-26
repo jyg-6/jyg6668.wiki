@@ -21,23 +21,23 @@
 
 ### [聚缘阁禁闻导航](https://tny.sh/dh99)
 
-### [动态网高速入口](https://split.to/jyg6)
+### [动态网高速入口](https://tny.sh/66aa)
 
-### [无界网高速入口](https://split.to/xtr2)
+### [无界网高速入口](https://tny.sh/66aa)
 
-### [新唐人高速入口](https://split.to/xtr2)
+### [新唐人高速入口](https://tny.sh/66aa)
 
-### [大纪元高速入口](https://split.to/3665)
+### [大纪元高速入口](https://tny.sh/66aa)
 
-### [退党网高速入口](https://split.to/3665)
+### [退党网高速入口](https://tny.sh/66aa)
 
-### [明慧网高速入口](https://split.to/3665)
+### [明慧网高速入口](https://tny.sh/66aa)
 
-### [阿波罗高速入口](https://split.to/3665)
+### [阿波罗高速入口](https://tny.sh/66aa)
 
-### [看中国高速入口](https://split.to/3665)
+### [看中国高速入口](https://tny.sh/66aa)
 
-### [美国之音高速入口](https://split.to/3665)
+### [美国之音高速入口](https://tny.sh/66aa)
 
 ***
 
