@@ -23,11 +23,11 @@
 
 ### [动态网高速入口](https://tny.sh/66aa)
 
-### [无界网高速入口](https://tny.sh/66aa)
+### [无界网高速入口](https://x3.cx/666a)
 
-### [新唐人高速入口](https://tny.sh/66aa)
+### [新唐人高速入口](https://x3.cx/666a)
 
-### [大纪元高速入口](https://tny.sh/66aa)
+### [大纪元高速入口](https://x3.cx/666a)
 
 ### [退党网高速入口](https://tny.sh/66aa)
 
