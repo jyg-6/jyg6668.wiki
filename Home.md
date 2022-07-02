@@ -19,9 +19,9 @@
 **请来信索取私有稳定网址 [juyuange@gmail.com](mailto:juyuange@gmail.com)**
 
 
-### [聚缘阁禁闻导航](https://x3.cx/zhibo)
+### [聚缘阁禁闻导航](https://x3.cx/666a)
 
-### [动态网高速入口](https://tny.sh/66aa)
+### [动态网高速入口](https://x3.cx/666a)
 
 ### [无界网高速入口](https://x3.cx/666a)
 
@@ -29,15 +29,15 @@
 
 ### [大纪元高速入口](https://x3.cx/666a)
 
-### [退党网高速入口](https://tny.sh/66aa)
+### [退党网高速入口](https://x3.cx/666a)
 
-### [明慧网高速入口](https://tny.sh/66aa)
+### [明慧网高速入口](https://x3.cx/666a)
 
-### [阿波罗高速入口](https://tny.sh/66aa)
+### [阿波罗高速入口](https://x3.cx/666a)
 
-### [看中国高速入口](https://tny.sh/66aa)
+### [看中国高速入口](https://x3.cx/666a)
 
-### [美国之音高速入口](https://tny.sh/66aa)
+### [美国之音高速入口](https://x3.cx/666a)
 
 ***
 
