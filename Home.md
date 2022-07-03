@@ -6,7 +6,7 @@
 
 ### [聚缘阁代理电脑j325版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/j325dn.rar)2021/6/27
 
-### [聚缘阁代理安卓j331版隆重推出](https://gitlab.com/j25414/jyg/-/raw/master/j331.apk)2022/4/1
+### [聚缘阁代理安卓j509版隆重推出](https://gitlab.com/j25414/jyg/-/raw/master/j509.apk)2022/7/3
 
 本站新域名:
 
