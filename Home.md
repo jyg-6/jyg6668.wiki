@@ -18,15 +18,15 @@
 ***
 **请来信索取私有稳定网址 [juyuange@gmail.com](mailto:juyuange@gmail.com)**
 
-### [聚缘阁视频网站](https://x3.cx/jtv)
+### [聚缘阁视频网站](https://x3.cx/666a)
 
-### [聚缘阁禁闻导航](https://x3.cx/zhibo)
+### [聚缘阁禁闻导航](https://x3.cx/666a)
 
 ### [动态网高速入口](https://x3.cx/666a)
 
 ### [无界网高速入口](https://x3.cx/666a)
 
-### [新唐人高速入口](https://cut.tw/d-xtr)
+### [新唐人高速入口](https://x3.cx/666a)
 
 ### [大纪元高速入口](https://x3.cx/666a)
 
