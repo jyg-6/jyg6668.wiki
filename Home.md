@@ -10,7 +10,7 @@
 
 本站新域名:
 
-### https://goo.gs/jyg6
+### https://hby.tn/juyuange6
 
 
 
