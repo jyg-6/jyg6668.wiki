@@ -18,7 +18,7 @@
 ***
 **请来信索取私有稳定网址 [juyuange@gmail.com](mailto:juyuange@gmail.com)**
 
-### [聚缘阁视频网站](https://x3.cx/666a)
+### [聚缘阁视频网站](https://x3.cx/zhibo)
 
 ### [聚缘阁禁闻导航](https://x3.cx/666a)
 
